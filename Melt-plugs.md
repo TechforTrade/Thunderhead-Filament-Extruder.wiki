@@ -10,7 +10,7 @@ A melt plug will form when
 
 1. Remove auger stepper and auger gearbox
 2. Get a socket wrench that couples with the end of the auger (usually 1/4")
-3. Reverse the auger with the wrench while alternating between forward and backward motions intermittently if needed. It is important not to apply too much force while doing this
+3. Reverse the auger with the wrench. It may be necessary to reverse directly momentarily to work auger free. It is important not to apply too much force while doing this
 4. Let auger and barrel cool
 5. Chip solidified plastic off of auger
 6. Once cool, drill out remaining plastic in the barrel with the auger. Now would be a good time to check the breaker plate as the breaker plate is now exposed
