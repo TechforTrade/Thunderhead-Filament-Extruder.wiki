@@ -17,4 +17,4 @@ A melt plug will form when
 7. Check grooves in the feed throat, as they must be free of any plastic or debris (a tool similar to a bent awl works well for cleaning these small areas)
 8. Replace the auger with socket attached 
 9. Attach the gearbox to the auger, making sure the socket is firmly inside of the gearbox couple
-10. Reattach the gearbox
+10. Reattach the gearbox assembly
