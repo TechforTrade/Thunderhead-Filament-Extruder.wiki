@@ -8,7 +8,7 @@ A melt plug will form when
 
 ## How to remove a melt plug
 
-1. Remove the auger stepper and the auger gearbox
+1. Remove and the auger gearbox and stepper assembly by removing the four machine screws coupling the gearbox to the extruder
 2. Get a socket wrench that couples with the end of the auger (usually 1/4")
 3. Reverse the auger with the wrench. It may be necessary to reverse directly momentarily to work auger free. It is important not to apply too much force while doing this
 4. Let the auger and barrel cool
@@ -18,6 +18,3 @@ A melt plug will form when
 8. Replace the auger with socket attached 
 9. Attach the gearbox to the auger, making sure the socket is firmly inside of the gearbox couple
 10. Reattach the gearbox
-
-
-
