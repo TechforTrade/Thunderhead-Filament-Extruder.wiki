@@ -15,6 +15,8 @@ Build Documentation:
 * [Water Bath](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Water-Bath)
 * [Outfeed](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Outfeed)
 * [Spooler](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Spooler)
+* [Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
+
 
 
 
