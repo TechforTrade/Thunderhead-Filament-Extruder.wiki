@@ -1,9 +1,9 @@
 [Getting Started](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Getting-Started)
 
-Background Info:
+**Background Info:**
 *[PET Plastic](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/PET-Plastic)
 
-Build Documentation:
+**Build Documentation:**
 
 * [BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/BOM)
 * [Control Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Control-Box)
@@ -16,6 +16,22 @@ Build Documentation:
 * [Outfeed](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Outfeed)
 * [Spooler](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Spooler)
 * [Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
+
+**Firmware Installation and Use**
+* [Thunderware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderware)
+* [Starve Feeder Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder-Firmware)
+* [Diameter Sensor Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Diameter-Sensor-Firmware)
+* [Spooler Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Spooler-Firmware)
+
+
+**Testing the Machine**
+* [Testing the Thunderhead](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Testing-the-Thunderhead)
+* [Defining Extrusion Profiles](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Defining-Extrusion-Profiles)
+
+
+**Extruding Filament:**
+* [Drying the Plastic](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-the-Plastic)
+* [Starting](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Gear-Box)
 
 
 
