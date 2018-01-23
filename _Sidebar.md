@@ -5,7 +5,7 @@
 
 **Build Documentation:**
 
-* [BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/BOM)
+* [Overview and BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Overview-and-BOM)
 * [Control Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Control-Box)
 * [Starve Feeder](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder)
 * [Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Gear-Box)
@@ -28,10 +28,17 @@
 * [Testing the Thunderhead](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Testing-the-Thunderhead)
 * [Defining Extrusion Profiles](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Defining-Extrusion-Profiles)
 
-
 **Extruding Filament:**
 * [Drying the Plastic](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-the-Plastic)
-* [Starting](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Gear-Box)
+* [Extruding](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruding)
+
+**Maintainance**
+* [Cleaning the Breaker Plate](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Cleaning-the-Breaker-Plate)
+
+**Troubleshooting**
+* [Melt Plugs](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Melt-Plugs)
+* [LCD and Keypad](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/LCD-and-Keypad)
+* [Starve Feeder](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder-Troubleshooting)
 
 
 
