@@ -114,10 +114,7 @@
    <tr>
       <td>12</td>
       <td></td>
-      <td>"5-16 Socket Cap </td>
-   </tr>
-   <tr>
-      <td>Screw 1-25in long"</td>
+      <td>5-16 Socket Cap Screw 25in long"</td>
       <td></td>
       <td>1</td>
    </tr>
