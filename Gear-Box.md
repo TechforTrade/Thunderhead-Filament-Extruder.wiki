@@ -25,3 +25,110 @@
     <td>Motor model: 42HS6480  <br/>buy with<br/> stepper driver: DM2722A</td>
   </tr>
 </table>
+
+<table>
+   <tr>
+      <td>ITEM NO.</td>
+      <td>Image</td>
+      <td>PART NUMBER</td>
+      <td>DESCRIPTION</td>
+      <td>QTY.</td>
+   </tr>
+   <tr>
+      <td>1</td>
+      <td></td>
+      <td>Bottom Plate</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>2</td>
+      <td></td>
+      <td>Top Plate</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>3</td>
+      <td></td>
+      <td>Nema 42</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>4</td>
+      <td></td>
+      <td>Bolt_1_1_2 in</td>
+      <td></td>
+      <td>4</td>
+   </tr>
+   <tr>
+      <td>5</td>
+      <td></td>
+      <td>1_2 in Nut</td>
+      <td></td>
+      <td>24</td>
+   </tr>
+   <tr>
+      <td>6</td>
+      <td></td>
+      <td>BrassBushing</td>
+      <td></td>
+      <td>2</td>
+   </tr>
+   <tr>
+      <td>7</td>
+      <td></td>
+      <td>Washer 1_2 in</td>
+      <td></td>
+      <td>4</td>
+   </tr>
+   <tr>
+      <td>8</td>
+      <td></td>
+      <td>GearBoxCover</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>9</td>
+      <td></td>
+      <td>Gear3</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>10</td>
+      <td></td>
+      <td>Pinion3</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>11</td>
+      <td></td>
+      <td>5-16 STEEL HEX NUT</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>12</td>
+      <td></td>
+      <td>"5-16 Socket Cap </td>
+   </tr>
+   <tr>
+      <td>Screw 1-25in long"</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>13</td>
+      <td></td>
+      <td>Shaft for Large Gear</td>
+      <td></td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td></td>
+   </tr>
+</table>
