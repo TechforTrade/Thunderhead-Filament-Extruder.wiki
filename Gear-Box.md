@@ -21,7 +21,7 @@
     <td>img</td>
     <td>NEMA 42, 4120 oz.in</td> 
     <td>1</td>
-    <td>http://www.longs-motor.com/</td>
-    <td>Moter model: 42HS6480  buy with stepper driver: DM2722A</td>
+    <td>[Longs Motor](http://www.longs-motor.com)</td>
+    <td>Motor model: 42HS6480  <br/>buy with<br/> stepper driver: DM2722A</td>
   </tr>
 </table>
