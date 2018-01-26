@@ -1,3 +1,7 @@
+The auger motor and gear box are used to turn  the auger which pushes the plastic through the extruder. It is important that the top and bottom plates are laid out and drilled accurately so that everything lines up when when assembled.
+
+***
+
 ## Tools
 <table>
    <tr>
