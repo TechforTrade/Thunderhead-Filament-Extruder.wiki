@@ -9,7 +9,7 @@
 * [Overview and BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Overview-and-BOM)
 * [Control Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Control-Box)
 * [Starve Feeder](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder)
-* [Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Gear-Box)
+* [Gear Box and Auger Motor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Gear-Box-and-Auger-Motor)
 * [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
 * [Extruder Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Stand)
 * [Diameter Sensors](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Diameter-Sensors)
