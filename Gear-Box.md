@@ -1,5 +1,78 @@
 ## Tools
-
+<table>
+   <tr>
+      <td>Item No.</td>
+      <td>Image</td>
+      <td>Name</td>
+      <td>Description</td>
+   </tr>
+   <tr>
+      <td>1</td>
+      <td>Combination Ruler.jpg</td>
+      <td>Combination Ruler</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>2</td>
+      <td>Scribe.jpg</td>
+      <td>Scribe</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>3</td>
+      <td>Digital Calipers.jpg</td>
+      <td>Digital Calipers</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>4</td>
+      <td>Center Punch.jpg</td>
+      <td>Center Punch</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>5</td>
+      <td>Hack saw or Horizontal band saw.jpg</td>
+      <td>Hack saw or Horizontal band saw</td>
+      <td>Used for cutting the steel plate to size many methods could be used</td>
+   </tr>
+   <tr>
+      <td>6</td>
+      <td>Drill Press.jpg</td>
+      <td>Drill Press</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>7</td>
+      <td>Drill bits.jpg</td>
+      <td>Drill bits</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>8</td>
+      <td>chamfering bit.jpg</td>
+      <td>chamfering bit</td>
+      <td>For deburring drilled holes</td>
+   </tr>
+   <tr>
+      <td>9</td>
+      <td>3-4in Reamer.jpg</td>
+      <td>3-4in Reamer</td>
+      <td></td>
+   </tr>
+   <tr>
+      <td>10</td>
+      <td>Flat File.jpg</td>
+      <td>Flat File</td>
+      <td>Deburring and filing flats</td>
+   </tr>
+   <tr>
+      <td>11</td>
+      <td>Metal Lathe.jpg</td>
+      <td>Metal Lathe</td>
+      <td>For turning Auger gear shaft, </td>
+   </tr>
+</table>
 
 ## Materials
 <table>
