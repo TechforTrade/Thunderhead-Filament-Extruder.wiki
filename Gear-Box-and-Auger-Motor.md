@@ -182,4 +182,5 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
       <td></td>
    </tr>
 </table>
-[![Everything Is AWESOME](http://i.imgur.com/Ot5DWAW.png)](https://youtu.be/StTqXEQ2l-Y?t=35s "Everything Is AWESOME")
+
+[test](https://www.youtube.com/watch?v=StTqXEQ2l-Y "Everything Is AWESOME")
