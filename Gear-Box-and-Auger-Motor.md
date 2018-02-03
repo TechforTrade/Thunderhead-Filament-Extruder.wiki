@@ -182,4 +182,4 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
       <td></td>
    </tr>
 </table>
-[![](http://img.youtube.com/vi/EU_Ehg3ZJoY/0.jpg)](http://www.youtube.com/watch?v=EU_Ehg3ZJoY "Assembling the auger motor and gear box")
+[[https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger-Motor-and-Gear-Box.mp4|alt=flake]]
