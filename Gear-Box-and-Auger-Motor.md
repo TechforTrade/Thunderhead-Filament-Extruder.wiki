@@ -182,5 +182,4 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
       <td></td>
    </tr>
 </table>
-<iframe width="420" height="345" src="https://www.youtube.com/embed/EU_Ehg3ZJoY?autoplay=1">
-</iframe>
+[![](http://img.youtube.com/vi/EU_Ehg3ZJoY/0.jpg)](http://www.youtube.com/watch?v=EU_Ehg3ZJoY "Assembling the auger motor and gear box")
