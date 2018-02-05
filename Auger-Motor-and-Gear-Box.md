@@ -4,82 +4,6 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
 
 ***
 
-## Tools
-<table>
-   <tr>
-      <td>Item No.</td>
-      <td>Image</td>
-      <td>Name</td>
-      <td>Description</td>
-   </tr>
-   <tr>
-      <td>1</td>
-      <td>Combination Ruler.jpg</td>
-      <td>Combination Ruler</td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>2</td>
-      <td>Scribe.jpg</td>
-      <td>Scribe</td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>3</td>
-      <td>Digital Calipers.jpg</td>
-      <td>Digital Calipers</td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>4</td>
-      <td>Center Punch.jpg</td>
-      <td>Center Punch</td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>5</td>
-      <td>Hack saw or Horizontal band saw.jpg</td>
-      <td>Hack saw or Horizontal band saw</td>
-      <td>Used for cutting the steel plate to size many methods could be used</td>
-   </tr>
-   <tr>
-      <td>6</td>
-      <td>Drill Press.jpg</td>
-      <td>Drill Press</td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>7</td>
-      <td>Drill bits.jpg</td>
-      <td>Drill bits</td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>8</td>
-      <td>chamfering bit.jpg</td>
-      <td>chamfering bit</td>
-      <td>For deburring drilled holes</td>
-   </tr>
-   <tr>
-      <td>9</td>
-      <td>3-4in Reamer.jpg</td>
-      <td>3-4in Reamer</td>
-      <td></td>
-   </tr>
-   <tr>
-      <td>10</td>
-      <td>Flat File.jpg</td>
-      <td>Flat File</td>
-      <td>Deburring and filing flats</td>
-   </tr>
-   <tr>
-      <td>11</td>
-      <td>Metal Lathe.jpg</td>
-      <td>Metal Lathe</td>
-      <td>For turning Auger gear shaft, </td>
-   </tr>
-</table>
-
 ## Materials
 <table>
    <tr>
@@ -214,6 +138,60 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
       <td>1-2 in x 3-1-2 in Tap Bolt</td>
       <td>Fully threaded bolt</td>
       <td>4</td>
+   </tr>
+</table>
+
+
+## Tools
+<table>
+   <tr>
+      <th>Item NO.</th>
+      <th>Image</th>
+      <th>Name</th>
+      <th>DESCRIPTION</th>
+      <th>QTY.</th>
+   </tr>
+   <tr>
+      <td>1</td>
+      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Wrench.jpg" width="100" alt="Bottom Plate"></td>
+      <td>3-4 in Wrench</td>
+      <td> or Adjustable Wrench</td>
+      <td>2</td>
+   </tr>
+   <tr>
+      <td>2</td>
+      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Wrench.jpg" width="100" alt="Top Plate"></td>
+      <td>7mm Wrench</td>
+      <td> or Adjustable Wrench</td>
+      <td>2</td>
+   </tr>
+   <tr>
+      <td>3</td>
+      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Wrench.jpg" width="100" alt="Nema 42 Stepper 4120 oz-in "></td>
+      <td>1-2 in Wrench</td>
+      <td> or Adjustabel Wrench</td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>4</td>
+      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Scrap of Steel Pipe.jpg" width="100" alt="Scrap of Steel Pipe"></td>
+      <td>Scrap of steel pipe</td>
+      <td>ID larger than 3/4 in</td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>5</td>
+      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bench Vise.png" width="100" alt="Bench Vise"></td>
+      <td>Bench Vise</td>
+      <td> or Press or possibly hammer and wood block</td>
+      <td>1</td>
+   </tr>
+   <tr>
+      <td>6</td>
+      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Allen Key.jpg" width="100" alt="Allen Key"></td>
+      <td>1-4 in Allen key</td>
+      <td></td>
+      <td>1</td>
    </tr>
 </table>
 
