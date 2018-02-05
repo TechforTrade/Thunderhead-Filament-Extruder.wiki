@@ -222,6 +222,6 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
 
 **Step 11:** Put the top plate with the motor and pinion into place.
 
-**Step 12:** Adjust the position of the motor so that the gears mesh well.
+**Step 12:** Adjust the position of the motor so that the gears mesh well and then tighten the 5-16 in socket cap screws with an Allen key and wrench.
 
 **Step 13:** Put the cover in place and secure the gear box with 4 1-2 in nuts.
