@@ -195,6 +195,33 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
    </tr>
 </table>
 
+## Assembly
 <a href="https://www.youtube.com/watch?v=EU_Ehg3ZJoY">
   <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger_Motor_and_Gear_Box_Thumb.jpg" alt="Auger Motor and Gear Box Assembly" style="width:400px;height:300px;border:0;">
 </a>
+
+**Step 1:** Attach the two auger gear support disks to the auger gear using M4 bolts, nuts and washers.
+
+**Step 2:** Press the auger gear shaft into the auger gear using a vice, press, or hammer. If using a hammer, protect the ends of the shaft with wood and use many lighter taps. Use a scrap of pipe to support the gear so that the end of the shaft can protrude from the gear while pressing into place. Make sure the shaft is aligned properly and centered on the hexagonal section of the shaft.
+
+**Step 3:** Add an auger gear spacer to the shaft above and below the gear.
+
+**Step 4:** Add 3 1/2 in washers to the round ended of the shaft and 1 1-2 in washer to the side with the square end.
+
+**Step 5:** Press a bronze flange bushing into the top plate with the flange on the bottom side (inside the gear box). Follow the advice above for pressing the bushing into position. Do not use a hammer if at all possible.
+
+**Step 6:** Bolt the motor onto the top plate using 5-16 in socket cap screws and nuts. Orient the motor so that the wires will exit the motor in a downward direction when the gear box is attached to the extrtuder. The two socket cap screws above the auger gear may need to be cut down so that they don't rub on the gear when assembled. Tighten only finger tight in this step.
+
+**Step 7:** Measure the depth of the shaft hole in the auger pinion and mark this distance on the stepper motor shaft. Press the pinion onto the stepper motor until it reaches the mark. This should be a nice tight fit. Adjustment and reprinting may be necessary if it doesn't fit properly.
+
+**Step 8:** Press a bronze flange into the bottom plate as in step 5. The flange should be inside of the gear box.
+
+**Step 9:** Insert the 4 1-2 in tap bolts from the bottom of the bottom plate. Then add 5 nuts onto each bolt. Tighten each of the nuts with a wrench as they are added.
+
+**Step 10:** Put the auger gear into position with the square end of the shaft pointed down.
+
+**Step 11:** Put the top plate with the motor and pinion into place.
+
+**Step 12:** Adjust the position of the motor so that the gears mesh well.
+
+**Step 13:** Put the cover in place and secure the gear box with 4 1-2 in nuts.
