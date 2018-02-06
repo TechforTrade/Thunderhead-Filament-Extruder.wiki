@@ -1,4 +1,4 @@
-[stl](https://drive.google.com/file/d/1SXexom2oiBDh8xJR2QDQjyBGySLBv4ds/view?usp=drivesdk)
+
 
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Motor and Gear Box.jpg" width="400" alt="Auger Motor and Gear Box">
 
