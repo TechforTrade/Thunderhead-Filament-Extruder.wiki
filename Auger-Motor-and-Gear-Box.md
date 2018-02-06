@@ -197,6 +197,14 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
    </tr>
 </table>
 
+## Building the Parts
+Go to [Special Parts - Auger Motor and Gear Box](https://not.sure.where.yet) for information on how to build the following parts:
+* Top Plate
+* Bottom Plate
+* Auger Gear Shaft
+* Auger Gear Support Disk
+* Gear Box Cover
+
 ## Assembly
 <a href="https://www.youtube.com/watch?v=EU_Ehg3ZJoY">
   <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger_Motor_and_Gear_Box_Thumb.jpg" alt="Auger Motor and Gear Box Assembly" style="width:400px;height:300px;border:0;">
