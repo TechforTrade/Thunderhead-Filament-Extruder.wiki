@@ -1,3 +1,5 @@
+[stl](https://drive.google.com/file/d/1SXexom2oiBDh8xJR2QDQjyBGySLBv4ds/view?usp=drivesdk)
+
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Motor and Gear Box.jpg" width="400" alt="Auger Motor and Gear Box">
 
 The auger motor and gear box are used to turn  the auger which pushes the plastic through the extruder. It is important that the top and bottom plates are laid out and drilled accurately so that everything lines up when when assembled.
