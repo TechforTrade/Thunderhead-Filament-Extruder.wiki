@@ -7,140 +7,180 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
 ***
 
 ## Materials
-<table>
-   <tr>
-      <th>ITEM NO.</th>
-      <th>Image</th>
-      <th>Name</th>
-      <th>DESCRIPTION</th>
-      <th>QTY.</th>
-   </tr>
-   <tr>
-      <td>1</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bottom Plate.jpg" width="100" alt="Bottom Plate"></td>
-      <td>Bottom Plate</td>
-      <td>Make from 1/4"x5" flat bar steel</td>
-      <td>1</td>
-   </tr>
-   <tr>
-      <td>2</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Top Plate.jpg" width="100" alt="Top Plate"></td>
-      <td>Top Plate</td>
-      <td>Make from 1/4"x5" flat bar, steel</td>
-      <td>1</td>
-   </tr>
-   <tr>
-      <td>3</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nema 42 Stepper 4120 oz-in .jpg" width="100" alt="Nema 42 Stepper 4120 oz-in "></td>
-      <td>Nema 42 Stepper 4120 oz-in </td>
-      <td>Available with driver here: http://www.longs-motor.com/</td>
-      <td>1</td>
-   </tr>
-   <tr>
-      <td>4</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Flange  Bushing 1-2 in ID x 3-4 in OD x 1-2 in long.jpg" width="100" alt="Flange  Bushing 1-2 in ID x 3-4 in OD x 1-2 in long"></td>
-      <td>Flange  Bushing 1-2 in ID x 3-4 in OD x 1-2 in long</td>
-      <td>Bronze flange bushings</td>
-      <td>2</td>
-   </tr>
-   <tr>
-      <td>5</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Washer 1-2 in.jpg" width="100" alt="Washer 1-2 in"></td>
-      <td>Washer 1-2 in</td>
-      <td></td>
-      <td>4</td>
-   </tr>
-   <tr>
-      <td>6</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear Box Cover.jpg" width="100" alt="Gear Box Cover"></td>
-      <td>Gear Box Cover</td>
-      <td>Make from sheet metal 20 guage or similar</td>
-      <td>1</td>
-   </tr>
-   <tr>
-      <td>7</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear.jpg" width="100" alt="Auger Gear"></td>
-      <td>Auger Gear</td>
-      <td>Print from PLA</td>
-      <td>1</td>
-   </tr>
-   <tr>
-      <td>8</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut 5-16 in.jpg" width="100" alt="Nut 5-16 in"></td>
-      <td>Nut 5-16 in</td>
-      <td></td>
-      <td>4</td>
-   </tr>
-   <tr>
-      <td>9</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket Cap Screw 5-16 in x 1-1-4 in.jpg" width="100" alt="Socket Cap Screw 5-16 in x 1-1-4 in"></td>
-      <td>Socket Cap Screw 5-16 in x 1-1-4 in</td>
-      <td></td>
-      <td>4</td>
-   </tr>
-   <tr>
-      <td>10</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear Shaft.jpg" width="100" alt="Auger Gear Shaft"></td>
-      <td>Auger Gear Shaft</td>
-      <td>Turn from 3/4in steel hex shaft</td>
-      <td>1</td>
-   </tr>
-   <tr>
-      <td>11</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear Support Disk.jpg" width="100" alt="Auger Gear Support Disk"></td>
-      <td>Auger Gear Support Disk</td>
-      <td>Make from 16 gauge or thicker</td>
-      <td>2</td>
-   </tr>
-   <tr>
-      <td>12</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M4 nut.jpg" width="100" alt="M4 nut"></td>
-      <td>M4 nut</td>
-      <td></td>
-      <td>6</td>
-   </tr>
-   <tr>
-      <td>13</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M4 Washer.jpg" width="100" alt="M4 Washer"></td>
-      <td>M4 Washer</td>
-      <td></td>
-      <td>12</td>
-   </tr>
-   <tr>
-      <td>14</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M4 Hex Bolt 35mm Long.jpg" width="100" alt="M4 Hex Bolt 35mm Long"></td>
-      <td>M4 Hex Bolt 35mm Long</td>
-      <td></td>
-      <td>6</td>
-   </tr>
-   <tr>
-      <td>15</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear Spacer.jpg" width="100" alt="Auger Gear Spacer"></td>
-      <td>Auger Gear Spacer</td>
-      <td>Print</td>
-      <td>2</td>
-   </tr>
-   <tr>
-      <td>16</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Pinion.jpg" width="100" alt="Auger Pinion"></td>
-      <td>Auger Pinion</td>
-      <td>Print from ABS will be exposed to high temp</td>
-      <td>1</td>
-   </tr>
-   <tr>
-      <td>17</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/1-2 in STEEL HEX NUT.jpg" width="100" alt="1-2 in STEEL HEX NUT"></td>
-      <td>1-2 in STEEL HEX NUT</td>
-      <td></td>
-      <td>24</td>
-   </tr>
-   <tr>
-      <td>18</td>
-      <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/1-2 in x 3-1-2 in Tap Bolt.jpg" width="100" alt="1-2 in x 3-1-2 in Tap Bolt"></td>
-      <td>1-2 in x 3-1-2 in Tap Bolt</td>
-      <td>Fully threaded bolt</td>
-      <td>4</td>
-   </tr>
+
+<table id = "BOM">
+  <tr>
+    <th>Item No.</th>
+    <th>Image</th>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Source</th>
+    <th>Files</th>
+    <th>Qty</th>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear Shaft.jpg" width="100" alt="Auger Gear Shaft"></td>
+    <td>Auger Gear Shaft</td>
+    <td>Turn from 3/4in steel hex shaft</td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1jLnAeZNJHMBueIDwp_RCrw-Dv3HKyf0k">step</a>, <a href = "https://drive.google.com/uc?export=download&id=1EZNXxKQoIh86qERb9oDbYx3EE93_ZPul">pdf drawing</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bottom Plate.jpg" width="100" alt="Bottom Plate"></td>
+    <td>Bottom Plate</td>
+    <td>Make from 1/4"x5" flat bar steel</td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1VFoEWZtbeO2jB_6nDEd_LYEIV9TC6BQP">step</a>, <a href = "https://drive.google.com/uc?export=download&id=1Wiya-DuVa1i6binSfH8RsR-Lw8BrUBKR">pdf drawing</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Top Plate.jpg" width="100" alt="Top Plate"></td>
+    <td>Top Plate</td>
+    <td>Make from 1/4"x5" flat bar, steel</td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=15TSen7WbTW_6k9w1mlbDLZX6O7Wi0gv6">step</a>, <a href = "https://drive.google.com/uc?export=download&id=1PcWlLhyobDg-9yytqhlB5NlW0QfPeMP9">pdf drawing</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear Box Cover.jpg" width="100" alt="Gear Box Cover"></td>
+    <td>Gear Box Cover</td>
+    <td>Make from sheet metal 20 guage or similar</td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1qHC8QdVxOf__AxZYgrkbWRDfZpady_Ek">step</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear Support Disk.jpg" width="100" alt="Auger Gear Support Disk"></td>
+    <td>Auger Gear Support Disk</td>
+    <td>Make from 16 gauge or thicker</td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1bxoWUC1R7suVjT3gkm8--1VTrD71tAzY">step</a></td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear.jpg" width="100" alt="Auger Gear"></td>
+    <td>Auger Gear</td>
+    <td>Print from PLA</td>
+    <td>Printed</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1BFSSHj6e2TShIzDEyG5iKlQMVNHpfgGu">stl</a>, <a href = "https://drive.google.com/uc?export=download&id=1ZtstzKhyC2jr4ViH2WL-CUmLOE3lT5Z3">step</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear Spacer.jpg" width="100" alt="Auger Gear Spacer"></td>
+    <td>Auger Gear Spacer</td>
+    <td>Print</td>
+    <td>Printed</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1Nxh1YcZw33lPi5HjdeAfA9uJafQ3Qtgk">stl</a>, <a href = "https://drive.google.com/uc?export=download&id=15dU_x_E4CeNTFrZEEV3aVaptQOdTdK23">step</a></td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Pinion.jpg" width="100" alt="Auger Pinion"></td>
+    <td>Auger Pinion</td>
+    <td>Print from ABS will be exposed to high temp</td>
+    <td>Printed</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1l8K-hs8slzLB0yiPR5J_BmEA2u20izV5">stl</a>, <a href = "https://drive.google.com/uc?export=download&id=192J4_QLSAsC0abNrb2ErIp3cE7h9lERv">step</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Flange  Bushing 1-2 in ID x 3-4 in OD x 1-2 in long.jpg" width="100" alt="Flange  Bushing 1-2 in ID x 3-4 in OD x 1-2 in long"></td>
+    <td>Flange  Bushing 1-2 in ID x 3-4 in OD x 1-2 in long</td>
+    <td>Bronze flange bushings</td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=10frHLJ_oM1FLiYN7r3CQjcZeLb76GSgm">step</a></td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/1-2 in STEEL HEX NUT.jpg" width="100" alt="1-2 in STEEL HEX NUT"></td>
+    <td>1-2 in STEEL HEX NUT</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1v3uTb7kc6kGlucxjIrcRMJQTOQfVvng_">step</a></td>
+    <td>24</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/1-2 in x 3-1-2 in Tap Bolt.jpg" width="100" alt="1-2 in x 3-1-2 in Tap Bolt"></td>
+    <td>1-2 in x 3-1-2 in Tap Bolt</td>
+    <td>Fully threaded bolt</td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1zqiUnbRk2hqhDqrDHOL9CTC0hLgX2ZrG">step</a></td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M4 Hex Bolt 35mm Long.jpg" width="100" alt="M4 Hex Bolt 35mm Long"></td>
+    <td>M4 Hex Bolt 35mm Long</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=14tLDnaGDTl67VgYg3WkBH7yvRGpGlprV">step</a></td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M4 nut.jpg" width="100" alt="M4 nut"></td>
+    <td>M4 nut</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1ie8LxX0yMuoACGLFq-yTuFejmWC85AsA">step</a></td>
+    <td>6</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M4 Washer.jpg" width="100" alt="M4 Washer"></td>
+    <td>M4 Washer</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1oqiSBhEt1BS3Mlh5QiYOBX1a_TByreXd">step</a></td>
+    <td>12</td>
+  </tr>
+  <tr>
+    <td>15</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut 5-16 in.jpg" width="100" alt="Nut 5-16 in"></td>
+    <td>Nut 5-16 in</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1skTprPkTw21Lm0qFjXZPcR1nPsj7ZO1-">step</a></td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket Cap Screw 5-16 in x 1-1-4 in.jpg" width="100" alt="Socket Cap Screw 5-16 in x 1-1-4 in"></td>
+    <td>Socket Cap Screw 5-16 in x 1-1-4 in</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1W6kSAKdNF1ZhU4bNCSakjLMga-K9C8v8">step</a></td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>17</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Washer 1-2 in.jpg" width="100" alt="Washer 1-2 in"></td>
+    <td>Washer 1-2 in</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=10dcfBoQyZiMFDHB_5aczGi3JdqvX1uv6">step</a></td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td>18</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nema 42 Stepper 4120 oz-in.jpg" width="100" alt="Nema 42 Stepper 4120 oz-in"></td>
+    <td>Nema 42 Stepper 4120 oz-in</td>
+    <td>Available with driver here: http://www.longs-motor.com/</td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1Ir3PJd17U2MKAO8Sk-o9RTICiE5BhA_J">step</a></td>
+    <td>1</td>
+  </tr>
+
 </table>
 
 
