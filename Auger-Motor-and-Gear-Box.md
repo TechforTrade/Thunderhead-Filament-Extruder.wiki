@@ -27,6 +27,7 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
     <td><a href = "https://drive.google.com/uc?export=download&id=1jLnAeZNJHMBueIDwp_RCrw-Dv3HKyf0k">step</a>, <a href = "https://drive.google.com/uc?export=download&id=1EZNXxKQoIh86qERb9oDbYx3EE93_ZPul">pdf drawing</a></td>
     <td>1</td>
   </tr>
+<div id = "cust sect">
   <tr>
     <td>2</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bottom Plate.jpg" width="100" alt="Bottom Plate"></td>
@@ -36,6 +37,7 @@ The auger motor and gear box are used to turn  the auger which pushes the plasti
     <td><a href = "https://drive.google.com/uc?export=download&id=1VFoEWZtbeO2jB_6nDEd_LYEIV9TC6BQP">step</a>, <a href = "https://drive.google.com/uc?export=download&id=1Wiya-DuVa1i6binSfH8RsR-Lw8BrUBKR">pdf drawing</a></td>
     <td>1</td>
   </tr>
+</div>
   <tr>
     <td>3</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Top Plate.jpg" width="100" alt="Top Plate"></td>
