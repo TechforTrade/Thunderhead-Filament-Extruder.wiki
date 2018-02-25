@@ -14,7 +14,6 @@ and End comments.
 ## Bill of Materials
 <table>
   <tr>
-    <th>Item No.</th>
     <th>Image</th>
     <th>Name</th>
     <th>Description</th>
@@ -24,7 +23,6 @@ and End comments.
   </tr>
 <!-- Begin scripted BOM table rows -->
   <tr>
-    <td>1</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel.jpg" width="100" alt="Barrel"></td>
     <td>Barrel</td>
     <td>Make from 0.5 in ID DOM steel</td>
@@ -33,7 +31,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>2</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bolt%209-16%20in%20x%201%20in.jpg" width="100" alt="Bolt 9-16 in x 1 in"></td>
     <td>Bolt 9-16 in x 1 in</td>
     <td>Can be a bit difficult to find. Could be made on lathe.</td>
@@ -42,7 +39,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>3</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Breaker%20Plate.jpg" width="100" alt="Breaker Plate"></td>
     <td>Breaker Plate</td>
     <td>Make from 1/2 in aluminium bar</td>
@@ -51,7 +47,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>4</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Cooling%20Tube.jpg" width="100" alt="Cooling Tube"></td>
     <td>Cooling Tube</td>
     <td>Make from 3/8 in OD 1/4in ID brass tube</td>
@@ -60,7 +55,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>5</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Feed%20Throat.jpg" width="100" alt="Feed Throat"></td>
     <td>Feed Throat</td>
     <td>Make from 0.5 ID DOM Steel</td>
@@ -69,7 +63,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>6</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater%20Zone%203.jpg" width="100" alt="Heater Zone 3"></td>
     <td>Heater Zone 3</td>
     <td>Make from fiberglass insulated nichrome wire.</td>
@@ -78,7 +71,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>7</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater%20Zone%204.jpg" width="100" alt="Heater Zone 4"></td>
     <td>Heater Zone 4</td>
     <td>Make from fiberglass insulated nichrome wire.</td>
@@ -87,7 +79,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>8</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater%20Zone%205.jpg" width="100" alt="Heater Zone 5"></td>
     <td>Heater Zone 5</td>
     <td>Make from fiberglass insulated nichrome wire.</td>
@@ -96,7 +87,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>9</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper.jpg" width="100" alt="Hopper"></td>
     <td>Hopper</td>
     <td>Weld from 1/8 x 2 in flat bar and 3/4 x 1/8 in angle</td>
@@ -105,7 +95,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>10</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nozzle.jpg" width="100" alt="Nozzle"></td>
     <td>Nozzle</td>
     <td>make from 1/2 in brass rod</td>
@@ -114,7 +103,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>11</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Floor%20Flange%201%20in.jpg" width="100" alt="Floor Flange 1 in"></td>
     <td>Floor Flange 1 in</td>
     <td></td>
@@ -123,7 +111,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>12</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heating%20Tape%201-2%20in%20x%2024%20in%20104%20watt.jpg" width="100" alt="Heating Tape 1-2 in x 24 in 104 watt"></td>
     <td>Heating Tape 1-2 in x 24 in 104 watt</td>
     <td>briskheat.com BIH051020L or BIH052020L depending on voltage</td>
@@ -132,7 +119,6 @@ and End comments.
     <td>2</td>
   </tr>
   <tr>
-    <td>13</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Insulation.jpg" width="100" alt="Insulation"></td>
     <td>Insulation</td>
     <td>High temp insulation e.g. https://www.grainger.com/product/OWENS-CORNING-1-Thick-4LFD2</td>
@@ -141,7 +127,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>14</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Merchant%20Coupling%201-2%20in.jpg" width="100" alt="Merchant Coupling 1-2 in"></td>
     <td>Merchant Coupling 1-2 in</td>
     <td>This type of coupling has straight (NOT TAPERED!) threads all the way through.</td>
@@ -150,7 +135,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>15</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%201-4%20in.jpg" width="100" alt="Nut 1-4 in"></td>
     <td>Nut 1-4 in</td>
     <td></td>
@@ -159,7 +143,6 @@ and End comments.
     <td>4</td>
   </tr>
   <tr>
-    <td>16</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Pipe%20Nipple%201%20in%20Short.jpg" width="100" alt="Pipe Nipple 1 in Short"></td>
     <td>Pipe Nipple 1 in Short</td>
     <td>Just long enough to leave about 1/2in between the floor flange and reducer.</td>
@@ -168,7 +151,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>17</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Pipe%20Reducer%201%20to%201-2%20in.jpg" width="100" alt="Pipe Reducer 1 to 1-2 in"></td>
     <td>Pipe Reducer 1 to 1-2 in</td>
     <td></td>
@@ -177,7 +159,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>18</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Set%20Screw%20M4%20x%208%20mm.jpg" width="100" alt="Set Screw M4 x 8 mm"></td>
     <td>Set Screw M4 x 8 mm</td>
     <td></td>
@@ -186,7 +167,6 @@ and End comments.
     <td>3</td>
   </tr>
   <tr>
-    <td>19</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Ship%20Auger%201-2%20in%20x%2018%20in.jpg" width="100" alt="Ship Auger 1-2 in x 18 in"></td>
     <td>Ship Auger 1-2 in x 18 in</td>
     <td>WoodOwl.com recommended for larger 7/16 in shank size.</td>
@@ -195,7 +175,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>20</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/socket.jpg" width="100" alt="socket"></td>
     <td>socket</td>
     <td>Pick size to fit auger shank. 3/8 in drive.</td>
@@ -204,7 +183,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>21</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket%20Cap%20Screw%20M3%20x%2016mm.jpg" width="100" alt="Socket Cap Screw M3 x 16mm"></td>
     <td>Socket Cap Screw M3 x 16mm</td>
     <td></td>
@@ -213,7 +191,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>22</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Spring%20Pin%201-8in%20x%201-2%20in.jpg" width="100" alt="Spring Pin 1-8in x 1-2 in"></td>
     <td>Spring Pin 1-8in x 1-2 in</td>
     <td></td>
@@ -222,7 +199,6 @@ and End comments.
     <td>2</td>
   </tr>
   <tr>
-    <td>23</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Thermistor.jpg" width="100" alt="Thermistor"></td>
     <td>Thermistor</td>
     <td></td>
@@ -231,7 +207,6 @@ and End comments.
     <td>5</td>
   </tr>
   <tr>
-    <td>24</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/U%20bolt%201-4in.jpg" width="100" alt="U bolt 1-4in"></td>
     <td>U bolt 1-4in</td>
     <td>U center to center distance is 1.25in</td>
