@@ -25,15 +25,6 @@ and End comments.
 <!-- Begin scripted BOM table rows -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper.jpg" width="100" alt="Hopper"></td>
-    <td>Hopper</td>
-    <td>Weld from 1/8 x 2 in flat bar and 3/4 x 1/8 in angle</td>
-    <td></td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1b50sXYFfBH0l2nhbh3cIkg9VE5IWu23D">step</a></td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td>2</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel.jpg" width="100" alt="Barrel"></td>
     <td>Barrel</td>
     <td>Make from 0.5 in ID DOM steel</td>
@@ -42,7 +33,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>3</td>
+    <td>2</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bolt%209-16%20in%20x%201%20in.jpg" width="100" alt="Bolt 9-16 in x 1 in"></td>
     <td>Bolt 9-16 in x 1 in</td>
     <td>Can be a bit difficult to find. Could be made on lathe.</td>
@@ -51,7 +42,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td>3</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Breaker%20Plate.jpg" width="100" alt="Breaker Plate"></td>
     <td>Breaker Plate</td>
     <td>Make from 1/2 in aluminium bar</td>
@@ -60,7 +51,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>5</td>
+    <td>4</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Cooling%20Tube.jpg" width="100" alt="Cooling Tube"></td>
     <td>Cooling Tube</td>
     <td>Make from 3/8 in OD 1/4in ID brass tube</td>
@@ -69,7 +60,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>6</td>
+    <td>5</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Feed%20Throat.jpg" width="100" alt="Feed Throat"></td>
     <td>Feed Throat</td>
     <td>Make from 0.5 ID DOM Steel</td>
@@ -78,7 +69,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>7</td>
+    <td>6</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater%20Zone%203.jpg" width="100" alt="Heater Zone 3"></td>
     <td>Heater Zone 3</td>
     <td>Make from fiberglass insulated nichrome wire.</td>
@@ -87,7 +78,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>8</td>
+    <td>7</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater%20Zone%204.jpg" width="100" alt="Heater Zone 4"></td>
     <td>Heater Zone 4</td>
     <td>Make from fiberglass insulated nichrome wire.</td>
@@ -96,12 +87,21 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td>9</td>
+    <td>8</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater%20Zone%205.jpg" width="100" alt="Heater Zone 5"></td>
     <td>Heater Zone 5</td>
     <td>Make from fiberglass insulated nichrome wire.</td>
     <td>Made</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1OBNk8N328mS5zDvxqHB9NJkIeug8KqXz">step</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper.jpg" width="100" alt="Hopper"></td>
+    <td>Hopper</td>
+    <td>Weld from 1/8 x 2 in flat bar and 3/4 x 1/8 in angle</td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1b50sXYFfBH0l2nhbh3cIkg9VE5IWu23D">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -270,6 +270,7 @@ Go to [Making the Parts - Extruder Body](https://github.com/TechforTrade/Thunder
 * Heater Zone 3
 * Heater Zone 4
 * Heater Zone 5
+* Hopper
 <!-- End scripted Making The Parts section -->
 
 ## Assembly

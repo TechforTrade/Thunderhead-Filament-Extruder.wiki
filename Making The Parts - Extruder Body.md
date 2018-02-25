@@ -14,6 +14,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 7. [Heater Zone 3](#heater-zone-3)
 8. [Heater Zone 4](#heater-zone-4)
 9. [Heater Zone 5](#heater-zone-5)
+10. [Hopper](#hopper)
 <!-- End TOC -->
 ***
 
@@ -228,5 +229,36 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 
 <!-- Start Made Parts - Heater Zone 5 process -->
 <!-- End Made Parts - Heater Zone 5 process -->
+***
+
+## Hopper
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper.jpg" width="400" alt="Hopper">
+<!-- Start Made Parts - Hopper description -->
+<!-- End Made Parts - Hopper description -->
+
+### Drawings
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 0.jpg" width="400" alt="Hopper-Drawing-0">
+
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 1.jpg" width="400" alt="Hopper-Drawing-1">
+
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 2.jpg" width="400" alt="Hopper-Drawing-2">
+
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 3.jpg" width="400" alt="Hopper-Drawing-3">
+
+### Tools
+<table> 
+  <tr>
+    <th>Item No.</th>
+    <th>Image</th>
+    <th>Name</th>
+  </tr>
+<!-- Start Made Parts - Hopper auto generated tools -->
+<!-- End Made Parts - Hopper auto generated tools -->
+<!-- Start Made Parts - Hopper custom tools -->
+<!-- End Made Parts - Hopper custom tools -->
+</table>
+
+<!-- Start Made Parts - Hopper process -->
+<!-- End Made Parts - Hopper process -->
 ***
 
