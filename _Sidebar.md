@@ -5,6 +5,7 @@
 * [Plastic Extrusion](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Plastic-Extrusion)
 
 **Build Documentation:**
+* [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
 
 * [Overview and BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Overview-and-BOM)
 * [Control Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Control-Box)
