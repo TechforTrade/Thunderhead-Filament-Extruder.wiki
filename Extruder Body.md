@@ -29,7 +29,7 @@ and End comments.
     <td>Barrel</td>
     <td>Make from 0.5 in ID DOM steel</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1-esmVJE66U2adFjVCiwGPsgD2CO1me3T">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1-esmVJE66U2adFjVCiwGPsgD2CO1me3T">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=13DogS1VIzy96-H03_ZHO8KXV09xIlIF6">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -38,7 +38,7 @@ and End comments.
     <td>Bolt 9-16 in x 1 in</td>
     <td>Can be a bit difficult to find. Could be made on lathe.</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1XW4EiQC8MzSqKdxWkAzBaHpXvkqgm5Vg">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1XW4EiQC8MzSqKdxWkAzBaHpXvkqgm5Vg">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1zKlIkR1jdjC-kUsXOXfcOgBjCJuvIj60">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -56,7 +56,7 @@ and End comments.
     <td>Cooling Tube</td>
     <td>Make from 3/8 in OD 1/4in ID brass tube</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1xtlXvzCSuJvAoSczCSICRElH_Gt1OM6r">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1xtlXvzCSuJvAoSczCSICRElH_Gt1OM6r">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1nknq6DBsU3gGHyYuQ4V8740hMZUWZrI-">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -65,7 +65,7 @@ and End comments.
     <td>Feed Throat</td>
     <td>Make from 0.5 ID DOM Steel</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1tU1WNffMgrVk7IPzsntc5irReJaa4aX4">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1tU1WNffMgrVk7IPzsntc5irReJaa4aX4">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ruUQ4uVrVzuASteBsHWbA8iecD_67jjZ">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -101,7 +101,7 @@ and End comments.
     <td>Hopper</td>
     <td>Weld from 1/8 x 2 in flat bar and 3/4 x 1/8 in angle</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1b50sXYFfBH0l2nhbh3cIkg9VE5IWu23D">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1b50sXYFfBH0l2nhbh3cIkg9VE5IWu23D">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ip89QJIcbaQax76YIipysHr-AWfucaSn">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -110,7 +110,7 @@ and End comments.
     <td>Nozzle</td>
     <td>make from 1/2 in brass rod</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=19OadMZS7tUYBdu1m-bDftM0UHtElvLCu">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=19OadMZS7tUYBdu1m-bDftM0UHtElvLCu">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1i20mw7h0ucdywoX-LlGrkybEH1jwfjVq">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
