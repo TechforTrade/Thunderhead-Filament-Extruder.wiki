@@ -227,7 +227,47 @@ and End comments.
 <!-- Begin scripted Tools For Assembly table rows -->
   <tr>
     <td>1</td>
-    <td></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="400" alt="Allen Key 2 mm"></td>
+    <td>Allen Key 2 mm</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="400" alt="Allen Key 2.5 mm"></td>
+    <td>Allen Key 2.5 mm</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hammer.jpg" width="400" alt="Hammer"></td>
+    <td>Hammer</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Nail%20Punch.jpg" width="400" alt="Nail Punch"></td>
+    <td>Nail Punch</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pipe%20Wrench.jpg" width="400" alt="Pipe Wrench"></td>
+    <td>Pipe Wrench</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 11 mm"></td>
+    <td>Wrench 11 mm</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 13-16 in"></td>
+    <td>Wrench 13-16 in</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 7-16 in"></td>
+    <td>Wrench 7-16 in</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 8 mm"></td>
     <td>Wrench 8 mm</td>
   </tr>
 <!-- End scripted Tools For Assembly table rows -->
@@ -255,5 +295,11 @@ Go to [Making the Parts - Extruder Body](https://github.com/TechforTrade/Thunder
 <!-- Begin Steps section -->
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
+***
+### Attributions for images used on this page
 
+By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
+By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
+By <a href="//commons.wikimedia.org/w/index.php?title=User:Butch&amp;action=edit&amp;redlink=1" class="new" title="User:Butch (page does not exist)">Butch</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=27623453">Link</a>
+By <a href="//commons.wikimedia.org/w/index.php?title=User:TheAdcomGroup&amp;action=edit&amp;redlink=1" class="new" title="User:TheAdcomGroup (page does not exist)">RIDGID</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=19872101">Link</a>
 <!-- End Image Attribution section -->

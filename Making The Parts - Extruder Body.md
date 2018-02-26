@@ -34,6 +34,31 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Barrel auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
+    <td>Metal Lathe</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Reamer.jpg" width="100" alt="Reamer 1-2 in"></td>
+    <td>Reamer 1-2 in</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Taps.jpg" width="100" alt="Tap 9-16 12 tpi"></td>
+    <td>Tap 9-16 12 tpi</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
 <!-- End Made Parts - Barrel auto generated tools -->
 <!-- Start Made Parts - Barrel custom tools -->
 <!-- End Made Parts - Barrel custom tools -->
@@ -59,6 +84,51 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Feed Throat auto generated tools -->
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
+    <td>Metal Lathe</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Reamer.jpg" width="100" alt="Reamer 1-2 in"></td>
+    <td>Reamer 1-2 in</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Angle%20Grinder.jpg" width="100" alt="Angle Grinder"></td>
+    <td>Angle Grinder</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
 <!-- End Made Parts - Feed Throat auto generated tools -->
 <!-- Start Made Parts - Feed Throat custom tools -->
 <!-- End Made Parts - Feed Throat custom tools -->
@@ -81,6 +151,51 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Breaker Plate auto generated tools -->
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-16 in"></td>
+    <td>Drill Bit 1-16 in</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Taps.jpg" width="100" alt="Tap 3 mm"></td>
+    <td>Tap 3 mm</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill bit 3-32 in"></td>
+    <td>Drill bit 3-32 in</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press%20Vice.jpg" width="100" alt="Drill Press Vise"></td>
+    <td>Drill Press Vise</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
 <!-- End Made Parts - Breaker Plate auto generated tools -->
 <!-- Start Made Parts - Breaker Plate custom tools -->
 <!-- End Made Parts - Breaker Plate custom tools -->
@@ -106,6 +221,51 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Nozzle auto generated tools -->
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
+    <td>Metal Lathe</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Taps.jpg" width="100" alt="Tap 3-8 in 16 tpi"></td>
+    <td>Tap 3-8 in 16 tpi</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 5-16 in"></td>
+    <td>Drill Bit 5-16 in</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-4 in"></td>
+    <td>Drill Bit 1-4 in</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit - 4mm"></td>
+    <td>Drill Bit - 4mm</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
 <!-- End Made Parts - Nozzle auto generated tools -->
 <!-- Start Made Parts - Nozzle custom tools -->
 <!-- End Made Parts - Nozzle custom tools -->
@@ -131,6 +291,51 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Bolt 9-16 in x 1 in auto generated tools -->
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press%20Vice.jpg" width="100" alt="Drill Press Vise"></td>
+    <td>Drill Press Vise</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 5-16 in"></td>
+    <td>Drill Bit 5-16 in</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Taps.jpg" width="100" alt="Tap 3-8 in 16 tpi"></td>
+    <td>Tap 3-8 in 16 tpi</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/4FlutedCountersink.jpg" width="100" alt="Countersink bit"></td>
+    <td>Countersink bit</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
 <!-- End Made Parts - Bolt 9-16 in x 1 in auto generated tools -->
 <!-- Start Made Parts - Bolt 9-16 in x 1 in custom tools -->
 <!-- End Made Parts - Bolt 9-16 in x 1 in custom tools -->
@@ -156,6 +361,41 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Cooling Tube auto generated tools -->
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Die.jpg" width="100" alt="Die 3-8 in 16 tpi"></td>
+    <td>Die 3-8 in 16 tpi</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
+    <td>Metal Lathe</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pipe%20Bender.jpg" width="100" alt="Pipe Bender"></td>
+    <td>Pipe Bender</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
 <!-- End Made Parts - Cooling Tube auto generated tools -->
 <!-- Start Made Parts - Cooling Tube custom tools -->
 <!-- End Made Parts - Cooling Tube custom tools -->
@@ -178,6 +418,26 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Heater Zone 3 auto generated tools -->
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Soldering%20Iron.jpg" width="100" alt="Soldering Iron"></td>
+    <td>Soldering Iron</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Solder.jpg" width="100" alt="Solder"></td>
+    <td>Solder</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Wire%20Cutters.jpg" width="100" alt="Wire Cutters"></td>
+    <td>Wire Cutters</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Steel_ruler_closeup.jpg" width="100" alt="Ruler"></td>
+    <td>Ruler</td>
+  </tr>
 <!-- End Made Parts - Heater Zone 3 auto generated tools -->
 <!-- Start Made Parts - Heater Zone 3 custom tools -->
 <!-- End Made Parts - Heater Zone 3 custom tools -->
@@ -200,6 +460,26 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Heater Zone 4 auto generated tools -->
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Wire%20Cutters.jpg" width="100" alt="Wire Cutters"></td>
+    <td>Wire Cutters</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Solder.jpg" width="100" alt="Solder"></td>
+    <td>Solder</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Soldering%20Iron.jpg" width="100" alt="Soldering Iron"></td>
+    <td>Soldering Iron</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Steel_ruler_closeup.jpg" width="100" alt="Ruler"></td>
+    <td>Ruler</td>
+  </tr>
 <!-- End Made Parts - Heater Zone 4 auto generated tools -->
 <!-- Start Made Parts - Heater Zone 4 custom tools -->
 <!-- End Made Parts - Heater Zone 4 custom tools -->
@@ -222,6 +502,26 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Heater Zone 5 auto generated tools -->
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Solder.jpg" width="100" alt="Solder"></td>
+    <td>Solder</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Soldering%20Iron.jpg" width="100" alt="Soldering Iron"></td>
+    <td>Soldering Iron</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Wire%20Cutters.jpg" width="100" alt="Wire Cutters"></td>
+    <td>Wire Cutters</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Steel_ruler_closeup.jpg" width="100" alt="Ruler"></td>
+    <td>Ruler</td>
+  </tr>
 <!-- End Made Parts - Heater Zone 5 auto generated tools -->
 <!-- Start Made Parts - Heater Zone 5 custom tools -->
 <!-- End Made Parts - Heater Zone 5 custom tools -->
@@ -253,6 +553,61 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper auto generated tools -->
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Steel_ruler_closeup.jpg" width="100" alt="Ruler"></td>
+    <td>Ruler</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-4 in"></td>
+    <td>Drill Bit 1-4 in</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Oxy-Acetylene_welding_set.jpg" width="100" alt="Welding Equipment"></td>
+    <td>Welding Equipment</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Round.jpg" width="100" alt="File - Round"></td>
+    <td>File - Round</td>
+  </tr>
 <!-- End Made Parts - Hopper auto generated tools -->
 <!-- Start Made Parts - Hopper custom tools -->
 <!-- End Made Parts - Hopper custom tools -->
@@ -262,3 +617,24 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Hopper process -->
 ***
 
+***
+### Attributions for images used on this page
+
+By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
+By <a href="//commons.wikimedia.org/w/index.php?title=User:Taku89&amp;action=edit&amp;redlink=1" class="new" title="User:Taku89 (page does not exist)">Taku89</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=17548191">Link</a>
+By <a href="https://de.wikipedia.org/wiki/Benutzer:KMJ" class="extiw" title="de:Benutzer:KMJ">KMJ</a> - <span style="border:1px dotted #FC0;padding:0 4px"><a href="https://de.wikipedia.org/wiki/File:Gewindeschneider_01_KMJ.jpg" class="extiw" title="de:File:Gewindeschneider 01 KMJ.jpg">Gewindeschneider 01 KMJ.jpg</a></span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1304397">Link</a>
+By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+By <a href="//commons.wikimedia.org/w/index.php?title=User:Team_Metabo_OS&amp;action=edit&amp;redlink=1" class="new" title="User:Team Metabo OS (page does not exist)">Team Metabo OS</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=33835792">Link</a>
+By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
+Twist Drill Bit by andersen_mrjh https://www.flickr.com/photos/75793838@N08/6954963717
+By Allant - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4952336">Link</a>
+By <a href="//commons.wikimedia.org/wiki/User:19Tarrestnom65" title="User:19Tarrestnom65">19Tarrestnom65</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=38793448">Link</a>
+By Glenn McKechnie - Photo taken by the author in an engineering workshop. The vice is sitting on the table of a drill press, <a href="https://creativecommons.org/licenses/by-sa/2.5" title="Creative Commons Attribution-Share Alike 2.5">CC BY-SA 2.5</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=305027">Link</a>
+Twist Drill Bit by anderson_mrjh at https://www.flickr.com/photos/75793838@N08/6954963717
+By The original uploader was <a href="https://en.wikipedia.org/wiki/User:Graibeard" class="extiw" title="wikipedia:User:Graibeard">Graibeard</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a> - Transferred from <span class="plainlinks"><a class="external text" href="//en.wikipedia.org">en.wikipedia</a></span> to Commons., <a href="https://creativecommons.org/licenses/by-sa/2.0" title="Creative Commons Attribution-Share Alike 2.0">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=2181299">Link</a>
+By <a href="//commons.wikimedia.org/wiki/User:Cal.on" title="User:Cal.on">Cal.on</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=6443135">Link</a>
+By <a href="https://nl.wikipedia.org/wiki/User:Martink" class="extiw" title="nl:User:Martink">Martink</a> from <a href="https://nl.wikipedia.org/wiki/" class="extiw" title="nl:">nl</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1768912">Link</a>
+By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
+By <a href="//commons.wikimedia.org/wiki/User:Ejay" title="User:Ejay">Ejay</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=3580052">Link</a>
+By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
+Round File by Luke Milburn at: https://www.flickr.com/photos/129209751@N07/15765164292/in/photostream/
