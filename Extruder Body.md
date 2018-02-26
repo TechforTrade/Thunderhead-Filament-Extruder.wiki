@@ -275,7 +275,7 @@ and End comments.
 
 ## Making The Parts
 <!-- Begin scripted Making The Parts section -->
-Go to [Making the Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Making-the-Extruder-Body.md) for information on how to build the following parts:
+Go to [Making the Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Making-the-Extruder-Body) for information on how to build the following parts:
 * Barrel
 * Feed Throat
 * Breaker Plate
