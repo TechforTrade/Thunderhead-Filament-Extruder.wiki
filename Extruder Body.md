@@ -227,47 +227,47 @@ and End comments.
 <!-- Begin scripted Tools For Assembly table rows -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="400" alt="Allen Key 2 mm"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 2 mm"></td>
     <td>Allen Key 2 mm</td>
   </tr>
   <tr>
     <td>2</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="400" alt="Allen Key 2.5 mm"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 2.5 mm"></td>
     <td>Allen Key 2.5 mm</td>
   </tr>
   <tr>
     <td>3</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hammer.jpg" width="400" alt="Hammer"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hammer.jpg" width="100" alt="Hammer"></td>
     <td>Hammer</td>
   </tr>
   <tr>
     <td>4</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Nail%20Punch.jpg" width="400" alt="Nail Punch"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Nail%20Punch.jpg" width="100" alt="Nail Punch"></td>
     <td>Nail Punch</td>
   </tr>
   <tr>
     <td>5</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pipe%20Wrench.jpg" width="400" alt="Pipe Wrench"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pipe%20Wrench.jpg" width="100" alt="Pipe Wrench"></td>
     <td>Pipe Wrench</td>
   </tr>
   <tr>
     <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 11 mm"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 11 mm"></td>
     <td>Wrench 11 mm</td>
   </tr>
   <tr>
     <td>7</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 13-16 in"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 13-16 in"></td>
     <td>Wrench 13-16 in</td>
   </tr>
   <tr>
     <td>8</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 7-16 in"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 7-16 in"></td>
     <td>Wrench 7-16 in</td>
   </tr>
   <tr>
     <td>9</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="400" alt="Wrench 8 mm"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 8 mm"></td>
     <td>Wrench 8 mm</td>
   </tr>
 <!-- End scripted Tools For Assembly table rows -->
