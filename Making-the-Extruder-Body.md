@@ -5,20 +5,20 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- Start TOC -->
 ***
 #### Contents
-1. [Barrel](#barrel)
-2. [Feed Throat](#feed-throat)
-3. [Breaker Plate](#breaker-plate)
-4. [Nozzle](#nozzle)
-5. [Bolt 9-16 in x 1 in](#bolt-9-16-in-x-1-in)
-6. [Cooling Tube](#cooling-tube)
-7. [Heater Zone 3](#heater-zone-3)
-8. [Heater Zone 4](#heater-zone-4)
-9. [Heater Zone 5](#heater-zone-5)
-10. [Hopper](#hopper)
+1. [Barrel](#making-the-barrel)
+2. [Feed Throat](#making-the-feed-throat)
+3. [Breaker Plate](#making-the-breaker-plate)
+4. [Nozzle](#making-the-nozzle)
+5. [Bolt 9-16 in x 1 in](#making-the-bolt-9-16-in-x-1-in)
+6. [Cooling Tube](#making-the-cooling-tube)
+7. [Heater Zone 3](#making-the-heater-zone-3)
+8. [Heater Zone 4](#making-the-heater-zone-4)
+9. [Heater Zone 5](#making-the-heater-zone-5)
+10. [Hopper](#making-the-hopper)
 <!-- End TOC -->
 ***
 
-## Barrel
+## Making the Barrel
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel.jpg" width="400" alt="Barrel">
 <!-- Start Made Parts - Barrel description -->
 <!-- End Made Parts - Barrel description -->
@@ -65,10 +65,15 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Barrel process -->
+
+### Process
+**Step 1** - Cut a piece the DOM tube to length
+
+**Step 2** - Using a metal lathe, turn threads in one end that match...
 <!-- End Made Parts - Barrel process -->
 ***
 
-## Feed Throat
+## Making the Feed Throat
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Feed Throat.jpg" width="400" alt="Feed Throat">
 <!-- Start Made Parts - Feed Throat description -->
 <!-- End Made Parts - Feed Throat description -->
@@ -138,7 +143,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Feed Throat process -->
 ***
 
-## Breaker Plate
+## Making the Breaker Plate
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Breaker Plate.jpg" width="400" alt="Breaker Plate">
 <!-- Start Made Parts - Breaker Plate description -->
 <!-- End Made Parts - Breaker Plate description -->
@@ -205,7 +210,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Breaker Plate process -->
 ***
 
-## Nozzle
+## Making the Nozzle
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nozzle.jpg" width="400" alt="Nozzle">
 <!-- Start Made Parts - Nozzle description -->
 <!-- End Made Parts - Nozzle description -->
@@ -275,7 +280,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Nozzle process -->
 ***
 
-## Bolt 9-16 in x 1 in
+## Making the Bolt 9-16 in x 1 in
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bolt 9-16 in x 1 in.jpg" width="400" alt="Bolt 9-16 in x 1 in">
 <!-- Start Made Parts - Bolt 9-16 in x 1 in description -->
 <!-- End Made Parts - Bolt 9-16 in x 1 in description -->
@@ -345,7 +350,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Bolt 9-16 in x 1 in process -->
 ***
 
-## Cooling Tube
+## Making the Cooling Tube
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Cooling Tube.jpg" width="400" alt="Cooling Tube">
 <!-- Start Made Parts - Cooling Tube description -->
 <!-- End Made Parts - Cooling Tube description -->
@@ -405,7 +410,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Cooling Tube process -->
 ***
 
-## Heater Zone 3
+## Making the Heater Zone 3
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater Zone 3.jpg" width="400" alt="Heater Zone 3">
 <!-- Start Made Parts - Heater Zone 3 description -->
 <!-- End Made Parts - Heater Zone 3 description -->
@@ -447,7 +452,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Heater Zone 3 process -->
 ***
 
-## Heater Zone 4
+## Making the Heater Zone 4
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater Zone 4.jpg" width="400" alt="Heater Zone 4">
 <!-- Start Made Parts - Heater Zone 4 description -->
 <!-- End Made Parts - Heater Zone 4 description -->
@@ -489,7 +494,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Heater Zone 4 process -->
 ***
 
-## Heater Zone 5
+## Making the Heater Zone 5
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heater Zone 5.jpg" width="400" alt="Heater Zone 5">
 <!-- Start Made Parts - Heater Zone 5 description -->
 <!-- End Made Parts - Heater Zone 5 description -->
@@ -531,7 +536,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Heater Zone 5 process -->
 ***
 
-## Hopper
+## Making the Hopper
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper.jpg" width="400" alt="Hopper">
 <!-- Start Made Parts - Hopper description -->
 <!-- End Made Parts - Hopper description -->
@@ -623,7 +628,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 * By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
 * By <a href="//commons.wikimedia.org/w/index.php?title=User:Taku89&amp;action=edit&amp;redlink=1" class="new" title="User:Taku89 (page does not exist)">Taku89</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=17548191">Link</a>
 * By <a href="https://de.wikipedia.org/wiki/Benutzer:KMJ" class="extiw" title="de:Benutzer:KMJ">KMJ</a> - <span style="border:1px dotted #FC0;padding:0 4px"><a href="https://de.wikipedia.org/wiki/File:Gewindeschneider_01_KMJ.jpg" class="extiw" title="de:File:Gewindeschneider 01 KMJ.jpg">Gewindeschneider 01 KMJ.jpg</a></span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1304397">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * By <a href="//commons.wikimedia.org/w/index.php?title=User:Team_Metabo_OS&amp;action=edit&amp;redlink=1" class="new" title="User:Team Metabo OS (page does not exist)">Team Metabo OS</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=33835792">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
 * Twist Drill Bit by andersen_mrjh https://www.flickr.com/photos/75793838@N08/6954963717
@@ -634,7 +639,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 * By The original uploader was <a href="https://en.wikipedia.org/wiki/User:Graibeard" class="extiw" title="wikipedia:User:Graibeard">Graibeard</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a> - Transferred from <span class="plainlinks"><a class="external text" href="//en.wikipedia.org">en.wikipedia</a></span> to Commons., <a href="https://creativecommons.org/licenses/by-sa/2.0" title="Creative Commons Attribution-Share Alike 2.0">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=2181299">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Cal.on" title="User:Cal.on">Cal.on</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=6443135">Link</a>
 * By <a href="https://nl.wikipedia.org/wiki/User:Martink" class="extiw" title="nl:User:Martink">Martink</a> from <a href="https://nl.wikipedia.org/wiki/" class="extiw" title="nl:">nl</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1768912">Link</a>
-* By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
+* By Â© <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:BenoÃ®t Prieur">BenoÃ®t Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Ejay" title="User:Ejay">Ejay</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=3580052">Link</a>
 * By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
 * Round File by Luke Milburn at: https://www.flickr.com/photos/129209751@N07/15765164292/in/photostream/
