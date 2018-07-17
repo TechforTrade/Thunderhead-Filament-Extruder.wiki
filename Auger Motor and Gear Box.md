@@ -245,7 +245,7 @@ Go to [Making the Auger Motor and Gear Box Parts](https://github.com/TechforTrad
 
 ## Assembly
 <!-- Begin scripted assembly video image link -->
-<a href="https://www.youtube.com/watch?v=EU_Ehg3ZJoY"><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/imgAuger Motor and Gear Box-Vid-Frame.jpg " alt="Auger Motor and Gear Box Assembly Video" style="width:400px;height:300px;border:0;">
+<a href="https://www.youtube.com/watch?v=EU_Ehg3ZJoY"><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Motor and Gear Box-Vid-Frame.jpg " alt="Auger Motor and Gear Box Assembly Video" style="width:400px;height:300px;border:0;">
 <!-- End scripted assembly video image link -->
 
 <!-- Begin Steps section -->
