@@ -212,7 +212,7 @@ and End comments.
   </tr>
   <tr>
     <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/By%20Elke%20Wetzig%20(<a%20href="//commons.wikimedia.org/wiki/User:Elya"%20title="User:Elya">elya</a>)%20-%20<span%20class="int-own-work"%20lang="en">Own%20work</span>,%20<a%20href="https://creativecommons.org/licenses/by-sa/3.0"%20title="Creative%20Commons%20Attribution-Share%20Alike%203.0">CC%20BY-SA%203.0</a>,%20<a%20href="https://commons.wikimedia.org/w/index.php?curid=8383435">Link</a>" width="100" alt="Wood block"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Wood%20block.jpg" width="100" alt="Wood block"></td>
     <td>Wood block</td>
   </tr>
   <tr>
@@ -257,4 +257,5 @@ Go to [Making the Auger Motor and Gear Box Parts](https://github.com/TechforTrad
 * By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
 * <a href="https://en.wikipedia.org/wiki/User:Zephyris" class="extiw" title="en:User:Zephyris">Zephyris</a> at the <a href="https://en.wikipedia.org/wiki/" class="extiw" title="w:">English language Wikipedia</a> [<a href="http://www.gnu.org/copyleft/fdl.ht">GNU</a>]
 * By The original uploader was SCEhardt at  Wikipedia. (Derived from w:File:Schraubenzieher.jpg) [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Phillips_screwdriver.jpg">via Wikimedia Commons</a>
+* By Elke Wetzig (<a href="//commons.wikimedia.org/wiki/User:Elya" title="User:Elya">elya</a>) - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=8383435">Link</a>
 <!-- End Image Attribution section -->
