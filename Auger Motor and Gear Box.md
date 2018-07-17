@@ -187,7 +187,7 @@ and End comments.
 <!-- Begin scripted Tools For Assembly table rows -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/By%20<a%20href="//commons.wikimedia.org/wiki/User:Benjamint444"%20title="User:Benjamint444">Benjamint444</a>%20-%20<span%20class="int-own-work"%20lang="en">Own%20work</span>,%20<a%20href="http://creativecommons.org/licenses/by-sa/3.0/"%20title="Creative%20Commons%20Attribution-Share%20Alike%203.0">CC%20BY-SA%203.0</a>,%20<a%20href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>" width="100" alt="Allen Key 1-4 in"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 1-4 in"></td>
     <td>Allen Key 1-4 in</td>
   </tr>
   <tr>
@@ -254,6 +254,7 @@ Go to [Making the Auger Motor and Gear Box Parts](https://github.com/TechforTrad
 ***
 ### Attributions for images used on this page
 
+* By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
 * <a href="https://en.wikipedia.org/wiki/User:Zephyris" class="extiw" title="en:User:Zephyris">Zephyris</a> at the <a href="https://en.wikipedia.org/wiki/" class="extiw" title="w:">English language Wikipedia</a> [<a href="http://www.gnu.org/copyleft/fdl.ht">GNU</a>]
 * By The original uploader was SCEhardt at  Wikipedia. (Derived from w:File:Schraubenzieher.jpg) [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Phillips_screwdriver.jpg">via Wikimedia Commons</a>
 <!-- End Image Attribution section -->
