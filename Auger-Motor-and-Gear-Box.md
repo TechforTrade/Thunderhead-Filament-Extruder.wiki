@@ -251,6 +251,7 @@ Go to [Making the Auger Motor and Gear Box Parts](https://github.com/TechforTrad
 <!-- Begin Steps section -->
 ### Assembly Steps
 **Step 1:** Bolt the gear support plates onto the gear using M4 bolts.
+
 **Step 2:** Press the auger gear shaft onto the auger gear.
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
