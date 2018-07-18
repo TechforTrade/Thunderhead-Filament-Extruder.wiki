@@ -177,7 +177,7 @@ and End comments.
 <!-- End scripted BOM table rows -->
 </Table>
 
-## Tools Needed
+## Tools Needed for Assembly
 <table>
   <tr>
     <th>Item No.</th>
