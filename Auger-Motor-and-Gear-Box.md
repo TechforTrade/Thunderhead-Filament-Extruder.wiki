@@ -35,7 +35,7 @@ and End comments.
     <td>Auger Gear Support Disk</td>
     <td>Make from 16 gauge or thicker</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1bxoWUC1R7suVjT3gkm8--1VTrD71tAzY">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1bxoWUC1R7suVjT3gkm8--1VTrD71tAzY">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1jrZqqaUWQzXnRn0QFzHuRGukTqez8PwG">drawing</a></td>
     <td>2</td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@ and End comments.
     <td>Gear Box Cover</td>
     <td>Make from sheet metal 20 guage or similar</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1qHC8QdVxOf__AxZYgrkbWRDfZpady_Ek">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1qHC8QdVxOf__AxZYgrkbWRDfZpady_Ek">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1nFfxQ-kGTdTC5aIsH0bX3JclEHicy0BN">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -187,7 +187,7 @@ and End comments.
 <!-- Begin scripted Tools For Assembly table rows -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/By%20<a%20href="//commons.wikimedia.org/wiki/User:Benjamint444"%20title="User:Benjamint444">Benjamint444</a>%20-%20<span%20class="int-own-work"%20lang="en">Own%20work</span>,%20<a%20href="http://creativecommons.org/licenses/by-sa/3.0/"%20title="Creative%20Commons%20Attribution-Share%20Alike%203.0">CC%20BY-SA%203.0</a>,%20<a%20href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>" width="100" alt="Allen Key 1-4 in"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 1-4 in"></td>
     <td>Allen Key 1-4 in</td>
   </tr>
   <tr>
@@ -212,7 +212,7 @@ and End comments.
   </tr>
   <tr>
     <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/By%20Elke%20Wetzig%20(<a%20href="//commons.wikimedia.org/wiki/User:Elya"%20title="User:Elya">elya</a>)%20-%20<span%20class="int-own-work"%20lang="en">Own%20work</span>,%20<a%20href="https://creativecommons.org/licenses/by-sa/3.0"%20title="Creative%20Commons%20Attribution-Share%20Alike%203.0">CC%20BY-SA%203.0</a>,%20<a%20href="https://commons.wikimedia.org/w/index.php?curid=8383435">Link</a>" width="100" alt="Wood block"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Wood%20block.jpg" width="100" alt="Wood block"></td>
     <td>Wood block</td>
   </tr>
   <tr>
@@ -245,15 +245,20 @@ Go to [Making the Auger Motor and Gear Box Parts](https://github.com/TechforTrad
 
 ## Assembly
 <!-- Begin scripted assembly video image link -->
-<a href="https://www.youtube.com/watch?v=EU_Ehg3ZJoY"><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/imgAuger Motor and Gear Box-Vid-Frame.jpg " alt="Auger Motor and Gear Box Assembly Video" style="width:400px;height:300px;border:0;">
+<a href="https://www.youtube.com/watch?v=EU_Ehg3ZJoY"><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Motor and Gear Box-Vid-Frame.jpg" alt="Auger Motor and Gear Box Assembly Video" style="width:400px;height:300px;border:0;">
 <!-- End scripted assembly video image link -->
 
 <!-- Begin Steps section -->
+### Assembly Steps
+**Step 1:** Bolt the gear support plates onto the gear using M4 bolts.
+**Step 2:** Press the auger gear shaft onto the auger gear.
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
 ### Attributions for images used on this page
 
+* By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
 * <a href="https://en.wikipedia.org/wiki/User:Zephyris" class="extiw" title="en:User:Zephyris">Zephyris</a> at the <a href="https://en.wikipedia.org/wiki/" class="extiw" title="w:">English language Wikipedia</a> [<a href="http://www.gnu.org/copyleft/fdl.ht">GNU</a>]
 * By The original uploader was SCEhardt at  Wikipedia. (Derived from w:File:Schraubenzieher.jpg) [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Phillips_screwdriver.jpg">via Wikimedia Commons</a>
+* By Elke Wetzig (<a href="//commons.wikimedia.org/wiki/User:Elya" title="User:Elya">elya</a>) - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=8383435">Link</a>
 <!-- End Image Attribution section -->
