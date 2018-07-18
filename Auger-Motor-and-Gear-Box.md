@@ -253,6 +253,31 @@ Go to [Making the Auger Motor and Gear Box Parts](https://github.com/TechforTrad
 **Step 1:** Bolt the gear support plates onto the gear using M4 bolts.
 
 **Step 2:** Press the auger gear shaft onto the auger gear.
+
+**Step 3:** Place the auger gear spacer onto the auger gear shaft just above the gear.
+
+**Step 4:** Place one 1/2 in washer from below and 3 from above onto the auger gear shaft.
+
+**Step 5:** Press a brass bushing into the top plate so the flange is on the bottom side. Use a bench vice and a short piece of pipe. While closing the vice, place the short piece of pipe behind the hole to keep the vice jaw from pressing on the back side of the flange.
+
+**Step 6:** Attach the motor to the top plate using four 5/16 in (or similar size) socket cap screws. Only tighten finger tight as the motor will be moved into position later on. Also note that you may have to file the ends of the bolts down if they end up rubbing on the auger gear.
+
+**Step 7:** Press the pinion onto the shaft of the motor using a block of wood and a hammer. DO NOT pound it on with heavy blows. If the fit is too tight, the pinion will have to be filed down, heated in hot water and pressed on while hot or as a last resort reprinted. It should fit snugly so that it does stays in place during use.
+
+**Step 8:** Press a brass bushing into the bottom plate such that the flange will end up on the inside of the gear box. Use the method described in step 5.
+
+**Step 9:** Attach the four 1/2 in bolts to the bottom plate using five nuts on each bolt. Tighten each nut as it is added with a wrench. The nuts will act like spacers to hold the top plate the correct distance away.
+
+**Step 10:** Place the auger gear assembly with washers through the bushing in the bottom plate. Make sure that the square end of the auger gear shaft is on the bottom plate side.
+
+**Step 11:** Place the top plate with the motor onto the bolts that are attached to the bottom plate.
+
+**Step 12:** Slide the motor over so that the pinion teeth mesh with the auger gear and tighten in place with an Allen key and wrench.
+
+**Step 13:** Put the gear box cover in place over the bolt ends that protrude from the top plate and secure with nuts using a wrench. 
+
+The Auger motor and gear box is now complete.
+
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
