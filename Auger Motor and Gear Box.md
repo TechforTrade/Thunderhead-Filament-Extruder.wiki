@@ -35,7 +35,7 @@ and End comments.
     <td>Auger Gear Support Disk</td>
     <td>Make from 16 gauge or thicker</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1bxoWUC1R7suVjT3gkm8--1VTrD71tAzY">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1bxoWUC1R7suVjT3gkm8--1VTrD71tAzY">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1jrZqqaUWQzXnRn0QFzHuRGukTqez8PwG">drawing</a></td>
     <td>2</td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@ and End comments.
     <td>Gear Box Cover</td>
     <td>Make from sheet metal 20 guage or similar</td>
     <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1qHC8QdVxOf__AxZYgrkbWRDfZpady_Ek">step</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1qHC8QdVxOf__AxZYgrkbWRDfZpady_Ek">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1nFfxQ-kGTdTC5aIsH0bX3JclEHicy0BN">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
