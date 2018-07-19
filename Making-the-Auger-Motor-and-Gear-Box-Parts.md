@@ -100,7 +100,7 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 </table>
 
 <!-- Start Made Parts - Bottom Plate process -->
-###Process
+### Process
 **Step 1:** Lay out and cut the metal plate to the correct dimensions. Make sure that the edges are square. It is easiest to do this by starting with a piece of 1/4 x 5 in flat bar and cutting to length with a horizontal band saw. A hack saw will work though the cuts will need to be cleaned up with a file. 
 
 **Step 2:** Select two adjacent edges as your references and layout the centers of all holes according to the drawing using the digital calipers and combination square.
@@ -117,6 +117,7 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 
 **Step 8:** Ream the hole to 3/4 in. Reaming produces a more precisely sized hole than drilling and should provide a nice press fit for the bushing. If you can't find a reamer, you could try drilling the hole or boring it on a lathe.
 
+**Step 9:** Remove the burs from the edges with a flat file and from the holes with a counter sink bit.
 <!-- End Made Parts - Bottom Plate process -->
 ***
 
