@@ -1,5 +1,5 @@
 <!-- Start Intro -->
-This page describes how you might make the parts for the Extruder Body. Keep in mind that there are probably many other methods that will work. Choose a method that works for you. If a particular part requires an expensive tool you don't have, consider having a friend, or hiring a shop to do it for you. If you have any recomendations, tips or questions, please don't hesitate to contact us. - Thanks
+This page describes how you might make the parts for the Extruder Body. Keep in mind that there are probably many other methods that will work. Choose a method that works for you. If a particular part requires an expensive tool you don't have, consider having a friend or local machine shop do it for you. If you have any recomendations, tips or questions, please don't hesitate to contact us. - Thanks
 <!-- End Intro -->
 
 <!-- Start TOC -->
@@ -9,7 +9,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 2. [Feed Throat](#making-the-feed-throat)
 3. [Breaker Plate](#making-the-breaker-plate)
 4. [Nozzle](#making-the-nozzle)
-5. [Bolt 9-16 in x 1 in](#making-the-bolt-9-16-in-x-1-in)
+5. [Hex Bolt 9-16 in by 1 in long](#making-the-hex-bolt-9-16-in-by-1-in-long)
 6. [Cooling Tube](#making-the-cooling-tube)
 7. [Heater Zone 3](#making-the-heater-zone-3)
 8. [Heater Zone 4](#making-the-heater-zone-4)
@@ -275,13 +275,10 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- End Made Parts - Nozzle process -->
 ***
 
-## Making the Bolt 9-16 in x 1 in
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bolt 9-16 in x 1 in.jpg" width="400" alt="Bolt 9-16 in x 1 in">
-<!-- Start Made Parts - Bolt 9-16 in x 1 in description -->
-<!-- End Made Parts - Bolt 9-16 in x 1 in description -->
-
-### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bolt 9-16 in x 1 in Drawing 0.jpg" width="400" alt="Bolt 9-16 in x 1 in-Drawing-0">
+## Making the Hex Bolt 9-16 in by 1 in long
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex Bolt 9-16 in by 1 in long.jpg" width="400" alt="Hex Bolt 9-16 in by 1 in long">
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long description -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long description -->
 
 ### Tools
 <table> 
@@ -290,7 +287,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Image</th>
     <th>Name</th>
   </tr>
-<!-- Start Made Parts - Bolt 9-16 in x 1 in auto generated tools -->
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long auto generated tools -->
   <tr>
     <td>5</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
@@ -336,13 +333,13 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
     <td>Digital Calipers</td>
   </tr>
-<!-- End Made Parts - Bolt 9-16 in x 1 in auto generated tools -->
-<!-- Start Made Parts - Bolt 9-16 in x 1 in custom tools -->
-<!-- End Made Parts - Bolt 9-16 in x 1 in custom tools -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long auto generated tools -->
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long custom tools -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long custom tools -->
 </table>
 
-<!-- Start Made Parts - Bolt 9-16 in x 1 in process -->
-<!-- End Made Parts - Bolt 9-16 in x 1 in process -->
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long process -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long process -->
 ***
 
 ## Making the Cooling Tube
