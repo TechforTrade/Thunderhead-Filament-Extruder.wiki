@@ -290,6 +290,7 @@ Go to [Making the Extruder Body Parts](https://github.com/TechforTrade/Thunderhe
 
 ## Assembly
 <!-- Begin scripted assembly video image link -->
+<a href="https://www.youtube.com/watch?v=vvXVJuJMf6I"><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Extruder Body-Vid-Frame.jpg" alt="Extruder Body Assembly Video" style="width:400px;height:300px;border:0;">
 <!-- End scripted assembly video image link -->
 
 <!-- Begin Steps section -->
