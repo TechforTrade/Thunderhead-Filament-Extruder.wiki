@@ -208,6 +208,26 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 </table>
 
 <!-- Start Made Parts - Top Plate process -->
+### Process
+**Step 1:** Lay out and cut the metal plate to the correct dimensions. Make sure that the edges are square. It is easiest to do this by starting with a piece of 1/4 x 5 in flat bar and cutting to length with a horizontal band saw. A hack saw will work though the cuts will need to be cleaned up with a file. 
+
+**Step 2:** Select two adjacent edges as your references and layout the centers of all holes, including the holes located at the corners of the cutout and at the end of the slots, according to the drawing using the digital calipers and combination square. If you are not using a mill to make the slots and cutouts, make sure to scribe a line connecting the centers of the holes at the ends of the slots and corners of the cutout.
+
+**Step 3:** Center punch the location of each of the holes. Also center punch a series of holes along each slot and edge of each cut out.
+
+**Step 4:** Drill the four 1/2 in holes to size. Begin with a small pilot hole. If your drill press isn't too strong, You may need to use a number of smaller bits to work your way up to 1/2 in.
+
+**Step 5** Drill the holes at the ends of the slots and at the corners of the cutout. Also drill a series of holes between the ends or corners.
+
+**Step 6:** Using a cold chisel, remove the cutout and open up the slots.
+
+**Step 7** Clean up the slots and cut out with a flat file.
+
+**Step 8:** Drill a small pilot hole where the 3/4 hole will be then step drill your way up to a size just under 3/4 in (23/32 in).
+
+**Step 9:** Ream the hole to 3/4 in. Reaming produces a more precisely sized hole than drilling and should provide a nice press fit for the bushing. If you can't find a reamer, you could try drilling the hole or boring it on a lathe.
+
+**Step 10:** Remove the burs from the edges with a flat file and from the holes with a counter sink bit.
 <!-- End Made Parts - Top Plate process -->
 ***
 
