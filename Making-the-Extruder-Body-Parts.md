@@ -280,6 +280,9 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long description -->
 <!-- End Made Parts - Hex Bolt 9-16 in by 1 in long description -->
 
+### Drawings
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex Bolt 9-16 in by 1 in long Drawing 0.jpg" width="400" alt="Hex Bolt 9-16 in by 1 in long-Drawing-0">
+
 ### Tools
 <table> 
   <tr>

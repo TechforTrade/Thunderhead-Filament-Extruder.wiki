@@ -83,7 +83,7 @@ and End comments.
     <td>Hex Bolt 9-16 in by 1 in long</td>
     <td>Can be a bit difficult to find. Could be made on lathe.</td>
     <td>Made</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1zD8jmMr1YjwXc2cWqd93T9XGAcJYCzcD">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1zb5CB4YVJaaY1PHNCgz8Ug_hU-UlzQXD">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -163,7 +163,7 @@ and End comments.
     <td>Set Screw M4 by 8 mm long</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1DDeGlJjARoBnZTDzs-uWGI9_tC2_TAzX">step</a></td>
     <td>3</td>
   </tr>
   <tr>
@@ -171,7 +171,7 @@ and End comments.
     <td>Ship Auger 1-2 in by 18 in long</td>
     <td>WoodOwl.com recommended for larger 7/16 in shank size.</td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1g1a5APDH1xZldq1TuumMBGE3VFpoA9EM">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -179,7 +179,7 @@ and End comments.
     <td>Socket 7-16 in</td>
     <td>Pick size to fit auger shank. 3/8 in drive.</td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1Elai8_rXdjttL3ue0ArkblsB68-JipgS">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -187,7 +187,7 @@ and End comments.
     <td>Socket Cap Screw M3 by 16 mm long</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=16ihVIk2SuMKPvIed-HeBltWWIytE41MI">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -195,7 +195,7 @@ and End comments.
     <td>Spring Pin 1-8 in by 1-2 in long</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=16ZE5RSbZwf0OEMAU7LsrQuObsRM6uuZo">step</a></td>
     <td>2</td>
   </tr>
   <tr>
@@ -211,7 +211,7 @@ and End comments.
     <td>U Bolt 1-4 in 1 in ID</td>
     <td>U center to center distance is 1.25in</td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1KAdvobRpBNc3r_Y86QTt9YcUjBWC6wHa">step</a></td>
     <td>2</td>
   </tr>
 <!-- End scripted BOM table rows -->
