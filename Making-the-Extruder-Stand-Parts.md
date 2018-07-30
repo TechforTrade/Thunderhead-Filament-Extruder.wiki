@@ -177,6 +177,8 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 **Step 1:** Lay out and cut the square tubing to size.
 
 **Step 2:** Lay out, center punch and drill the holes. 
+
+**Step 3:** Deburr.
 <!-- End Made Parts - Extruder Mounting Spacer process -->
 ***
 
@@ -252,6 +254,14 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 </table>
 
 <!-- Start Made Parts - Fume Hood Base process -->
+### Process
+**Step 1:** Lay out the sheet metal and center punch the locations for the holes. NOTE: Do not lay out the screw holes that will be used for joining the top of the fume hood top to the base. Instead you will transfer these hole locations from the fume hood top to ensure that the holes line up.
+
+**Step 2:** Cut out the sheet metal. To do the semicircle for the extruder body, either use a cold chisel or possibly a jig saw with a metal cutting blade.
+
+**Step 3:** Drill the holes (except for the sheet metal screws)
+
+**Step4:** Use a sheet metal break to bend the sheet metal. Begin with the hem and long edges and finish by bending up the back of the base with the cut out for the extruder body.
 <!-- End Made Parts - Fume Hood Base process -->
 ***
 
@@ -339,6 +349,12 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 </table>
 
 <!-- Start Made Parts - Fume Hood Top process -->
+### Process
+**Step 1:** Lay out the sheet metal and center punch the locations for the holes. NOTE: Do not lay out the screw holes that will be used for joining the top of the fume hood top to the base. Instead layout and drill these holes after you bend then hem on the bottom edges of the hood.
+
+**Step 2:** Cut out the sheet metal. To do the semicircle for the extruder body, either use a cold chisel or possibly a jig saw with a metal cutting blade.
+
+**Step 3:** Use a sheet metal break to bend the sheet metal. Begin with the hem and long edges and finish by bending up the back of the base with the cut out for the extruder body.
 <!-- End Made Parts - Fume Hood Top process -->
 ***
 
