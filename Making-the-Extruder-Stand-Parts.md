@@ -92,6 +92,17 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 </table>
 
 <!-- Start Made Parts - Stand Weldment process -->
+### Process
+**Step 1:** Lay out and cut the square tubing to size. A hack saw will work, but a horizontal band saw or metal chop saw will be much faster.
+
+**Step 2:** Lay out the holes for the feet on the two lower bars, center punch and drill. Start with a smaller hole and work up to 1/2 in.
+
+**Step 3:** Lay out the holes in the top cross bars, center punch and drill. Size the holes to match the split ring hangers. This should be 3/8 in but may vary depending on the supplier of the hangers.
+
+**Step 4:** Prep the ends of the square tubing for welding and weld the frame together. Save the top cross bars for last. When welding the top cross bars into position, bolt them to the extruder mounting spacer (see below) before welding into position to make sure that the holes will line up later on when the stand is assembled.
+
+**Step 5:** If you are going to paint the frame, do this before assembly. Make sure to remove any oil or mill scale left over from the production process. 
+
 <!-- End Made Parts - Stand Weldment process -->
 ***
 
@@ -162,6 +173,10 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 </table>
 
 <!-- Start Made Parts - Extruder Mounting Spacer process -->
+### Process
+**Step 1:** Lay out and cut the square tubing to size.
+
+**Step 2:** Lay out, center punch and drill the holes. 
 <!-- End Made Parts - Extruder Mounting Spacer process -->
 ***
 
@@ -532,7 +547,7 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 * By Allant - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4952336">Link</a>
 * By <a href="//commons.wikimedia.org/w/index.php?title=User:Team_Metabo_OS&amp;action=edit&amp;redlink=1" class="new" title="User:Team Metabo OS (page does not exist)">Team Metabo OS</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=33835792">Link</a>
 * By Glenn McKechnie - Photo taken by the author in an engineering workshop. The vice is sitting on the table of a drill press, <a href="https://creativecommons.org/licenses/by-sa/2.5" title="Creative Commons Attribution-Share Alike 2.5">CC BY-SA 2.5</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=305027">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * By Ricce [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Forbici_da_lamiera.jpg">from Wikimedia Commons</a>
 * Matt Rogge
 * By No machine-readable author provided. Graibeard assumed (based on copyright claims). [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA-3.0</a> or <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5 </a>], <a href="https://commons.wikimedia.org/wiki/File:ColdChisels.jpg">via Wikimedia Commons</a>
