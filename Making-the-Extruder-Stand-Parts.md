@@ -487,6 +487,12 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 </table>
 
 <!-- Start Made Parts - Controller Mount process -->
+### Process
+**Step 1:** Cut the 3/4 in square tubing to length.
+
+**Step 2:** Cut a 3/4 in pipe nipple at a 30 degree angle. Don't worry too much about getting it perfect. A hack saw will do, but an angle grinder with a cutting blade will be easier for making the cut.
+
+**Step 3:** Lay out, center punch and drill the holes in the 
 <!-- End Made Parts - Controller Mount process -->
 ***
 
