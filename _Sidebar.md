@@ -10,6 +10,7 @@
 * [Auger Motor and Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Auger-Motor-and-Gear-Box)
 * [Extruder Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Stand)
 * [Final Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
+* [Water Bath](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Water-Bath)
 
 **Firmware Installation and Use**
 * [Thunderware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderware)
