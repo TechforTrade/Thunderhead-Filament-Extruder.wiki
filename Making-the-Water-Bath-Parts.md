@@ -107,6 +107,30 @@ This page describes how you might make the parts for the Water Bath. Keep in min
 </table>
 
 <!-- Start Made Parts - Water Bath Weldment process -->
+### Process
+**Step 1:** Layout and cut the pieces of the water bath frame.
+
+**Step 2:** Prep the ends of the bars for welding.
+
+**Step 3:** Weld the frame together.
+
+**Step 4:** Lay out and cut the sides and bottom of the water bath as one piece from part of a 4 x 8 ft piece of sheet metal. The remaining will be used for the ends. A slitting shear will be vastly easier than sheet metal shears for this job. Note that the taper in the tank is there to make it easier to add the tank to the frame. You can make the sides straight if you choose, just make sure you can get it into the frame.
+
+**Step 5:** Bend the sides and bottom of the tank by clamping the sheet metal with the bend line along the edge of a board. Gradually make the bend by pushing by hand and hammering with a rubber mallet. Don't try to make too much progress at once. Work your way back and forth until the bend is complete.
+
+**Step 6:** Lay out and cut the ends of the tank from the remainder of the 4 x 8 ft sheet. 
+
+**Step 7:** Weld the ends of the tank to the sides and bottom. You can limit the amount of warping by a doing intermittent welds and then welding the gaps closed. Too much heat in one spot for  too long is what causes the metal to warp more dramatically.
+
+**Step 8:** Weld the tank into the frame using intermittent welds. A continuous went is unnecessary.
+
+**Step 9:** lay out and cut the foot attachment plates from 1/4 x 1 inch flat bar. An alternative to making the foot attachment plates is to use 1/2 in nuts.
+
+**Step 10:** Center punch, drill and tap the foot attachment plates. Use a 1/2-13 tap or 12 mm.
+
+**Step 11:** Weld the foot attachment plates (or 1/2in nuts) on the the bottom of each leg of the water bath.
+
+
 <!-- End Made Parts - Water Bath Weldment process -->
 ***
 
@@ -157,6 +181,10 @@ This page describes how you might make the parts for the Water Bath. Keep in min
 </table>
 
 <!-- Start Made Parts - Horizontal Bar - Guide Roller process -->
+### Process
+**Step 1:** Layout and cut the horizontal bar.
+
+**Step 2:** Use a flat file to remove the burrs.
 <!-- End Made Parts - Horizontal Bar - Guide Roller process -->
 ***
 
@@ -217,6 +245,12 @@ This page describes how you might make the parts for the Water Bath. Keep in min
 </table>
 
 <!-- Start Made Parts - Vertical Bar - Guide Roller process -->
+### Process
+**Step 1:** Lay out and cut the vertical bar from aluminum.
+
+**Step 2:** Center punch and drill the hole in the end of the bar through both sides.
+
+**Step 3:** Remove the burrs.
 <!-- End Made Parts - Vertical Bar - Guide Roller process -->
 ***
 
@@ -267,6 +301,10 @@ This page describes how you might make the parts for the Water Bath. Keep in min
 </table>
 
 <!-- Start Made Parts - Support - Sensor and Outfeed process -->
+### Process
+**Step 1:** Layout and cut the bar to length
+
+**Step 2:** Remove the burrs.
 <!-- End Made Parts - Support - Sensor and Outfeed process -->
 ***
 
