@@ -332,11 +332,17 @@ Go to [Making the Extruder Stand Parts](https://github.com/TechforTrade/Thunderh
 
 **Step 4:** Use two pipe wrenches (or a pipe wrench and vice) to attach a 3/4 in coupler and nipple onto the controller support. Place these into one end of the controller support arm and then add a 1/4 in end cap to trap the controller support in place.
 
-**Step 5:** Use two pipe wrenches to couple a 3/4 in nipple, 3/4 in to 1 in adapter and 1 in nipple. 
+**Step 5:** Use two pipe wrenches to couple a 3/4 in nipple, a 3/4 in to 1 in adapter and a 1 in nipple. 
 
 **Step 6:** Attach the 1 in nipple to the extruder stand using two U-bolts.
 
 **Step 7:** Put the controller support arm over the 3/4 in nipple and then trap it in place with a 3/4 in end cap.
+
+**Step 8:** Bolt the split rings, extruder spacer, and fume hood base into position using 3/8 in bolts.
+
+**Step 9:** Bolt the fume hood face into position with m3 bolts.
+
+**Step 10:** Put the fume hood top into position. Drill pilot holes for the sheet metal screws in the fume hood base and then attach the fume hood top.
 
 The extruder stand is now complete. 
 
