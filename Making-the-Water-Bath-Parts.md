@@ -120,7 +120,7 @@ This page describes how you might make the parts for the Water Bath. Keep in min
 
 **Step 6:** Lay out and cut the ends of the tank from the remainder of the 4 x 8 ft sheet. 
 
-**Step 7:** Weld the ends of the tank to the sides and bottom. You can limit the amount of warping by a doing intermittent welds and then welding the gaps closed. Too much heat in one spot for  too long is what causes the metal to warp more dramatically.
+**Step 7:** Weld the ends of the tank to the sides and bottom. You can limit the amount of warping by a doing intermittent welds and then welding the gaps closed. Too much heat in one spot for  too long is what causes the metal to warp more dramatically. WARNING: Welding galvanized metal produces poisonous gasses. If you choose to use galvanized sheet metal make sure you take the appropriate precautions.
 
 **Step 8:** Weld the tank into the frame using intermittent welds. A continuous went is unnecessary.
 
@@ -130,6 +130,7 @@ This page describes how you might make the parts for the Water Bath. Keep in min
 
 **Step 11:** Weld the foot attachment plates (or 1/2in nuts) on the the bottom of each leg of the water bath.
 
+**Step 12:** Paint the water bath with an appropriate coating that will protect the metal from the water.
 
 <!-- End Made Parts - Water Bath Weldment process -->
 ***
