@@ -352,7 +352,7 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 ### Process
 **Step 1:** Lay out the sheet metal and center punch the locations for the holes. NOTE: Do not lay out the screw holes that will be used for joining the top of the fume hood top to the base. Instead layout and drill these holes after you bend then hem on the bottom edges of the hood.
 
-**Step 2:** Cut out the sheet metal. To do the semicircle for the extruder body, either use a cold chisel or possibly a jig saw with a metal cutting blade.
+**Step 2:** Cut out the sheet metal. To do the semicircle for the extruder body, either use a cold chisel or possibly a jig saw with a metal cutting blade. Use the same method to cut out the square opening. If using a jigsaw, drill 1/2 in holes in the corners of the cut out so that you can get the cuts started.
 
 **Step 3:** Bend the hems in the bottom edges of the fume hood top. 
 
