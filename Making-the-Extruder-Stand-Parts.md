@@ -583,11 +583,13 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 
 **Step 6:** Prep the parts for welding. Make sure you get a strong weld between the pipe and the flat bar by grinding a bevel into the edges of the flat bar before welding. 
 
-**Step 7:** Layout the holes in the flat bar tabs on one side of the arm and then drill through both using a 13/64 in bit.
+**Step 7:** Weld all of the parts together as shown in the drawing before drilling the holes.
 
-**Step 8:** Tap the same side of the arm on each end using a 1/4-20 tap (or M6).
+**Step 8:** Layout the holes in the flat bar tabs on one side of the arm and then drill through both using a 13/64 in bit.
 
-**Step 9:** Drill out the other side of the clamp to 1/4 in (or M6).
+**Step 9:** Tap the same side of the arm on each end using a 1/4-20 tap (or M6).
+
+**Step 10:** Drill out the other side of the clamp to 1/4 in (or M6).
 <!-- End Made Parts - Controller Support Arm process -->
 ***
 
