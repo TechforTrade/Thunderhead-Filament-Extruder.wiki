@@ -492,7 +492,10 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 
 **Step 2:** Cut a 3/4 in pipe nipple at a 30 degree angle. Don't worry too much about getting it perfect. A hack saw will do, but an angle grinder with a cutting blade will be easier for making the cut.
 
-**Step 3:** Lay out, center punch and drill the holes in the 
+**Step 3:** Lay out, center punch and drill the holes in the vertical bars of the controller mount. 
+
+**Step 4:** Prep the ends of the bars for welding and weld together as shown in the drawing. 
+
 <!-- End Made Parts - Controller Mount process -->
 ***
 
@@ -567,6 +570,24 @@ This page describes how you might make the parts for the Extruder Stand. Keep in
 </table>
 
 <!-- Start Made Parts - Controller Support Arm process -->
+### Process
+**Step 1:** Lay out and cut to length the square tubing.
+
+**Step 2:** Use a piece of 1 in pipe to lay out the arc at both ends of the square tube.
+
+**Step 3:** Use a half round file to make the arcs in the end of the square tubing.
+
+**Step 4:** Cut two pieces of 1 in pipe to length and then cut a length wise slot in each. 
+
+**Step 5:** Cut 4 pieces of flat bar to the same length as the sections of pipe.
+
+**Step 6:** Prep the parts for welding. Make sure you get a strong weld between the pipe and the flat bar by grinding a bevel into the edges of the flat bar before welding. 
+
+**Step 7:** Layout the holes in the flat bar tabs on one side of the arm and then drill through both using a 13/64 in bit.
+
+**Step 8:** Tap the same side of the arm on each end using a 1/4-20 tap (or M6).
+
+**Step 9:** Drill out the other side of the clamp to 1/4 in (or M6).
 <!-- End Made Parts - Controller Support Arm process -->
 ***
 
