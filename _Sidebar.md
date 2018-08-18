@@ -11,6 +11,7 @@
 * [Extruder Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Stand)
 * [Final Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
 * [Water Bath](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Water-Bath)
+* [Vibratory Conveyor Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Vibratory-Conveyor-Stand)
 
 **Firmware Installation and Use**
 * [Thunderware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderware)
