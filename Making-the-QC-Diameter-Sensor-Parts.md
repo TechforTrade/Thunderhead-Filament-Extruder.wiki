@@ -68,24 +68,8 @@ The Non-contact Diameter Sensor can be used in a variety of different projects a
 
 <!-- End Made Parts - Non-contact Diameter Sensor description -->
 
-### Tools
-<table> 
-  <tr>
-    <th>Item No.</th>
-    <th>Image</th>
-    <th>Name</th>
-  </tr>
-<!-- Start Made Parts - Non-contact Diameter Sensor auto generated tools -->
-<!-- End Made Parts - Non-contact Diameter Sensor auto generated tools -->
-<!-- Start Made Parts - Non-contact Diameter Sensor custom tools -->
-<!-- End Made Parts - Non-contact Diameter Sensor custom tools -->
-</table>
-
-<!-- Start Made Parts - Non-contact Diameter Sensor process -->
-<!-- End Made Parts - Non-contact Diameter Sensor process -->
 ***
 
-***
 ### Attributions for images used on this page
 
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
