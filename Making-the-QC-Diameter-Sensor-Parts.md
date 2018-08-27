@@ -63,6 +63,9 @@ This page describes how you might make the parts for the QC Diameter Sensor. Kee
 ## Making the Non-contact Diameter Sensor
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Non-contact Diameter Sensor.jpg" width="400" alt="Non-contact Diameter Sensor">
 <!-- Start Made Parts - Non-contact Diameter Sensor description -->
+
+The Non-contact Diameter Sensor can be used in a variety of different projects and is thus has its own Github repository. For instructions on how to build it, go HERE.
+
 <!-- End Made Parts - Non-contact Diameter Sensor description -->
 
 ### Tools
