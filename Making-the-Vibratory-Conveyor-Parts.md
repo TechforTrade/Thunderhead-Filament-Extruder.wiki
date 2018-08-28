@@ -87,6 +87,14 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Angle 2 in by 1-8 in thick process -->
+***Process***
+
+**Step 1:** Layout and cut the 2 in angle to length. Clean up rough edges with a file.
+
+**Step 2:** Use a flat file to put a 45 degree chamfer into two portions of the edge of the angle as shown in the drawing. Test fit the 2 in angle into the vee coupler to make sure the parts fit properly.
+
+**Step 3:** Lay out and drill the 4 holes used for attaching the end cap. 
+
 <!-- End Made Parts - Angle 2 in by 1-8 in thick process -->
 ***
 
@@ -137,6 +145,11 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Angle 3-4 in by 1-8 in thick process -->
+***Process***
+
+**Step 1:** Layout and cut the 3/4 in angle to length
+
+**Step 2:** File an angle into one end. Test fit it into the vee transition with the 2 in angle in place. Adjust the angle until a tight fit is made.
 <!-- End Made Parts - Angle 3-4 in by 1-8 in thick process -->
 ***
 
@@ -187,6 +200,9 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Shaft Collar process -->
+***Process***
+
+**Step 1:** Layout and drill a hole in a 1/2 in shaft collar. It should be sized to be a press fit onto the shaft of the motor used for the vibratory conveyor. If a shaft collar is not available, use a scrap of flat bar or something similar to make an eccentric mass that can be attached to the motor. Tip: If the drilled hole is too large, it can be reduced by hammering the flat faces of the shaft collar.
 <!-- End Made Parts - Shaft Collar process -->
 ***
 
@@ -247,6 +263,11 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Leaf Spring process -->
+***Process***
+
+**Step 1:** Layout and cut sections of 1 in tape measure tape to length.
+
+**Step 2:** Layout and drill the four holes in each leaf spring. Hold these with a set of pliers while drilling. DO NOT attempt to hold with your fingers while drilling. This will result in serious injury to your fingers! 
 <!-- End Made Parts - Leaf Spring process -->
 ***
 
@@ -287,6 +308,9 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Threaded Rod 1-2in 12 in long process -->
+***Process***
+
+**Step 1:** Layout and cut the threaded rod to the correct length. When clamping the threaded rod in the vice, use a piece of cloth in the jaws of the vice to protect the threads.
 <!-- End Made Parts - Threaded Rod 1-2in 12 in long process -->
 ***
 
@@ -352,6 +376,17 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Hopper for Starve Feeder process -->
+***Process***
+
+**Step 1:** Layout the outline of the hopper on a piece of sheet metal. 
+
+**Step 2:** Layout, center punch and drill the holes.
+
+**Step 3:** Cut out the sheet metal using tin snips or a slitting shear.
+
+**Step 4:** Bend as shown using a bending break.
+
+**Step 5:** Secure the tabs on the hopper using sheet metal screws, rivets, spot welds or epoxy. 
 <!-- End Made Parts - Hopper for Starve Feeder process -->
 ***
 
@@ -452,6 +487,21 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Vibratory Conveyor Mounting Bar Weldment process -->
+***Process***
+
+**Step 1:** Layout and cut a piece of 1 in square tubing to the length shown. Clean up the edges and remove any burrs.
+
+**Step 2:** Cut a section of 1 in. pipe to the length shown. 
+
+**Step 3:** Using a hacksaw or grinder with a cutting wheel, cut a slot in the pipe as the drawing shows.
+
+**Step 4:** Cut two pieces of 3/4 x 1/8 in. flat bar to the length shown.
+
+**Step 5:** Weld the flat bars to the 1 in pipe to make the clamp. The clamp will be weak if the welds are only on the outside. Try to wrap around to the inside of the joint at least a bit. After welding, clean up the inside of the 1 in pipe with a half round file.
+
+**Step 6:** Layout and drill the hole in the tabs of the clamp. Start with a 13/64 in. bit and drill through both tabs. Open one of the tabs up to 1/4 in. Tap the other hole using a 1/4-20 tap.
+
+**Step 7:** Weld the 1 in pipe section to the square tube in a centered position as shown.
 <!-- End Made Parts - Vibratory Conveyor Mounting Bar Weldment process -->
 ***
 
@@ -463,7 +513,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 * None
 * By <a href="//commons.wikimedia.org/wiki/User:19Tarrestnom65" title="User:19Tarrestnom65">19Tarrestnom65</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=38793448">Link</a>
 * By Glenn McKechnie - Photo taken by the author in an engineering workshop. The vice is sitting on the table of a drill press, <a href="https://creativecommons.org/licenses/by-sa/2.5" title="Creative Commons Attribution-Share Alike 2.5">CC BY-SA 2.5</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=305027">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * Twist Drill Bit by andersen_mrjh https://www.flickr.com/photos/75793838@N08/6954963717
 * By Ricce [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Forbici_da_lamiera.jpg">from Wikimedia Commons</a>
 * Matt Rogge
