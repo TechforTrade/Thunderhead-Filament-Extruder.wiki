@@ -207,7 +207,7 @@ The vibratory conveyor stand base is now complete.
 
 **Step 5:** Cut two pieces of 3/4 x 1/8 in. flat bar to the length shown.
 
-**Step 6:** Weld the flat bar to the 1 in pipe to make the clamp.
+**Step 6:** Weld the flat bars to the 1 in pipe to make the clamp. The clamp will be weak if the welds are only on the outside. Try to wrap around to the inside of the joint at least a bit. After welding, clean up the inside of the 1 in pipe with a half round file.
 
 **Step 7:** Layout and drill the hole in the tabs of the clamp. Start with a 13/64 in. bit and drill through both tabs. Open one of the tabs up to 1/4 in. Tap the other hole using a 1/4-20 tap.
 
