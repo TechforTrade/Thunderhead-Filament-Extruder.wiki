@@ -87,7 +87,7 @@ This page describes how you might make the parts for the Vibratory Conveyor Stan
 </table>
 
 <!-- Start Made Parts - Stand Base for Vibratory Conveyor process -->
-## Process
+### Process
 
 **Step 1:** Layout and cut the four sections of 1 in square tubing. Use a file to clean up the edges and remove any burrs.
 
@@ -195,6 +195,25 @@ The vibratory conveyor stand base is now complete.
 </table>
 
 <!-- Start Made Parts - Support Arm Weldment process -->
+### Process
+
+**Step 1:** Layout and cut a piece of 3/4 in. pipe to the length shown in the drawing.
+
+**Step 2:** Using a half round file or grinder, make a seat in one end of the pipe so that it can make good contact with a section of 1 in pipe.
+
+**Step 3:** Cut a section of 1 in. pipe to the length shown. 
+
+**Step 4:** Using a hack saw or grinder with a cutting wheel, cut a slot in the pipe as the drawing shows.
+
+**Step 5:** Cut two pieces of 3/4 x 1/8 in. flat bar to the length shown.
+
+**Step 6:** Weld the flat bar to the 1 in pipe to make the clamp.
+
+**Step 7:** Layout and drill the hole in the tabs of the clamp. Start with a 13/64 in. bit and drill through both tabs. Open one of the tabs up to 1/4 in. Tap the other hole using a 1/4-20 tap.
+
+**Step 8:** Weld the 3/4in pipe to the one inch clamp as shown in the image on the drawing.
+
+The support arm weldment is now complete. 
 <!-- End Made Parts - Support Arm Weldment process -->
 ***
 
