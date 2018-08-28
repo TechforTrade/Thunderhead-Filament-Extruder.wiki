@@ -87,7 +87,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Angle 2 in by 1-8 in thick process -->
-***Process***
+###Process
 
 **Step 1:** Layout and cut the 2 in angle to length. Clean up rough edges with a file.
 
@@ -145,7 +145,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Angle 3-4 in by 1-8 in thick process -->
-***Process***
+###Process
 
 **Step 1:** Layout and cut the 3/4 in angle to length
 
@@ -200,7 +200,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Shaft Collar process -->
-***Process***
+###Process
 
 **Step 1:** Layout and drill a hole in a 1/2 in shaft collar. It should be sized to be a press fit onto the shaft of the motor used for the vibratory conveyor. If a shaft collar is not available, use a scrap of flat bar or something similar to make an eccentric mass that can be attached to the motor. Tip: If the drilled hole is too large, it can be reduced by hammering the flat faces of the shaft collar.
 <!-- End Made Parts - Shaft Collar process -->
@@ -263,7 +263,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Leaf Spring process -->
-***Process***
+###Process
 
 **Step 1:** Layout and cut sections of 1 in tape measure tape to length.
 
@@ -308,7 +308,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Threaded Rod 1-2in 12 in long process -->
-***Process***
+###Process
 
 **Step 1:** Layout and cut the threaded rod to the correct length. When clamping the threaded rod in the vice, use a piece of cloth in the jaws of the vice to protect the threads.
 <!-- End Made Parts - Threaded Rod 1-2in 12 in long process -->
@@ -376,7 +376,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Hopper for Starve Feeder process -->
-***Process***
+###Process
 
 **Step 1:** Layout the outline of the hopper on a piece of sheet metal. 
 
@@ -487,7 +487,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 </table>
 
 <!-- Start Made Parts - Vibratory Conveyor Mounting Bar Weldment process -->
-***Process***
+###Process
 
 **Step 1:** Layout and cut a piece of 1 in square tubing to the length shown. Clean up the edges and remove any burrs.
 
