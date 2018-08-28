@@ -384,7 +384,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 
 **Step 3:** Cut out the sheet metal using tin snips or a slitting shear.
 
-**Step 4:** Bend as shown using a bending break.
+**Step 4:** Bend as shown using a sheet metal break.
 
 **Step 5:** Secure the tabs on the hopper using sheet metal screws, rivets, spot welds or epoxy. 
 <!-- End Made Parts - Hopper for Starve Feeder process -->
