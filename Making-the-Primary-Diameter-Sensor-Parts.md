@@ -73,6 +73,7 @@ This page describes how you might make the parts for the Primary Diameter Sensor
 ## Making the Non-contact Diameter Sensor
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Non-contact Diameter Sensor.jpg" width="400" alt="Non-contact Diameter Sensor">
 <!-- Start Made Parts - Non-contact Diameter Sensor description -->
+
 The Non-contact Diameter Sensor is designed so that it might be used in a variety of projects. As such, it is kept in its own repository. Go HERE to for instructions on how to build it.
 <!-- End Made Parts - Non-contact Diameter Sensor description -->
 
