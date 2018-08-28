@@ -251,8 +251,28 @@ and End comments.
 <!-- Begin scripted Tools For Assembly table rows -->
   <tr>
     <td>1</td>
-    <td></td>
-    <td>Wrench 9-16 in</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 2.5 mm"></td>
+    <td>Allen Key 2.5 mm</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 13 mm"></td>
+    <td>Wrench 13 mm</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 5.5 mm"></td>
+    <td>Wrench 5.5 mm</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 7-16 in"></td>
+    <td>Wrench 7-16 in</td>
   </tr>
 <!-- End scripted Tools For Assembly table rows -->
 </table>
@@ -279,5 +299,8 @@ Go to [Making the Outfeed Parts](https://github.com/TechforTrade/Thunderhead-Fil
 <!-- Begin Steps section -->
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
+***
+### Attributions for images used on this page
 
+* By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
 <!-- End Image Attribution section -->
