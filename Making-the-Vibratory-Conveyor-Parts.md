@@ -267,7 +267,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 
 **Step 1:** Layout and cut sections of 1 in tape measure tape to length.
 
-**Step 2:** Layout and drill the four holes in each leaf spring. Hold these with a set of pliers while drilling. DO NOT attempt to hold with your fingers while drilling. This will result in serious injury to your fingers! 
+**Step 2:** Layout and drill the four holes in each leaf spring. Hold these with a set of pliers while drilling. DO NOT attempt to hold with your fingers while drilling. This will result in serious injury to your fingers! It is also helpful to put a piece of scrap wood underneath the metal while drilling to keep it from bending.
 <!-- End Made Parts - Leaf Spring process -->
 ***
 
