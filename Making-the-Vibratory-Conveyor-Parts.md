@@ -202,7 +202,7 @@ This page describes how you might make the parts for the Vibratory Conveyor. Kee
 <!-- Start Made Parts - Shaft Collar process -->
 ### Process
 
-**Step 1:** Layout and drill a hole in a 1/2 in shaft collar. It should be sized to be a press fit onto the shaft of the motor used for the vibratory conveyor. If a shaft collar is not available, use a scrap of flat bar or something similar to make an eccentric mass that can be attached to the motor. Tip: If the drilled hole is too large, it can be reduced by hammering the flat faces of the shaft collar.
+**Step 1:** Layout and drill a hole in a 1/2 in shaft collar. It should be sized to be a press fit onto the shaft of the motor used for the vibratory conveyor. If a shaft collar is not available, use a scrap of flat bar or something similar to make an eccentric mass that can be attached to the motor. Tip: If the drilled hole is too large, it can be reduced by hammering the flat faces of the shaft collar. Note: The #32 drill bit is for a motor with a shaft diameter of 1/8 in.
 <!-- End Made Parts - Shaft Collar process -->
 ***
 
