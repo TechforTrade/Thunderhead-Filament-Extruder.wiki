@@ -87,6 +87,19 @@ This page describes how you might make the parts for the Vibratory Conveyor Stan
 </table>
 
 <!-- Start Made Parts - Stand Base for Vibratory Conveyor process -->
+## Process
+
+**Step 1:** Layout and cut the four sections of 1 in square tubing. Use a file to clean up the edges and remove any burrs.
+
+**Step 2:** Use a pair of digital calipers to determine the distance between adjacent holes on the floor flange. Different companies use different standards, so don't assume that they will all be the same.
+
+**Step 3:** Layout and drill the holes for the floor flange in the two cross bars. Oversizing the hole by one size makes assembly much easier.
+
+**Step 4:** Layout and drill the holes in the ends of the other two bars for the feet. Again consider oversizing the hole by one step if the drill bit is available.
+
+**Step 5:** Temporarily attach the floor flange to the two cross bars. Clamp the cross bars into position on the other two bars and then weld them together.
+
+The vibratory conveyor stand base is now complete. 
 <!-- End Made Parts - Stand Base for Vibratory Conveyor process -->
 ***
 
@@ -194,7 +207,7 @@ This page describes how you might make the parts for the Vibratory Conveyor Stan
 * By <a href="//commons.wikimedia.org/wiki/User:19Tarrestnom65" title="User:19Tarrestnom65">19Tarrestnom65</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=38793448">Link</a>
 * Twist Drill Bit by anderson_mrjh at https://www.flickr.com/photos/75793838@N08/6954963717
 * By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * Matt Rogge
 * By <a href="https://de.wikipedia.org/wiki/Benutzer:KMJ" class="extiw" title="de:Benutzer:KMJ">KMJ</a> - <span style="border:1px dotted #FC0;padding:0 4px"><a href="https://de.wikipedia.org/wiki/File:Gewindeschneider_01_KMJ.jpg" class="extiw" title="de:File:Gewindeschneider 01 KMJ.jpg">Gewindeschneider 01 KMJ.jpg</a></span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1304397">Link</a>
 * By Glenn McKechnie - Photo taken by the author in an engineering workshop. The vice is sitting on the table of a drill press, <a href="https://creativecommons.org/licenses/by-sa/2.5" title="Creative Commons Attribution-Share Alike 2.5">CC BY-SA 2.5</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=305027">Link</a>
