@@ -86,7 +86,6 @@ The Non-contact Diameter Sensor is designed so that it might be used in a variet
 
 <!-- Start Made Parts - Non-contact Diameter Sensor process -->
 <!-- End Made Parts - Non-contact Diameter Sensor process -->
-***
 
 ***
 ### Attributions for images used on this page
