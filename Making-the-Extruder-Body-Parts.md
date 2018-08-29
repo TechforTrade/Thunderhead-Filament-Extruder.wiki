@@ -704,7 +704,6 @@ Follow the steps for heater zone 3. They are the same.
 <!-- End Made Parts - Hopper process -->
 ***
 
-***
 ### Attributions for images used on this page
 
 * By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
