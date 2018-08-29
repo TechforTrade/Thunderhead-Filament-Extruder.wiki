@@ -380,6 +380,12 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 ### Process
 
 **Step 1:** Cut a 9/16 in. bolt to the indicated length and clean the cut edge with a file. 
+
+**Step 2:** Locate and center punch the center of the bolt and drill a pilot hole all the way through. Step up the size of the hole to 5/16 in.
+
+**Step 3:** Tap the hole to 9/16 in.
+
+**Step 4:** Use the chamfering bit to cut a chamfer in the end of the bolt.
 <!-- End Made Parts - Hex Bolt 9-16 in by 1 in long process -->
 ***
 
@@ -440,6 +446,9 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Cooling Tube process -->
+### Process
+
+**Step 1:** But a piece of brass tubing to length. 
 <!-- End Made Parts - Cooling Tube process -->
 ***
 
