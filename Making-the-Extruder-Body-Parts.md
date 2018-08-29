@@ -513,7 +513,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 
 **Step 6:** Neatly cover the soldered joints with Kapton tape.
 
-Note: An alternate method for making the joint between the copper wires and the nichrome wire is to use a butt splice which is crimped into place. 
+Note: An alternate method for making the joint between the copper wires and the nichrome wire is to use a butt splice which is crimped into place. Also don't coil up the heater. This will be done when the heater is installed on the cooling tube.
 <!-- End Made Parts - Heater Zone 3 process -->
 ***
 
@@ -688,6 +688,19 @@ Follow the steps for heater zone 3. They are the same.
 </table>
 
 <!-- Start Made Parts - Hopper process -->
+### Process
+
+**Step 1:** Layout and cut the two sections of angle iron to length. Clean up the edges and remove any burrs with a file.
+
+**Step 2:** Layout, center punch and drill the holes that the U-bolts will pass through. Oversizing the holes by one step will help with assembly.
+
+**Step 3:** Layout and cut the four pieces of plate. Note: It may be easier to make the concave cutout by first drilling a hole through some plate and then cutting the rest of the shape out after.
+
+**Step 4:** Weld the plates and angle together as shown.
+
+**Step 5:** Using a flat file (or a milling machine), Make sure that the bottom edge of the hopper is flat so that it mates with the feed throat.
+
+**Step 6:** Mount the hopper onto the feed throat and check to see that the auger will pass. If the auger gets caught on the concave sides of the hopper, runn a 1/2 inch drill bit through the feed throat with the hopper in place to fix the problem.
 <!-- End Made Parts - Hopper process -->
 ***
 
