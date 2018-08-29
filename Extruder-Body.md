@@ -304,8 +304,8 @@ Go to [Making the Extruder Body Parts](https://github.com/TechforTrade/Thunderhe
 
  - The spring pin that secures the floor flange to the 1 in. nipple.
  - The spring pin that secures the reducer to the 1 in nipple.
- - The hole in the reducer that will take an M4 set screw and lock it to the feed throat. Make sure the hole goes part way into the feed throat.
- - The holes in the merchant coupling that will lock it to the feed throat and the barrel. Make sure the holes go part way into both the feed throat and the barrel.
+ - The hole in the reducer that will take an M4 set screw and lock it to the feed throat. Make sure the hole only goes part way into the feed throat.
+ - The holes in the merchant coupling that will lock it to the feed throat and the barrel. Make sure the holes only go part way into both the feed throat and the barrel.
 
 **Step 3:** Layout the location of the opening in the feedthroat using a scribe. If it is practical for you, the opening can be cut out at this time. Otherwise cut the opening later on at step 10.
 
