@@ -89,6 +89,13 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Outfeed Mounting Bar 1 process -->
+### Process
+
+**Step 1:** Layout and cut 1 in square tubing to the lengths shown in the drawing. Clean up the ends and remove any burrs with a flat file.
+
+**Step 2:** Layout, center punch and drill the two holes in the shorter piece. Oversizing these holes by 1 step with make assembly easier.
+
+**Step 3:** Weld the two pieces of square tubing together as shown. 
 <!-- End Made Parts - Outfeed Mounting Bar 1 process -->
 ***
 
@@ -119,6 +126,9 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Vinyl Tubing 3-16 in ID process -->
+### Process
+
+**Step 1:** Cut the tubing to length with tin snips, razor blade or knife.
 <!-- End Made Parts - Vinyl Tubing 3-16 in ID process -->
 ***
 
@@ -159,6 +169,9 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Threaded Rod M8 by 120 mm long process -->
+### Process
+
+**Step 1:** Measure the threaded rod and cut to length using a hacksaw. Place a piece of cloth in the jaws of the vice to protect the threads from being damaged. Make sure that this piece of threaded rod is very straight.
 <!-- End Made Parts - Threaded Rod M8 by 120 mm long process -->
 ***
 
@@ -244,6 +257,11 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Outfeed Bar process -->
+### Process
+
+**Step 1:** Layout and cut a piece of 1 by 1/4 in. flat bar to length. Clean the ends and remove any burrs with a flat file.
+
+**Step 2:** Layout, center punch and drill the holes. For holes larger than 3 mm, first drill a pilot hole with a diameter of around 1/8 in. then step up to the final diameter.
 <!-- End Made Parts - Outfeed Bar process -->
 ***
 
@@ -329,6 +347,11 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Drive Wheel Support process -->
+### Process
+
+**Step 1:** Layout and cut a piece of 1 by 1/4 in. flat bar to length. Clean the ends and remove any burrs with a flat file.
+
+**Step 2:** Layout, center punch and drill the holes. For holes larger than 3 mm, first drill a pilot hole with a diameter of around 1/8 in. then step up to the final diameter.
 <!-- End Made Parts - Drive Wheel Support process -->
 ***
 
@@ -409,6 +432,17 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Outfeed Mount Coupling process -->
+### Process
+
+**Step 1:** Layout and cut a piece of 1 by 1/4 in. flat bar to length. Clean the ends and remove any burrs with a flat file.
+
+**Step 2:** Layout, center punch the locations of the holes.
+
+**Step 3:** Use a divider to mark the curve that will be cut into one end of the bar by placing one tip of the divider into the center punched hole.
+
+**Step 4:* Drill the holes. For holes larger than 3 mm, first drill a pilot hole with a diameter of around 1/8 in. then step up to the final diameter.
+
+**Step 5:** Use a flat file or a grinder to round off the end of the bar.
 <!-- End Made Parts - Outfeed Mount Coupling process -->
 ***
 
@@ -479,6 +513,11 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Idler Bar process -->
+### Process
+
+**Step 1:** Layout and cut a piece of 1 by 1/4 in. flat bar to length. Clean the ends and remove any burrs with a flat file.
+
+**Step 2:** Layout, center punch and drill the holes. For holes larger than 3 mm, first drill a pilot hole with a diameter of around 1/8 in. then step up to the final diameter.
 <!-- End Made Parts - Idler Bar process -->
 ***
 
@@ -519,6 +558,10 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Threaded Rod M8 by 70 mm long process -->
+### Process
+**Step 1:** Layout and cut the threaded rod to the correct length. When clamping the threaded rod in the vice, use a piece of cloth in the jaws of the vice to protect the threads.
+
+
 <!-- End Made Parts - Threaded Rod M8 by 70 mm long process -->
 ***
 
@@ -589,6 +632,11 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 </table>
 
 <!-- Start Made Parts - PivotBarEnds process -->
+### Process
+
+**Step 1:** Layout and cut a piece of 1 by 1/4 in. flat bar to length. Clean the ends and remove any burrs with a flat file.
+
+**Step 2:** Layout, center punch and drill the holes. For holes larger than 3 mm, first drill a pilot hole with a diameter of around 1/8 in. then step up to the final diameter.
 <!-- End Made Parts - PivotBarEnds process -->
 ***
 
@@ -602,6 +650,6 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 * Twist Drill Bit by anderson_mrjh at https://www.flickr.com/photos/75793838@N08/6954963717
 * By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
 * By Ricce [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Forbici_da_lamiera.jpg">from Wikimedia Commons</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * None
 * Matt Rogge
