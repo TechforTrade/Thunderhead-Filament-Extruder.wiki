@@ -302,7 +302,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 
 **Step 1:** Turn a section of brass rod to the dimensions provided in the drawing. 
 
-**Step 2:** Drill a series of  stepped holes through the nozzle as shown in the drawing.
+**Step 2:** Using a lathe, drill a series of  stepped holes through the nozzle as shown in the drawing.
 
 **Step 3:** Tap the threads in the end of the nozzle so that it can be coupled with the cooling tube.
 
@@ -377,6 +377,9 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long process -->
+### Process
+
+**Step 1:** Cut a 9/16 in. bolt to the indicated length and clean the cut edge with a file. 
 <!-- End Made Parts - Hex Bolt 9-16 in by 1 in long process -->
 ***
 
