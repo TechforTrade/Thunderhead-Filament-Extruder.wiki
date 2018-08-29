@@ -218,6 +218,22 @@ Go to [Making the QC Diameter Sensor Parts](https://github.com/TechforTrade/Thun
 <!-- End scripted assembly video image link -->
 
 <!-- Begin Steps section -->
+### Assembly Steps
+
+**Step 1:** Press M3 nuts into the mounting clamps. An easy way to do this is the insert a 20 mm socket cap screw into the bolt hole and then screw it onto the nut. By tightening the screw onto the nut, the nut will be drawn into the nut trap. Use a vice to press the 1/4 in. nut into the end of the mounting clamp that has a 1 inch groove.
+
+**Step 2:** Press a 1/4 in. bolt into the thumbnut using a vice (or hammer with light blows) and a short piece of pipe. Then add a washer and use it to couple the two mounting clamps as shown.
+
+**Step 3:** Press the 104ZZ bearings into the ends of the rollers using a vice.
+
+**Step 4:** Attach the rollers to the mounting clamp with roller supports using M4 bolts, washers, and nylock nuts.
+
+**Step 5:** Place the non-contact diameter sensor into the groove in the mounting clamp with the 3/4 in groove in the orientation shown (note the side that the wires will come out). Secure it the mounting clamp that has roller supports, four M3 socket cap screws and washers.
+
+**Step 6:** Secure the other clamp to the mounting bar with the other 1 in mounting clamp, four M3 socket cap screws and washers.
+
+The QC diameter sensor is now complete.
+
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
