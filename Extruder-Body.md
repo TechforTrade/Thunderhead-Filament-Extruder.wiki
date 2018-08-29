@@ -357,6 +357,8 @@ Go to [Making the Extruder Body Parts](https://github.com/TechforTrade/Thunderhe
 
 **Step 31:** Put the insulation for the barrel into position with the length wise slit on the top. This will allow the wires from the heaters and the thermistors to exit the insulation. You may need to make a few small cuts in the insulation wrapper to accommodate the wires. Tape the insulation into place using Kapton tape. NOTE: The fiberglass insulation is irritating. Use silicone gloves while working with it and avoid breathing any dust given off.
 
+**Note:** The ship auger and the 7/16 in socket will be put in place during the final assembly when the extruder body is attached to the gear box.
+
 The extruder body is now complete.
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
