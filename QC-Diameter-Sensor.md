@@ -222,9 +222,9 @@ Go to [Making the QC Diameter Sensor Parts](https://github.com/TechforTrade/Thun
 
 **Step 1:** Press M3 nuts into the mounting clamps. An easy way to do this is the insert a 20 mm socket cap screw into the bolt hole and then screw it onto the nut. By tightening the screw onto the nut, the nut will be drawn into the nut trap. Use a vice to press the 1/4 in. nut into the end of the mounting clamp that has a 1 inch groove.
 
-**Step 2:** Press a 1/4 in. bolt into the thumbnut using a vice (or hammer with light blows) and a short piece of pipe. Then add a washer and use it to couple the two mounting clamps as shown.
+**Step 2:** Press a 1/4 in. bolt into the thumbnut using a vice (or hammer with light blows) and a short piece of pipe. Add a washer to the bolt and use it to couple the two mounting clamps as shown.
 
-**Step 3:** Press the 104ZZ bearings into the ends of the rollers using a vice.
+**Step 3:** Press the four 104ZZ bearings into the ends of the rollers using a vice.
 
 **Step 4:** Attach the rollers to the mounting clamp with roller supports using M4 bolts, washers, and nylock nuts.
 
