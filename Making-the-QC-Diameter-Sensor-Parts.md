@@ -57,6 +57,9 @@ This page describes how you might make the parts for the QC Diameter Sensor. Kee
 </table>
 
 <!-- Start Made Parts - Support for QD Dia Sensor process -->
+### Process
+
+**Step 1:** Layout and cut a piece of 1 in square tube to the length shown on the drawing. Use a flat file to clean up the edges and remove any burrs.
 <!-- End Made Parts - Support for QD Dia Sensor process -->
 ***
 
