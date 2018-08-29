@@ -448,7 +448,15 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- Start Made Parts - Cooling Tube process -->
 ### Process
 
-**Step 1:** But a piece of brass tubing to length. 
+**Step 1:** But a piece of brass tubing slightly larger than the length indicated.
+
+**Step 2:** Using a lathe, face both ends and then turn the thin section in one end of the tube.
+
+**Step 3:** Use a 3/8 in die to cut threads into both ends of the tube as shown in the drawing.
+
+**Step 4:** Use a file to make flats on opposite sides of the cooling tube so that a wrench can be used to tighten it onto the other parts.
+
+**Step 5:** Don't bend the cooling tube until you are doing step 17 of the extruder body assembly.
 <!-- End Made Parts - Cooling Tube process -->
 ***
 
@@ -491,6 +499,21 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Heater Zone 3 process -->
+### Process
+
+**Step 1:** Cut a length of nichrome wire such that it will have a resistance of 4 ohms and strip about 3/4 of an inch of the insulation from each of the ends.
+
+**Step 2:** Cut two pieces of wire about 9 inches long and remove about 3/4 of an inch of insulation from both sides.
+
+**Step 3:** Twist the nichrome wire around one end of each of the other pieces of wire leaving a bit of space between wraps.
+
+**Step 4:** Take a piece of a lighter gauge bare copper wire and wrap it on top of the nichrome wire again leaving gaps between the wraps.
+
+**Step 5:** Solder the wrapped joints. NOTE: Solder doesn't tend to stick to nichrome wire, this is the reason for the over wrap of the thin copper wire. Make sure that the solder wets out and holds the nichrome wire in place.
+
+**Step 6:** Neatly cover the soldered joints with Kapton tape.
+
+Note: An alternate method for making the joint between the copper wires and the nichrome wire is to use a butt splice which is crimped into place. 
 <!-- End Made Parts - Heater Zone 3 process -->
 ***
 
@@ -533,6 +556,9 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Heater Zone 4 process -->
+### Process
+
+Follow the steps for heater zone 3. They are the same.
 <!-- End Made Parts - Heater Zone 4 process -->
 ***
 
@@ -575,6 +601,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Heater Zone 5 process -->
+Follow the steps for heater zone 3. They are the same.
 <!-- End Made Parts - Heater Zone 5 process -->
 ***
 
