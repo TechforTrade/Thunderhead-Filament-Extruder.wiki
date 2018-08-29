@@ -440,7 +440,7 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 
 **Step 3:** Use a divider to mark the curve that will be cut into one end of the bar by placing one tip of the divider into the center punched hole.
 
-**Step 4:* Drill the holes. For holes larger than 3 mm, first drill a pilot hole with a diameter of around 1/8 in. then step up to the final diameter.
+**Step 4:** Drill the holes. For holes larger than 3 mm, first drill a pilot hole with a diameter of around 1/8 in. then step up to the final diameter.
 
 **Step 5:** Use a flat file or a grinder to round off the end of the bar.
 <!-- End Made Parts - Outfeed Mount Coupling process -->
