@@ -135,6 +135,19 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Feed Throat process -->
+### Process
+
+**Step 1:** Cut the piece of DOM tube slightly longer than length indicated in the drawing.
+
+**Step 2:** Use a metal lathe to face both sides of the tube and bring it to its final length.
+
+**Step 3:** In one side, cut threads so that they mate with a 1/2 in. merchant coupling. The threads must be long enough so that the feed throat and the barren make contact when coupled together.
+
+**Step 4:** Tap the other end of the barrel with a 9/16 tap. Make sure that the threads are cut deep enough so that the 9/16 in. bolt screws all the way into the barrel.
+
+**Step 5:** DOM tube is 0.499 in. in diameter. It may be useful to ream it out to 1/2 in. so that the ship auger fits inside. Another possibly better option is to remove just a small bit of metal from the outside of the cutting end of the ship auger so that it fits into the barrel.
+
+**Step 6:** Wait until step 2 and step 8 of the assembly of the extruder body to make the hole for the set screw.
 <!-- End Made Parts - Feed Throat process -->
 ***
 
@@ -202,6 +215,19 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Breaker Plate process -->
+### Process
+
+**Step 1:** Cut a piece of 1/2 in. aluminum bar about 1.5 in in length. Use a lathe or careful strokes with a file to make sure the end is smooth and perpindicular.
+
+**Step 2:** Laying out the hole pattern to be drilled in one end of the bar. An easy way to do this is to print the pattern onto a piece of paper, cut it out and tape it onto the end of the rod. Use a center punch transfer the locations of the holes onto the rod.
+
+**Step 3:** Clamp the rod into a drill press vise and make sure that the rod is vertical. This can be done by first chucking the rod into the drill press and then clamping it in the vice before releasing it from the chuck of the drill press.
+
+**Step 4:** Drill all the required holes in the end of the rod. Make sure they are a bit deeper that the final thickness of the breaker plate.
+
+**Step 5:** Tap the center hole of the breaker plate for an M3 bolt.
+
+**Step 6:** Layout and cut the breaker plate off of the rest of the bar. clean the cut face up with a file or sand paper.
 <!-- End Made Parts - Breaker Plate process -->
 ***
 
@@ -272,6 +298,15 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Nozzle process -->
+### Process
+
+**Step 1:** Turn a section of brass rod to the dimensions provided in the drawing. 
+
+**Step 2:** Drill a series of  stepped holes through the nozzle as shown in the drawing.
+
+**Step 3:** Tap the threads in the end of the nozzle so that it can be coupled with the cooling tube.
+
+**Step 4:** File flats in opposite sides of the the nozzle so that a wrench can be used to tighten the nozzle onto the cooling tube.
 <!-- End Made Parts - Nozzle process -->
 ***
 
@@ -623,7 +658,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 * By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
 * By <a href="//commons.wikimedia.org/w/index.php?title=User:Taku89&amp;action=edit&amp;redlink=1" class="new" title="User:Taku89 (page does not exist)">Taku89</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=17548191">Link</a>
 * By <a href="https://de.wikipedia.org/wiki/Benutzer:KMJ" class="extiw" title="de:Benutzer:KMJ">KMJ</a> - <span style="border:1px dotted #FC0;padding:0 4px"><a href="https://de.wikipedia.org/wiki/File:Gewindeschneider_01_KMJ.jpg" class="extiw" title="de:File:Gewindeschneider 01 KMJ.jpg">Gewindeschneider 01 KMJ.jpg</a></span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1304397">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * By <a href="//commons.wikimedia.org/w/index.php?title=User:Team_Metabo_OS&amp;action=edit&amp;redlink=1" class="new" title="User:Team Metabo OS (page does not exist)">Team Metabo OS</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=33835792">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
 * Twist Drill Bit by andersen_mrjh https://www.flickr.com/photos/75793838@N08/6954963717
@@ -634,7 +669,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 * By The original uploader was <a href="https://en.wikipedia.org/wiki/User:Graibeard" class="extiw" title="wikipedia:User:Graibeard">Graibeard</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a> - Transferred from <span class="plainlinks"><a class="external text" href="//en.wikipedia.org">en.wikipedia</a></span> to Commons., <a href="https://creativecommons.org/licenses/by-sa/2.0" title="Creative Commons Attribution-Share Alike 2.0">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=2181299">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Cal.on" title="User:Cal.on">Cal.on</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=6443135">Link</a>
 * By <a href="https://nl.wikipedia.org/wiki/User:Martink" class="extiw" title="nl:User:Martink">Martink</a> from <a href="https://nl.wikipedia.org/wiki/" class="extiw" title="nl:">nl</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1768912">Link</a>
-* By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
+* By Â© <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:BenoÃ®t Prieur">BenoÃ®t Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Ejay" title="User:Ejay">Ejay</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=3580052">Link</a>
 * By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
 * Round File by Luke Milburn at: https://www.flickr.com/photos/129209751@N07/15765164292/in/photostream/
