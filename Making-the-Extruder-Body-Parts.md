@@ -65,6 +65,19 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 </table>
 
 <!-- Start Made Parts - Barrel process -->
+### Process
+
+**Step 1:** Cut the piece of DOM tube slightly longer than length indicated in the drawing.
+
+**Step 2:** Use a metal lathe to face both sides of the tube and bring it to its final length.
+
+**Step 3:** In one side, cut threads so that they mate with a 1/2 in. merchant coupling. The threads must be long enough so that the feed throat and the barren make contact when coupled together.
+
+**Step 4:** Tap the other end of the barrel with a 9/16 tap. Make sure that the threads are cut deep enough so that the 9/16 in. bolt screws all the way into the barrel.
+
+**Step 5:** DOM tube is 0.499 in. in diameter. It may be useful to ream it out to 1/2 in. so that the ship auger fits inside. Another possibly better option is to remove just a small bit of metal from the outside of the cutting end of the ship auger so that it fits into the barrel.
+
+**Step 6:** Wait until step 2 and step 8 of the assembly of the extruder body to make the hole for the set screw.
 <!-- End Made Parts - Barrel process -->
 ***
 
