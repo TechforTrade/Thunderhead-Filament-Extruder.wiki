@@ -283,6 +283,15 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 </table>
 
 <!-- Start Made Parts - Gear Box Cover process -->
+### Process
+
+**Step 1:** Layout the outline of the cover on a piece of sheet metal. 
+
+**Step 2:** Layout, center punch and drill the holes. A step drill is usefull for the larger holes as they seem to bind less frequently.
+
+**Step 3:** Cut out the sheet metal with a pair of tin snips or a slitting shear.
+
+**Step 4:** Bend the metal as shown in the drawing.
 <!-- End Made Parts - Gear Box Cover process -->
 ***
 
@@ -333,6 +342,13 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 </table>
 
 <!-- Start Made Parts - Auger Gear Shaft process -->
+### Process
+
+**Step 1:** Cut a piece of hexagonal bar a bit longer than shown in the drawing.
+
+**Step 2:** Using a lathe, face each end and then turn the shaft as shown in the drawings. Make sure that the fit between the shaft and the bushings isn't too sloppy.
+
+**Step 3:** Using a flat file,  make the square drive in the end of the shaft. NOTE: Easier or more accurate results may come from doing this on a milling machine with a dividing head or rotary table. Using a file will work fine though. Take your time to make sure the drive is centered.
 <!-- End Made Parts - Auger Gear Shaft process -->
 ***
 
@@ -388,9 +404,18 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 </table>
 
 <!-- Start Made Parts - Auger Gear Support Disk process -->
-<!-- End Made Parts - Auger Gear Support Disk process -->
-***
+### Process
 
+**Step 1:** Center punch the center of the disk and use a divider to mark the edge of the circle.
+
+**Step 2:** Cut out the disk and clean the edges with a file so that it fits the gear.
+
+**Step 3:** Use the printed part to transfer the hole locations to the disk. Drilling through the holes in the disk works. A transfer punch will also work well. Just make sure that the disk doesn't shift while marking the holes. Also mark the edges of the hexagon using a scribe.
+
+**Step 4:** Drill the holes. Drill the center hole out to 3/4 in. If you don't have a 3/4 in drill bit (or step drill) you can just use a 1/2 in. bit but you will need to do more filing in the end.
+
+**Step 5:** Bolt the disk onto the printed gear and then use a flat file or square file to file the center hole to match the hexagon in the printed part.
+<!-- End Made Parts - Auger Gear Support Disk process -->
 ***
 ### Attributions for images used on this page
 
