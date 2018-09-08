@@ -198,6 +198,27 @@ Go to [Making the Balance Parts](https://github.com/TechforTrade/Thunderhead-Fil
 <!-- End scripted assembly video image link -->
 
 <!-- Begin Steps section -->
+### Assembly Steps
+
+**Step 1:** Screw a stack of washers into the end of the lever. It may be necessary to tap the hole first though it depends on the print. NOTE: The amount of plastic delivered in each bucket can be adjusted by changing the number of washers on the end of the lever.
+
+**Step 2:** Put the bucket and lever onto the hub using a sewing pin. The pin may need to be shortened or bent so that it does not crash into the motor shaft. The lever should move freely, but the fit should not be sloppy. If you have to file the lever or hub to make them fit, don't file off too much.
+
+**Step 3:** Lock the pin into position using two set screws. The holes for the set screws may need to be tapped before inserting the pin. Don't over tighten because they may break the pin.
+
+**Step 4:** Slide the chute into position on the container. It typically doesn't need to be fastened into place, but a few sheet metal screws would hold it in place if desired.
+
+**Step 5:** Bolt the container onto the balance mount. Only tighten finger tight as the position will be adjusted during final assembly.
+
+**Step 6:** Attach the optical slot sensor to the sensor mount. It is not shown in the video, but a male 4 pin header should be soldered to the sensor after it is in place. Make sure the order of the pins matches the order of the wires in the cable that will attach it to the main circuit. If the sensor isn't held firmly in place, a bit of hot glue should suffice.
+
+**Step 7:** Bolt the sensor mount to the container using M3 fasteners.
+
+**Step 8:** Put the lever and hub into the container and then bolt the motor into place with the hub on the shaft of the motor. Use the holes in the opposite wall of the container to get the allen key into the heads of the socket cap screws.
+
+**Step 9:** Adjust the position of the hub so that the lever lines up with the optical slot sensor. Then lock it into position with a M4 set screw.
+
+The balance is now complete.
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
