@@ -96,7 +96,7 @@ This page describes how you might make the parts for the Balance. Keep in mind t
 
 **Step 2:** Layout and center punch the holes.
 
-**Step 3:** Drill the holes to size. Note using a step drill bit for the 3/4 in hole is recommended. A hole might work in a pinch. Standard twist drills will not work well for such a large hole in sheet metal.
+**Step 3:** Drill the holes to size. NOTE: Using a step drill bit for the 3/4 in hole is recommended. A hole saw might work in a pinch. Standard twist drills will not work well for such a large hole in sheet metal. A punch would also work great if one is available. Warning: If drilling, make sure the sheet metal is clamped well so that it does not come loose while drilling the larger hole.
 
 **Step 4:** Cut out the sheet metal using tin snips or a slitting shear.
 
