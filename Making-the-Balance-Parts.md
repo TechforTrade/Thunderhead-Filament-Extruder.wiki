@@ -90,6 +90,17 @@ This page describes how you might make the parts for the Balance. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Container process -->
+### Process
+
+**Step 1:** Layout the perimeter of the container on a piece of sheet metal.
+
+**Step 2:** Layout and center punch the holes.
+
+**Step 3:** Drill the holes to size. Note using a step drill bit for the 3/4 in hole is recommended. A hole might work in a pinch. Standard twist drills will not work well for such a large hole in sheet metal.
+
+**Step 4:** Cut out the sheet metal using tin snips or a slitting shear.
+
+**Step 5:** Use a sheet metal brake to bend the metal as shown in the drawing.
 <!-- End Made Parts - Container process -->
 ***
 
@@ -140,6 +151,13 @@ This page describes how you might make the parts for the Balance. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Chute for Starve Feeder process -->
+### Process
+
+**Step 1:** Layout the perimeter of the container on a piece of sheet metal.
+
+**Step 2:** Cut out the sheet metal using tin snips or a slitting shear.
+
+**Step 3:** Use a sheet metal brake to bend the metal as shown in the drawing.
 <!-- End Made Parts - Chute for Starve Feeder process -->
 ***
 
@@ -225,6 +243,13 @@ This page describes how you might make the parts for the Balance. Keep in mind t
 </table>
 
 <!-- Start Made Parts - Balance Mount 1 process -->
+### Process
+
+**Step 1:** Layout and but the square tubing to length. Remove any burrs and clean up the edges with a flat file.
+
+**Step 2:** Layout and drill holes at the end of each slot. Then use a round file to merge the two holes to make the slot.
+
+**Step 3:** Weld the two pieces of square tubing together.
 <!-- End Made Parts - Balance Mount 1 process -->
 ***
 
@@ -233,7 +258,7 @@ This page describes how you might make the parts for the Balance. Keep in mind t
 
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
 * By Allant - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4952336">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:19Tarrestnom65" title="User:19Tarrestnom65">19Tarrestnom65</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=38793448">Link</a>
 * Twist Drill Bit by anderson_mrjh at https://www.flickr.com/photos/75793838@N08/6954963717
 * None
