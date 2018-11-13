@@ -5,7 +5,6 @@
 * [Plastic Extrusion](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Plastic-Extrusion)
 
 **Build Documentation:**
-* [Overview and BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Overview-and-BOM)
 * [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
 * [Auger Motor and Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Auger-Motor-and-Gear-Box)
 * [Extruder Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Stand)
