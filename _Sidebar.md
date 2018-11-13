@@ -1,8 +1,6 @@
 [Getting Started](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Getting-Started)
 
 **Background Info:**
-* [PET Plastic](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/PET-Plastic)
-* [Plastic Extrusion](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Plastic-Extrusion)
 
 **Build Documentation:**
 * [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
