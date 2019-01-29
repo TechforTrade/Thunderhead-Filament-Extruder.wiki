@@ -1,4 +1,4 @@
-The electronics for the thunderhead are controlled by an Arduino Mega. You will need to build (or have built for you) the Thunderboard shield that provides the link between the Arduino and the rest of the machine. Instructions for building the Thunderboard can be found on the Thunderboard Shield page.
+The 12V electronics have been separated from the high voltage electronics to reduce noise in the system. The Thunderhead is controlled by an Arduino Mega. You will need to build (or have built for you) the Thunderboard shield that provides the link between the Arduino and the rest of the machine. Instructions for building the Thunderboard can be found on the Thunderboard Shield page.
 ***
 ## Bill of Materials
 <table>
