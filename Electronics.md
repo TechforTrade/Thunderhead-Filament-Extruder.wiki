@@ -46,7 +46,9 @@ The electronics for the thunderhead are controlled by an Arduino Mega. You will 
     <td>1</td>
   </tr>
 </table>
+
 ***
-##Photo Attributions
+## Photo Attributions
 Arduino Mega by David Mellis at [Flickr](https://www.flickr.com/photos/mellis/4784333051)
-DM2722A by Longs Motor at [http://www.longs-motor.com/stepper-motor-driver-dm2722a.html]
+
+DM2722A by Longs Motor at (http://www.longs-motor.com/stepper-motor-driver-dm2722a.html)
