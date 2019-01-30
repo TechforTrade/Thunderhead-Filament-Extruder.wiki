@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Water Bath.jpg" width="400" alt="Water Bath"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
+**Note:** The water bath design is being changed. This design has been found to be too short and does not provide adaquate damping between the outfeed and the nozzle. Design updates will be available shortly.
 <!-- End description of assembly -->
 ***
 
