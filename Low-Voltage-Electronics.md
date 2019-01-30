@@ -88,6 +88,13 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
     <td>4</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/3-8-in Clamp-on Type Service Entrance Connector.jpg" width="100" alt="3-8-in Clamp-on Type Service Entrance Connector.jpg"></td>
+    <td>3/8-in Clamp-on Type Service Entrance Connector</td>
+    <td></td>
+    <td>Various</td>
+    <td>2</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Low Voltage Electronics Enclosure.jpg" width="100" alt="Low Voltage Electronics Enclosure.jpg"></td>
     <td>Low Voltage Electronics Enclosure</td>
     <td>Not designed yet</td>
