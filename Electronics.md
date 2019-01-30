@@ -45,28 +45,15 @@ The 12V electronics have been separated from the high voltage electronics to red
     <td>from Longs Motor via <a href="https://www.ebay.com/itm/Nema42-Stepper-Motor-4120oz-in-42HS6480-201mm-DM2722A-110-230V-4leads-CNC-Mill/151331993403?hash=item233c16f73b:g:9xYAAOSwdB5bbURf:rk:1:pf:0">Ebay</a></td>
     <td>1</td>
   </tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/Power Switch.jpg" width="100" alt="Stepper Driver.jpg"></td>
-    <td>Power Switch</td>
-    <td>10A Rocker Switch 250V AC</td>
-    <td>Various</td>
-    <td>1</td>
-  </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/Inline GFCI.jpg" width="100" alt="In Line GFCI.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Inline%20GFCI.jpg" width="100" alt="In Line GFCI.jpg"></td>
     <td>In Line GFCI</td>
     <td>Make sure it meets your voltage requirements (120 or 240v)</td>
     <td>Various</td>
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/Inlet Male Power Socket with Fuse Rocker Switch.jpg" width="100" alt="Inlet Male Power Socket with Fuse Rocker Switch.jpg"></td>
-    <td>Inlet Male Power Socket with Fuse Rocker Switch</td>
-    <td>Make sure it meets your voltage requirements (120 or 240v)</td>
-    <td>Various</td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/Inlet Male Power Socket with Fuse Rocker Switch.jpg" width="100" alt="Inlet Male Power Socket with Fuse Rocker Switch.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Inlet%20Male%20Power%20Socket%20with%20Fuse%20Rocker%20Switch.jpg" width="100" alt="Inlet Male Power Socket with Fuse Rocker Switch.jpg"></td>
     <td>Inlet Male Power Socket with Fuse Rocker Switch</td>
     <td>Make sure it meets your voltage requirements (120 or 240v)</td>
     <td>Various</td>
