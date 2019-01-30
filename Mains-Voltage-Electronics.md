@@ -1,6 +1,6 @@
 The mains voltage electronics have been separated from the low voltage electronics to reduce noise in the system. This is a new change, and enclosures have yet to be designed. The main components are the 12v power supply, the DM2722A stepper driver, and the two solid state relays. The power cord has also been included here. It has an inline GFCI to improve the safety of the device.
 
-**WARNING!!!** Working with mains power in dangerous. Don't do it if you are unsure of what you are doing. You are responsible for your own safety.
+**WARNING!!!** Working with mains power in dangerous. Do not attempt this if you are unsure of what you are doing. You are responsible for your own safety.
 
 ***
 ## Bill of Materials
@@ -125,10 +125,16 @@ The mains voltage electronics have been separated from the low voltage electroni
     <td>Various</td>
     <td>2</td>
   </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Mains Voltage Enclosure.jpg" width="100" alt="Mains Voltage Enclosure.jpg"></td>
+    <td>Mains Voltage Enclosure</td>
+    <td>Not designed yet.</td>
+    <td>Made</td>
+    <td>1</td>
+  </tr>
 </table>
 
 ***
 ## Photo Attributions
-Arduino Mega by David Mellis at [Flickr](https://www.flickr.com/photos/mellis/4784333051)
 
 DM2722A by Longs Motor at (http://www.longs-motor.com/stepper-motor-driver-dm2722a.html)
