@@ -76,4 +76,11 @@ Now that you have finished building all of the components for the extruder it is
     <td></td>
     <td>1</td>
   </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Wire 16awg Stranded Green.jpg" width="100" alt="Wire 16awg Stranded Green.jpg"></td>
+    <td>Wire 16awg Stranded Green</td>
+    <td>For making ground connections</td>
+    <td>Various</td>
+    <td>3 ft (approx)</td>
+  </tr>
 </table>
