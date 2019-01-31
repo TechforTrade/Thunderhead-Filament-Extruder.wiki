@@ -28,7 +28,7 @@ The mains voltage electronics have been separated from the low voltage electroni
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/DM2722A.jpg" width="100" alt="Stepper Driver.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/DQ2722MA.jpg" width="100" alt="Stepper Driver.jpg"></td>
     <td>Stepper Driver</td>
     <td>Long's MN: DM2722A or Wantai MN: DQ2722MA. Buy with Stepper motor</td>
     <td>from Longs Motor via <a href="https://www.ebay.com/itm/Nema42-Stepper-Motor-4120oz-in-42HS6480-201mm-DM2722A-110-230V-4leads-CNC-Mill/151331993403?hash=item233c16f73b:g:9xYAAOSwdB5bbURf:rk:1:pf:0">Ebay</a></td>
