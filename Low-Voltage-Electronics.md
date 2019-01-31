@@ -34,7 +34,7 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Membrane Keypad.jpg" width="100" alt="Membrane Keypad.jpg"></td>
     <td>Membrane Keypad</td>
-    <td>16 button stick on keypad</td>
+    <td>4x4 stick on keypad</td>
     <td>Ebay etc.</td>
     <td>1</td>
   </tr>
