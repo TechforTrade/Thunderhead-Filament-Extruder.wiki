@@ -63,18 +63,18 @@ The mains voltage electronics have been separated from the low voltage electroni
     <td>3</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Ring Terminal.jpg" width="100" alt="Wire Nuts.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Ring Terminal.jpg" width="100" alt="Ring Terminal.jpg"></td>
     <td>Ring Terminal</td>
     <td>Sized for 16-awg wire</td>
     <td>Various</td>
-    <td>2</td>
+    <td>1</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Ground Screw.jpg" width="100" alt="Ground Screw.jpg"></td>
     <td>Ground Screw</td>
     <td>In the US 10-32 thread size is standard. Use what is acceptable in your location.</td>
     <td>Various</td>
-    <td>2</td>
+    <td>1</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/M4 Socket Cap Screw 10mm long.jpg" width="100" alt="M4 Socket Cap Screw 10mm long.jpg"></td>
