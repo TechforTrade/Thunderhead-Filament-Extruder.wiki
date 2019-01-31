@@ -13,8 +13,9 @@
 * [Primary Diameter Sensor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Primary-Diameter-Sensor)
 * [QC Diameter Sensor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/QC-Diameter-Sensor)
 * [Outfeed](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Outfeed)
-* [Mains Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Mains-Voltage-Electronics)
+* [Thunderboard Shield](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderboard-Shield)
 * [Low Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Low-Voltage-Electronics)
+* [Mains Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Mains-Voltage-Electronics)
 * [Final Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
 
 **Firmware Installation and Use**
