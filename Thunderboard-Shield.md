@@ -14,7 +14,7 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Thunderboard PCB.jpg" width="100" alt="Thunderboard PCB"></td>
     <td>Thunderboard PCB</td>
     <td></td>
-    <td><a href="brd.link">brd</a>, <a href="sch.link">sch</a></td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1G4OpyT-K65hVLJF-tWM-z0fW1C8G3zgL">sch</a>, <a href="https://drive.google.com/uc?export=download&id=1U6U792sSWdf3OGmC97BEJQFxoujAhs0C">brd</a></td>
     <td>1</td>
   </tr>
    <tr>
