@@ -56,7 +56,7 @@ The mains voltage electronics have been separated from the low voltage electroni
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Wire Nuts.jpg" width="100" alt="Wire Nuts.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Wire Nut Red.jpg" width="100" alt="Wire Nut Red.jpg"></td>
     <td>Wire Nuts</td>
     <td>Must have capacity for 5 16-awg wires. Typically red in the US.</td>
     <td>Various</td>
