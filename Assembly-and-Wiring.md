@@ -83,4 +83,18 @@ Now that you have finished building all of the components for the extruder it is
     <td>Various</td>
     <td>3 ft (approx)</td>
   </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Ring Terminal.jpg" width="100" alt="Ring Terminal.jpg"></td>
+    <td>Ring Terminal</td>
+    <td>Sized for 16-awg wire</td>
+    <td>Various</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Ground Screw.jpg" width="100" alt="Ground Screw.jpg"></td>
+    <td>Ground Screw</td>
+    <td>In the US 10-32 thread size is standard. Use what is acceptable in your location.</td>
+    <td>Various</td>
+    <td>1</td>
+  </tr>
 </table>
