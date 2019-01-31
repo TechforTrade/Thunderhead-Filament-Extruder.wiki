@@ -1,4 +1,4 @@
-The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield is used to create an interface between the Arduino and the rest of the machine. You or a PCB manufacturer (contact us in a pinch) will need to make the Thunderboard. Learn more about the Thunderboard on its documentation page. **Note** The low voltage and mains voltage components have recently been separated to reduce noise especially in the LCD and Keypad. The new enclosure has yet to be designed. 
+The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield is used to create an interface between the Arduino and the rest of the machine. You or a PCB manufacturer (contact us in a pinch) will need to make the Thunderboard. Learn more about the Thunderboard on its [documentation page](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderboard-Shield). **Note** The low voltage and mains voltage components have recently been separated to reduce noise especially in the LCD and Keypad. The new enclosure has yet to be designed. 
 
 ***
 ## Bill of Materials
@@ -20,7 +20,7 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Thunderboard Shield.jpg" width="100" alt="Thunderboard Shield.jpg"></td>
     <td>Thunderboard Shield</td>
-    <td><a href="www.link.here">Documentation Page</a></td>
+    <td><a href="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderboard-Shield">Documentation Page</a></td>
     <td>Made</td>
     <td>1</td>
   </tr>
