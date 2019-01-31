@@ -14,6 +14,125 @@ The Thunderboard Shield is designed as a one sided PCB so that it can be locally
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Thunderboard PCB.jpg" width="100" alt="Thunderboard PCB"></td>
     <td>Thunderboard PCB</td>
     <td></td>
-    <td>[brd](brd.file), [sch](schematic.file)</td>
+    <td><a href="brd.link">brd</a>, <a href="sch.link">sch</a></td>
     <td>1</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 1k.jpg" width="100" alt="Resistor 1k.jpg"></td>
+    <td>Resistor 1k</td>
+    <td></td>
+    <td>Various</td>
+    <td>9</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 330ohm.jpg" width="100" alt="Resistor 330ohm.jpg"></td>
+    <td>Resistor 330ohm</td>
+    <td></td>
+    <td>Various</td>
+    <td>9</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Female Pass Through Header 8pos.jpg" width="100" alt="Female Pass Through Header 8pos.jpg"></td>
+    <td>Female Pass Through Header 8pos</td>
+    <td>0.1 in pitch</td>
+    <td>Various</td>
+    <td>7</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Female Pass Through Header 10pos.jpg" width="100" alt="Female Pass Through Header 10pos.jpg"></td>
+    <td>Female Pass Through Header 10pos</td>
+    <td>0.1 in pitch</td>
+    <td>Various</td>
+    <td>3</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 2x5.jpg" width="100" alt="Male Header 2x5.jpg"></td>
+    <td>Male Header 2x5</td>
+    <td>0.1 in pitch</td>
+    <td>Various</td>
+    <td>1</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 5 Pin.jpg" width="100" alt="Male Header 5Pin.jpg"></td>
+    <td>Male Header 5 Pin</td>
+    <td>0.1 in pitch</td>
+    <td>Various</td>
+    <td>2</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 4 pin.jpg" width="100" alt="Male Header 4 pin.jpg"></td>
+    <td>Male Header 4 Pin</td>
+    <td>0.1 in pitch</td>
+    <td>Various</td>
+    <td>6</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 16 pin.jpg" width="100" alt="Male Header 16 pin.jpg"></td>
+    <td>Male Header 16 Pin</td>
+    <td>0.1 in pitch</td>
+    <td>Various</td>
+    <td>1</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Screw Terminal 3.5mm 2 Position.jpg" width="100" alt="Screw Terminal 3.5mm 2 Position.jpg"></td>
+    <td>Screw Terminal 3.5mm 2 Position</td>
+    <td></td>
+    <td></td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Fuse Clip Blade.jpg" width="100" alt="Fuse Clip Blade.jpg"></td>
+    <td>Fuse Clip Blade</td>
+    <td>For mini blade fuses</td>
+    <td></td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Fuse 10A Mini Blade.jpg" width="100" alt="Fuse 10A Mini Blade.jpg"></td>
+    <td>Fuse 10A Mini Blade</td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Fuse 5A Mini Blade.jpg" width="100" alt="Fuse 5A Mini Blade.jpg"></td>
+    <td>Fuse 5A Mini Blade</td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Buzzer 5v Active.jpg" width="100" alt="Buzzer 5v Active.jpg"></td>
+    <td>Buzzer 5v Active</td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Transistor 2n2222.jpg" width="100" alt="Transistor 2n2222.jpg"></td>
+    <td>Transistor 2n2222</td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Potentiometer 10k.jpg" width="100" alt="Potentiometer 10k.jpg"></td>
+    <td>Potentiometer 10k</td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Jumper Wire 18awg.jpg" width="100" alt="Jumper Wire 18awg.jpg"></td>
+    <td>Jumper Wire 18awg</td>
+    <td></td>
+    <td></td>
+    <td>1 in</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Jumper Wire 24awg.jpg" width="100" alt="Jumper Wire 24awg.jpg"></td>
+    <td>Jumper Wire 24awg</td>
+    <td></td>
+    <td></td>
+    <td>2 in</td>
   </tr>
