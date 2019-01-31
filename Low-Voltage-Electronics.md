@@ -53,6 +53,20 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
     <td>1 ft approx</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Cat 5 Cable Stranded.jpg" width="100" alt="Cat 5 Cable Stranded.jpg"></td>
+    <td>Cat 5 Cable Stranded</td>
+    <td></td>
+    <td></td>
+    <td>65 ft approx</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Wire 4 conductor 18awg Stranded Shielded.jpg" width="100" alt="Wire 4 conductor 18awg Stranded Shielded.jpg"></td>
+    <td>Wire 4 conductor 18awg Stranded Shielded</td>
+    <td>Shielded cable may help with noise</td>
+    <td><a href="https://www.ebay.com/itm/50-FEET-18-4-AWG-SHIELDED-STRANDED-WIRE-CABLE-CNC-STEPPER-MOTORS/351744627477?hash=item51e59d1315:g:F70AAOSwiYFXJTK7:sc:USPSPriorityMailPaddedFlatRateEnvelope!98118!US!-1:rk:1:pf:0">Ebay</a></td>
+    <td>30ft approx</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/M3 Socket Cap Screw 20mm Long.jpg" width="100" alt="M3 Socket Cap Screw 20mm Long.jpg"></td>
     <td>M3 Socket Cap Screw 20mm Long</td>
     <td></td>
