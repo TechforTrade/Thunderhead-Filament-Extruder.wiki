@@ -102,7 +102,7 @@ The mains voltage electronics have been separated from the low voltage electroni
     <td>Wire 16awg Stranded Green</td>
     <td>For making ground connections</td>
     <td>Various</td>
-    <td>10 ft (approx)</td>
+    <td>3 ft (approx)</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Wire 16awg Stranded Black.jpg" width="100" alt="Wire 16awg Stranded Black.jpg"></td>
