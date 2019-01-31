@@ -1,4 +1,4 @@
-The Thunderboard Shield is designed as a one sided PCB so that it can be locally made. The PCB should be made using 1 oz/sqft material. Traces located on the top layer of the board are jumper wires. 
+The Thunderboard Shield is designed as a one sided PCB  with through hole components so that it can be locally made. The PCB should be made using 1 oz/sqft material. Traces located on the top layer of the board (red) are jumper wires. 
 
 ***
 ## Bill of Materials
