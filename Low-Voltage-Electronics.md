@@ -43,14 +43,14 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
     <td>Ribbon Cable 16 Conductor</td>
     <td>With female/female headers</td>
     <td>Build your own or buy on Ebay etc.</td>
-    <td>1 ft approx</td>
+    <td>6 in. approx</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Ribbon Cable 8 Conductor.jpg" width="100" alt="Ribbon Cable 8 Conductor.jpg"></td>
     <td>Ribbon Cable 8 Conductor</td>
     <td>With female/male headers.</td>
     <td>Build your own or buy on Ebay etc.</td>
-    <td>1 ft approx</td>
+    <td>6 in. approx</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/M3 Socket Cap Screw 20mm Long.jpg" width="100" alt="M3 Socket Cap Screw 20mm Long.jpg"></td>
