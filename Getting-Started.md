@@ -7,7 +7,7 @@ Building the Thunderhead filament extruder requires a variety of skills and tool
 ## Metal Working Tools
 Shop tools can be expensive. Keep in mind that you don't have to own all of these tools. You may be able to borrow a tool, or have another local shop do some of the work for you.
 #### Layout
-* Digital calipers - 150mm with 0.01 mm precision
+* Digital calipers - 150mm with 0.02 mm precision
 * Combination square
 * L square ruler (for sheet metal layout)
 * Center punch (a sharpened nail setter will work)
