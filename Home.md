@@ -39,5 +39,7 @@ Before you begin to build the Thunderhead, it would be a good idea to familiariz
 
 **Production:**  Usually around 0.75 kg per hour.
 
+**Power Requirements:** 240 or 120 volt versions can be built.
+
 
 
