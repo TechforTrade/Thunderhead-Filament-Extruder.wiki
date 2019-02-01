@@ -18,6 +18,13 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>1</td>
   </tr>
    <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 3k.jpg" width="100" alt="Resistor 3k.jpg"></td>
+    <td>Resistor 3k</td>
+    <td></td>
+    <td>Various</td>
+    <td>1</td>
+  </tr>
+   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 1k.jpg" width="100" alt="Resistor 1k.jpg"></td>
     <td>Resistor 1k</td>
     <td></td>
@@ -29,19 +36,19 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>Resistor 330ohm</td>
     <td></td>
     <td>Various</td>
-    <td>9</td>
+    <td>1</td>
   </tr>
    <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Female Pass Through Header 8pos.jpg" width="100" alt="Female Pass Through Header 8pos.jpg"></td>
     <td>Female Pass Through Header 8pos</td>
-    <td>0.1 in pitch</td>
+    <td>0.1 in pitch with long pins that can be plugged into the Arduino below</td>
     <td>Various</td>
     <td>7</td>
   </tr>
    <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Female Pass Through Header 10pos.jpg" width="100" alt="Female Pass Through Header 10pos.jpg"></td>
     <td>Female Pass Through Header 10pos</td>
-    <td>0.1 in pitch</td>
+    <td>0.1 in pitch with long pins that can be plugged into the Arduino below</td>
     <td>Various</td>
     <td>3</td>
   </tr>
@@ -84,34 +91,34 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Fuse Clip Blade.jpg" width="100" alt="Fuse Clip Blade.jpg"></td>
     <td>Fuse Clip Blade</td>
     <td>For mini blade fuses</td>
-    <td></td>
+    <td><a href="https://www.digikey.com/products/en?keywords=bk-6011-nd">Digikey BK-6011-ND</a></td>
     <td>4</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Fuse 10A Mini Blade.jpg" width="100" alt="Fuse 10A Mini Blade.jpg"></td>
     <td>Fuse 10A Mini Blade</td>
     <td></td>
-    <td></td>
+    <td><a href="https://www.digikey.com/products/en?keywords=f991-nd">Digikey F991-ND</a></td>
     <td>1</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Fuse 5A Mini Blade.jpg" width="100" alt="Fuse 5A Mini Blade.jpg"></td>
     <td>Fuse 5A Mini Blade</td>
     <td></td>
-    <td></td>
+    <td><a href="https://www.digikey.com/products/en?keywords=f6075-nd">Digikey f6075-ND</a></td>
     <td>1</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Buzzer 5v Active.jpg" width="100" alt="Buzzer 5v Active.jpg"></td>
     <td>Buzzer 5v Active</td>
     <td></td>
-    <td></td>
+    <td><a href="https://www.digikey.com/product-detail/en/pui-audio-inc/AI-1223-TWT-5V-5-R/668-1458-ND/5011393">Digikey 668-1458-ND</a></td>
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Transistor 2n2222.jpg" width="100" alt="Transistor 2n2222.jpg"></td>
-    <td>Transistor 2n2222</td>
-    <td></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Transistor PN2222A.jpg" width="100" alt="Transistor PN2222A.jpg"></td>
+    <td>Transistor PN2222A</td>
+    <td>or equivalent</td>
     <td></td>
     <td>1</td>
   </tr>
