@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/QC Diameter Sensor.jpg" width="400" alt="QC Diameter Sensor"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
+**Note:** The Non-contact Diameter Sensor has its own repository. This page mainly describes how to make the mounts needed to use it as the QC diameter sensor. Go to the [Non-contact Diameter Sensor wiki](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki) for documentation on how to build it.
 <!-- End description of assembly -->
 ***
 
