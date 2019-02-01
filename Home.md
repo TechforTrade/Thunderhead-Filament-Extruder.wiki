@@ -5,7 +5,7 @@
 The Thunderhead Filament Extruder is an open source, small scale extruder for recycling PET plastic into 3D printing filament. The intent of this machine is to:
 * Enable small scale local recycling
 * Reduce barriers to access 3D printing around the world
-* Provide access to needed items
+* Provide means for obtaining to needed items
 * Promote small business development
 
 Techfortrade's work in Nairobi is an example of what can be done with the Thunderhead Filament Extruder. In 2018, Techfortrade 3D printed 50 digital microscopes that were distributed to 12 local schools. The microscopes were made using filament from extruder. The filament was 100% recycled from locally collected waste plastic. 
