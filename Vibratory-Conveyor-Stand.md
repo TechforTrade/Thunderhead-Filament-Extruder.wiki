@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Vibratory Conveyor Stand.jpg" width="400" alt="Vibratory Conveyor Stand"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
+**Note:** The Vibratory Conveyor Stand is no longer being used with the extruder. 
 <!-- End description of assembly -->
 ***
 
