@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Balance.jpg" width="400" alt="Balance"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
+**Note:** The Balance is no longer being used with the extruder. 
 <!-- End description of assembly -->
 ***
 
