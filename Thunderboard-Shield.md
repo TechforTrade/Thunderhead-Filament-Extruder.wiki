@@ -29,7 +29,7 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>Resistor 1k</td>
     <td></td>
     <td>Various</td>
-    <td>9</td>
+    <td>8</td>
   </tr>
    <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 330ohm.jpg" width="100" alt="Resistor 330ohm.jpg"></td>
