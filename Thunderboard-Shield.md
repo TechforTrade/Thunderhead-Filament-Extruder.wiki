@@ -116,6 +116,13 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>1</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Tip120 Darlington Transistor.jpg" width="100" alt="Tip120 Darlington Transistor.jpg"></td>
+    <td>Tip120 Darlington Transistor</td>
+    <td></td>
+    <td></td>
+    <td>3</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Potentiometer 10k.jpg" width="100" alt="Potentiometer 10k.jpg"></td>
     <td>Potentiometer 10k</td>
     <td></td>
