@@ -60,14 +60,14 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>2</td>
   </tr>
    <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 4 pin.jpg" width="100" alt="Male Header 4 pin.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 4 Pin.jpg" width="100" alt="Male Header 4 Pin.jpg"></td>
     <td>Male Header 4 Pin</td>
     <td>0.1 in pitch</td>
     <td>Various</td>
     <td>6</td>
   </tr>
    <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 16 pin.jpg" width="100" alt="Male Header 16 pin.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Male Header 16 Pin.jpg" width="100" alt="Male Header 16 Pin.jpg"></td>
     <td>Male Header 16 Pin</td>
     <td>0.1 in pitch</td>
     <td>Various</td>
