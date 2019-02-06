@@ -53,21 +53,21 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
     <td>6 in. approx</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/M3 Socket Cap Screw 20mm Long.jpg" width="100" alt="M3 Socket Cap Screw 20mm Long.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M3 Socket Cap Screw 20mm Long.jpg" width="100" alt="M3 Socket Cap Screw 20mm Long.jpg"></td>
     <td>M3 Socket Cap Screw 20mm Long</td>
     <td></td>
     <td></td>
     <td>8</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/M3 Nut.jpg" width="100" alt="M3 Nut.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M3 Nut.jpg" width="100" alt="M3 Nut.jpg"></td>
     <td>M3 Nut</td>
     <td></td>
     <td></td>
     <td>8</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/M3 Washer.jpg" width="100" alt="M3 Washer.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/M3 Washer.jpg" width="100" alt="M3 Washer.jpg"></td>
     <td>M3 Washer</td>
     <td></td>
     <td></td>
@@ -81,7 +81,7 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/LCD Standoff.jpg" width="100" alt="LCD Standoff.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/LCD Standoff.jpg" width="100" alt="LCD Standoff.jpg"></td>
     <td>LCD Standoff</td>
     <td></td>
     <td>Printed</td>
