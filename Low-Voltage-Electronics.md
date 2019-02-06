@@ -53,7 +53,7 @@ The extruder is controlled using an Arduino Mega 2560. The Thunderboard shield i
     <td>6 in. approx</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket Cap Screw M3 by 20 mm Long.jpg" width="100" alt="M3 Socket Cap Screw 20mm Long.jpg"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket Cap Screw M3 by 20 mm long.jpg" width="100" alt="M3 Socket Cap Screw 20mm Long.jpg"></td>
     <td>M3 Socket Cap Screw 20mm Long</td>
     <td></td>
     <td></td>
