@@ -512,13 +512,13 @@ Note: The feed throat is not complete, but will be finished during the assembly 
 
 **Step 1:** Cut a length of nichrome wire such that it will have a resistance of 4 ohms and strip about 3/4 of an inch of the insulation from each of the ends.
 
-**Step 2:** Cut two pieces of wire about 9 inches long and remove about 3/4 of an inch of insulation from both sides.
+**Step 2:** Cut two pieces of 18 awg wire about 9 inches long and remove about 3/4 of an inch of insulation from both sides.
 
 **Step 3:** Twist the nichrome wire around one end of each of the other pieces of wire leaving a bit of space between wraps.
 
 **Step 4:** Take a piece of a lighter gauge bare copper wire and wrap it on top of the nichrome wire again leaving gaps between the wraps.
 
-**Step 5:** Solder the wrapped joints. NOTE: Solder doesn't tend to stick to nichrome wire, this is the reason for the over wrap of the thin copper wire. Make sure that the solder wets out and holds the nichrome wire in place.
+**Step 5:** Solder the wrapped joints. NOTE: Solder doesn't tend to stick to nichrome wire, this is the reason for the over wrap of the thin copper wire. Make sure that the solder wets out and holds the nichrome wire in place. A better way to do this is to just use crimp-on non-insulated butt connectors.
 
 **Step 6:** Neatly cover the soldered joints with Kapton tape.
 
