@@ -23,9 +23,6 @@
 **Firmware Installation and Use**
 * [Thunderware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderware)
 * [Starve Feeder Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder-Firmware)
-* [Diameter Sensor Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Diameter-Sensor-Firmware)
-* [Spooler Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Spooler-Firmware)
-
 
 **Testing the Machine**
 * [Testing the Thunderhead](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Testing-the-Thunderhead)
