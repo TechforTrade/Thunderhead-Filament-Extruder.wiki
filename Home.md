@@ -17,6 +17,7 @@ The Thunderhead filament extruder is an open source, small scale extruder design
 - [Building the Thunderhead](#building-the-thunderhead)
 - [Software](#software)
 - [Operation](#operation)
+- [Ongoing Work](#ongoing-work)
 - [Contributing](#contributing)
 - [Maintainers](#maintainers)
 - [Acknowledgements](#acknowledgements)
@@ -48,10 +49,10 @@ Techfortrade's work in Nairobi is an example of what can be done with the Thunde
 ## PET Plastic 
 The Thunderhead is designed to extrude Polyethylene Terephthalate (PET or PETE) for the following reasons:
 
--  Prints  very well on printers such as the Retr3D
+-  Prints  very well on printers such as the [Retr3D](https://workbench.grabcad.com/workbench/projects/gca2J0QcDEIaNjuB-nneDSSlMV6iSH-e0MRxe-ucqSTfrz#/space/gcCrMVB7Ebtl0wVu-_DmtbMccudm1ABAHWKdPWWlo-JM9F)
 -  Easy to find nearly anywhere on the planet
 -  Has good physical properties
--  Reasonably safe to work with, especially compared to ABS which often has Brominated Flame Retardants (BFR)
+-  Reasonably safe to work with, especially compared to post consumer ABS which often has Brominated Flame Retardants (BFR)
 
 PET is easily identified by the following symbol usually located on the bottom on the bottle:
 
@@ -124,9 +125,6 @@ Note that you don't necessarily have to own all of these tools. A local shop cou
 * Horizontal band saw (optional) - For cutting stock metal to size. A hacksaw and vice will work, but will be slower.
 
 
-
-
-
 ## Software
 
 Please refer to our [wiki](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki) for detailed information on the use of the various bits of code kept in this repository.
@@ -134,26 +132,11 @@ Please refer to our [wiki](https://github.com/TechforTrade/Thunderhead-Filament-
 Five firmware installations must be completed to get the Thunderhead up and running. These are:
 
 - **Thunderware.ino** - for the Arduino mega 2560 that controls the machine (located in the controller box)
-- **StarveFeeder.ino** - Upload to the Arduino Nano that controls the starve feeder.
 - **Diameter_Sensor.ino (x2)** - Install on <u>both</u> the primary and QC diameter sensor Arduino Nanos.
-- **Spooler.ino** - Upload to the Arduino Nano that controls the spooler.
 
 Additionally, there is code written in Processing called **Extruder_Data_visualizer.pde** that produces real time graphs of the the output of the diameter sensors as well as the outfeed roller RPM. This can be useful for tuning the PID in the primary diameter sensor that controls the filament diameter.
 
-## Contributing
-
-We'd love your help! You can contribute in many ways. Here are a few:
-
-* Technical support on designs, code etc.
-* Help improve the wiki and other documentation.
-* Testing. Different Extrusion parameters, code, etc.
-* Connect us with other interested individuals and groups.
-* Donate! [Techfortrade](http://www.techfortrade.org/) is a non profit organization working to create business opportunities in low resource settings.
-<a href="https://www.globalgiving.org/projects/digital-blacksmiths-3d-printing-from-trash/"><img src="https://www.globalgiving.org/img/buttons/donate_now.png" alt="Donate Now"/></a>
-
-
-
-## On Going Work
+## Ongoing Work
 
 All the of the most up to date CAD files can be found [here on our GrabCAD Workbench](https://workbench.grabcad.com/workbench/projects/gcvN9Xsi01SW-lFGhJRj_-4vqndCMFAaoUt_-UQBdidnVn#/space/gc8b8c582LagITdwrMEId6wysTlJX_nukUvWoRwEQ_1f4U). The following are a few ideas that we are hoping to pursue:
 
@@ -177,7 +160,7 @@ The drying hopper has been designed, built and tested on its own. So far, it loo
 The shape and diameter of the filament is essentially set when the hot plastic
 enters the water bath. Unwanted movement of the filament down stream from this
 point can greatly impact the shape of the filament. New strategies for guiding
-the filament in a controlled manner need to be explored. 
+the filament in a controlled manner need to be explored. We have recently redesigned the water bath. It is now longer and has a 10 foot long piece of aluminum angle positioned like a "V" under the water that helps to gently constrain the movement of the filament. It has also been noted that movement of the filament down stream of the outfeed rollers (especially twisting) impacts the movement of the filament at the nozzle.
 
 #### Nozzle Geometry and Drawdown ####
 It may be fruitful to explore different nozzle geometries and the amount and
@@ -198,6 +181,18 @@ possibly be added to scavenge water remaining in the melt, which would help
 improve viscosity. Nucleating agents such as sodium benzoate and talc might be
 used to encourage crystal growth, growing more numerous and smaller crystals
 which may help to reduce the brittleness of crystalline polymer. Could this be a route to producing printable crystalline PET?
+
+
+## Contributing
+
+We'd love your help! You can contribute in many ways. Here are a few:
+
+* Technical support on designs, code etc.
+* Help improve the wiki and other documentation.
+* Testing. Different Extrusion parameters, code, etc.
+* Connect us with other interested individuals and groups.
+* Donate! [Techfortrade](http://www.techfortrade.org/) is a non profit organization working to create business opportunities in low resource settings.
+<a href="https://www.globalgiving.org/projects/digital-blacksmiths-3d-printing-from-trash/"><img src="https://www.globalgiving.org/img/buttons/donate_now.png" alt="Donate Now"/></a>
 
 
 ## Maintainers
