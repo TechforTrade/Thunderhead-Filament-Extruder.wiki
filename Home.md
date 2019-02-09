@@ -2,17 +2,37 @@
 
 # Thunderhead Filament Extruder
 
-The Thunderhead filament extruder is a  small scale extruder designed by Techfortrade that can be used for recycling PET plastic bottle flake directly into 3D printing filament. A special emphasis throughout the design has been placed on using affordable and easily attainable materials. This repository serves as a host for the documentation and code used with the machine. We are using GrabCAD Workbench for the hardware development and will place snapshots of the CAD files here on Github with each release. Current (though not necessarily stable) files can be accessed on our [GrabCAD partner space](https://workbench.grabcad.com/workbench/projects/gcvN9Xsi01SW-lFGhJRj_-4vqndCMFAaoUt_-UQBdidnVn#/space/gc8b8c582LagITdwrMEId6wysTlJX_nukUvWoRwEQ_1f4U).
+The Thunderhead filament extruder is an open source, small scale extruder designed by Techfortrade that can be used for recycling PET plastic bottle flake directly into 3D printing filament. A special emphasis throughout the design has been placed on using affordable and easily attainable materials. This repository serves as a host for the documentation and code used with the machine. We are using GrabCAD Workbench for the hardware development and will place links to the CAD files here on Github with each release. Current (though not necessarily stable) files can be accessed on our [GrabCAD partner space](https://workbench.grabcad.com/workbench/projects/gcvN9Xsi01SW-lFGhJRj_-4vqndCMFAaoUt_-UQBdidnVn#/space/gc8b8c582LagITdwrMEId6wysTlJX_nukUvWoRwEQ_1f4U).
 
-The Thunderhead Filament Extruder is an open source, small scale extruder for recycling PET plastic into 3D printing filament. The intent of this machine is to:
-* Enable small scale local recycling
-* Reduce barriers to access 3D printing around the world
-* Provide means for obtaining to needed items
-* Promote small business development
 
-#### The Thunderhead converts clean and dry PET flake into 3D printing Filament
-<img src="./img/Flake_To_Filament.jpg" width="600" align="middle">
+# Table of Contents
 
+- [PET Plastic](#pet-plastic)
+- [Safety and Liability](#safety-and-liability)
+- [Building the Thunderhead](#building-the-thunderhead)
+- [Software](#software)
+- [Operation](#operation)
+- [Contributing](#contributing)
+- [Maintainers](#maintainers)
+- [Acknowledgements](#acknowledgements)
+- [License](#license)
+
+## Goals
+The Thunderhead is designed with the intent of making it possible to recycle plastic from the post consumer waste stream into 3D printing filament on a small scale with minimal start up capital required. This makes the following possible:
+- Low cost 3D printing filament anywhere in the world
+- Enable local capture of the value contained in waste plastic
+- Access to expensive or hard to find items via 3D printing (eg. [Open Flexure Microscope](https://github.com/rwb27/openflexure_microscope))
+- Small scale business opportunities without need for large amounts of capital
+- Enable local recycling where it is otherwise not possible
+
+
+
+
+
+#### The Thunderhead converts clean and dry PET flake directly into 3D printing Filament
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Flake_To_Filament.jpg" width="600" align="middle">
+
+#### Use in Kenya
 Techfortrade's work in Nairobi is an example of what can be done with the Thunderhead Filament Extruder. In 2018, Techfortrade 3D printed 50 digital microscopes that were distributed to 12 local schools. The microscopes were made using filament from extruder. The filament was 100% recycled from locally collected waste plastic. 
 
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Nairobi%20Work.jpg" width="800" alt="Nairobi Work">
