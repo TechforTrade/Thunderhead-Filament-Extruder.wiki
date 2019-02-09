@@ -142,7 +142,7 @@ All the of the most up to date CAD files can be found [here on our GrabCAD Workb
 
 ### Planned Improvements and Experiments ###
 
-#### Feedback Control####
+#### Feedback Control ####
 
 The non-contact diameter sensors are now working so we can get real time information on diameter. The code for using feedback control to maintain constant diameter is also in place. What needs to be done now is to find the correct  placement of the sensor and tune the PID.
 
