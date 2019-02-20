@@ -143,3 +143,9 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td></td>
     <td>2 in</td>
   </tr>
+</table>
+
+After soldering the components into place on the board, it might be a good idea to do some testing to avoid damaging components when the electronics are powered up. This should only take a few minutes. Set your multimeter to the continuity setting so that it beeps if you find a short and do the following:
+* Make sure each header pin is not shorted to either of its neighbors.
+* Make sure that the 5V, 12V and ground traces are not shorted to each other.
+* Make sure that none of the header pins are shorted to 5V, 12V or ground unless they are supposed to be.
