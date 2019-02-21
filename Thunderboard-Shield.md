@@ -29,14 +29,28 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>Resistor 1k</td>
     <td></td>
     <td>Various</td>
-    <td>8</td>
+    <td>5</td>
   </tr>
    <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 330ohm.jpg" width="100" alt="Resistor 330ohm.jpg"></td>
-    <td>Resistor 330ohm</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 1k.jpg" width="100" alt="Resistor 1k.jpg"></td>
+    <td>Resistor 1k</td>
     <td></td>
     <td>Various</td>
-    <td>1</td>
+    <td>5</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 100R.jpg" width="100" alt="Resistor 100R.jpg"></td>
+    <td>Resistor 100R</td>
+    <td></td>
+    <td>Various</td>
+    <td>3</td>
+  </tr>
+   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 100K.jpg" width="100" alt="Resistor 100K.jpg"></td>
+    <td>Resistor 100K</td>
+    <td></td>
+    <td>Various</td>
+    <td>3</td>
   </tr>
    <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Female Pass Through Header 8pos.jpg" width="100" alt="Female Pass Through Header 8pos.jpg"></td>
@@ -116,8 +130,8 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Tip120 Darlington Transistor.jpg" width="100" alt="Tip120 Darlington Transistor.jpg"></td>
-    <td>Tip120 Darlington Transistor</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/STP55NF06L.jpg" width="100" alt="STP55NF06L.jpg"></td>
+    <td>STP55NF06L</td>
     <td></td>
     <td></td>
     <td>3</td>
