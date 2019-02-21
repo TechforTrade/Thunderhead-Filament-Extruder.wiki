@@ -32,11 +32,11 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
     <td>5</td>
   </tr>
    <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 1k.jpg" width="100" alt="Resistor 1k.jpg"></td>
-    <td>Resistor 1k</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 330ohm.jpg" width="100" alt="Resistor 330ohm.jpg"></td>
+    <td>Resistor 330ohm</td>
     <td></td>
     <td>Various</td>
-    <td>5</td>
+    <td>1</td>
   </tr>
    <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/Thunderboard-Compatable/img/Resistor 100R.jpg" width="100" alt="Resistor 100R.jpg"></td>
