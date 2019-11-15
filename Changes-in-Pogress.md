@@ -8,6 +8,8 @@
 
 **Water Bath** - We are looking into the possibility of air cooling the filament which will reduce cost and make diameter measurements near the nozzle easier. Experimentation is needed.
 
+**Extruder Body** - we have made some slight changes to the extruder body so that most or all of the plumbing parts are not needed. We have found that the plumbing parts are not uniform and frequently low quality and don't align well - especially floor flanges. Changes not documented yet.
+
 **Spooler** - Early attempts at a spooler were not sufficient. This is a needed component. It should have its own control electronics and interface with the rest of the machine via IIC. It must not overpower the outfeed and should evenly distribute filament across the spool. 
 
 **Current Priorities** - 
