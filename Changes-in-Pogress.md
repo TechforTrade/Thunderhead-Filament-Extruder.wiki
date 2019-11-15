@@ -12,5 +12,9 @@
 
 **Spooler** - Early attempts at a spooler were not sufficient. This is a needed component. It should have its own control electronics and interface with the rest of the machine via IIC. It must not overpower the outfeed and should evenly distribute filament across the spool. 
 
+**Chopper** - Here's a link to our CAD files for the chopper. It isn't documented yet. [Chopper Link](https://workbench.grabcad.com/workbench/projects/gcuRj1zwqYIrEuXklRkvhJqUCTJX8FESzU5Z8kLlWnEMd1#/space/gcmPKl0CtDvLoLzlZEzx17VlYjP7hdAWi2ZqAMTaPy0hCL)
+
+**Drying Box** - Here's a link to our CAD files for the drying box. It isn't documented yet. [Drying Box Link](https://workbench.grabcad.com/workbench/projects/gcuRj1zwqYIrEuXklRkvhJqUCTJX8FESzU5Z8kLlWnEMd1#/space/gcmPKl0CtDvLoLzlZEzx17VlYjP7hdAWi2ZqAMTaPy0hCL)
+
 **Current Priorities** - 
 
