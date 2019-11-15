@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Extruder Body.jpg" width="400" alt="Extruder Body"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
+**Note:** The hopper on the Extruder Body has been eliminated. In the new design, the small hopper seen in the photo above is part of the Drying Hopper.
 <!-- End description of assembly -->
 ***
 
