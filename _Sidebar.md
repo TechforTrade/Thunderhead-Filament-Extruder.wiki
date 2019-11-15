@@ -2,7 +2,7 @@
 
 [Getting Started](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Getting-Started)
 
-**Background Info:**
+[Changes in Pogress](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Changes-in-Pogress)
 
 **Build Documentation:**
 * [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
