@@ -14,7 +14,7 @@
 
 **Chopper** - Here's a link to our CAD files for the chopper. It isn't documented yet. [Chopper Link](https://workbench.grabcad.com/workbench/projects/gcuRj1zwqYIrEuXklRkvhJqUCTJX8FESzU5Z8kLlWnEMd1#/space/gcmPKl0CtDvLoLzlZEzx17VlYjP7hdAWi2ZqAMTaPy0hCL)
 
-**Drying Box** - Here's a link to our CAD files for the drying box. It isn't documented yet. [Drying Box Link](https://workbench.grabcad.com/workbench/projects/gcuRj1zwqYIrEuXklRkvhJqUCTJX8FESzU5Z8kLlWnEMd1#/space/gcmPKl0CtDvLoLzlZEzx17VlYjP7hdAWi2ZqAMTaPy0hCL)
+**Drying Box** - Here's a link to our CAD files for the drying box. It isn't documented yet. [Drying Box Link](https://workbench.grabcad.com/workbench/projects/gcuRj1zwqYIrEuXklRkvhJqUCTJX8FESzU5Z8kLlWnEMd1#/space/gcmPKl0CtDvLoLzlZEzx17VlYjP7hdAWi2ZqAMTaPy0hCL). The electronics board needs to be redesigned because the power traces weren't large enough. The current version we have in use is just using a thermostat instead of a microcontroller.
 
 **Current Priorities** - 
 
