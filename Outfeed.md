@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Outfeed.jpg" width="400" alt="Outfeed"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
+**Note:** The outfeed doesn't generate enough clamping pressure on the filament. We typically hang a weight off of the idler bar so that the rollers have sufficient grip on the filament when they get wet.
 <!-- End description of assembly -->
 ***
 
