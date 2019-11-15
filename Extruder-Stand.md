@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Extruder Stand.jpg" width="400" alt="Extruder Stand"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
+**Note:** The electronics enclosure is being split into two, so the controller mount and supports may not be necessary any more. Also the Drying hopper interferes with the fume hood. The fume hood will need to be redesigned.
 <!-- End description of assembly -->
 ***
 
