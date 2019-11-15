@@ -6,6 +6,8 @@
 
 **Diameter Sensors** - Our laser based non-contact diameter sensor has been problematic and we have decided to stop development on it for the time being. We are now switching to a computer vision based diameter sensor pioneered by Joshua Pearce's group at Michigan Tech. It is uses a Raspberry Pi and a pi camera. It is still in development phase, but it looks promising as we have measured diameters down to 0.02mm repeatably. Use of a Raspberry Pi may also open up the door to create a GUI for the machine and enable control/diagnostics over the internet.
 
+**Water Bath** - We are looking into the possibility of air cooling the filament which will reduce cost and make diameter measurements near the nozzle easier. Experimentation is needed.
+
 **Spooler** - Early attempts at a spooler were not sufficient. This is a needed component. It should have its own control electronics and interface with the rest of the machine via IIC. It must not overpower the outfeed and should evenly distribute filament across the spool. 
 
 **Current Priorities** - 
