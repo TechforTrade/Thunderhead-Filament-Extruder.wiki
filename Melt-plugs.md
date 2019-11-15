@@ -1,4 +1,4 @@
-A melt plug forms when melted plastic flows backward in the barrel of the extruder and solidifies. This creates a blockade, stopping plastic from reaching the barrel, effectively stopping any further extrusion. 
+A melt plug forms when melted plastic flows backward in the barrel of the extruder and solidifies. This creates a blockade, stopping plastic from moving down the barrel, effectively stopping any further extrusion. 
 
 A melt plug will form when
 
