@@ -1,0 +1,12 @@
+**Thunderboard** - A new electronics board has been designed. It has been tested on the benchtop but not with the machine. This should simplify the electronics instalation greatly.
+
+**Electronics enclosures** - Previously, the high and low voltage electronics were housed in the same box. There were a number of interference issues especially with the keypad and LCD. We are moving towards using two enclosures - one for the high voltage components and one for the low. They have not been designed yet. The controller box in the old design will no longer be used.
+
+**Drying hopper** - A drying hopper has been designed and somewhat tested. The results are good. Unfortunately the designs are not documented yet. Check out the GrabCAD page for the Solidworks files. The drying hopper takes the place of the starve feeder which was made from the vibratory conveyor and balance.
+
+**Diameter Sensors** - Our laser based non-contact diameter sensor has been problematic and we have decided to stop development on it for the time being. We are now switching to a computer vision based diameter sensor pioneered by Joshua Pearce's group at Michigan Tech. It is uses a Raspberry Pi and a pi camera. It is still in development phase, but it looks promising as we have measured diameters down to 0.02mm repeatably. Use of a Raspberry Pi may also open up the door to create a GUI for the machine and enable control/diagnostics over the internet.
+
+**Spooler** - Early attempts at a spooler were not sufficient. This is a needed component. It should have its own control electronics and interface with the rest of the machine via IIC. It must not overpower the outfeed and should evenly distribute filament across the spool. 
+
+**Current Priorities** - 
+
