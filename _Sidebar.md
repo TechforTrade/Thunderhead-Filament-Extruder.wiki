@@ -31,8 +31,6 @@
 
 **Troubleshooting**
 * [Melt Plugs](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Melt-Plugs)
-* [LCD and Keypad](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/LCD-and-Keypad)
-* [Starve Feeder](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder-Troubleshooting)
 
 **Obsolete Parts and Code**
 * [Balance](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Balance)
