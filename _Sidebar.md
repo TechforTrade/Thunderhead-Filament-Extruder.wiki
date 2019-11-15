@@ -17,8 +17,6 @@
 
 **Firmware Installation and Use**
 * [Thunderware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderware)
-* [Starve Feeder Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder-Firmware)
-
 **Testing the Machine**
 * [Testing the Thunderhead](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Testing-the-Thunderhead)
 * [Defining Extrusion Profiles](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Defining-Extrusion-Profiles)
@@ -35,9 +33,10 @@
 * [LCD and Keypad](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/LCD-and-Keypad)
 * [Starve Feeder](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder-Troubleshooting)
 
-**Obsolete Parts**
+**Obsolete Parts and Code**
 * [Balance](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Balance)
 * [Vibratory Conveyor Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Vibratory-Conveyor-Stand)
 * [Vibratory Conveyor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Vibratory-Conveyor)
 * [Primary Diameter Sensor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Primary-Diameter-Sensor)
 * [QC Diameter Sensor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/QC-Diameter-Sensor)
+* [Starve Feeder Firmware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Starve-Feeder-Firmware)
