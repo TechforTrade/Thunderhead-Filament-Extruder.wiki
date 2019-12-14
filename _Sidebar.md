@@ -5,6 +5,7 @@
 [Changes in Pogress](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Changes-in-Pogress)
 
 **Build Documentation:**
+* [BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/BOM)
 * [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
 * [Auger Motor and Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Auger-Motor-and-Gear-Box)
 * [Drying Hopper](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-Hopper)
