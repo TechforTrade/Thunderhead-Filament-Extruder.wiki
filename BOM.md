@@ -1025,7 +1025,7 @@ and End comments.
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Pipe%20Insulation%20-%20High%20Temp.jpg" width="100" alt="Pipe Insulation - High Temp"></td>
     <td>Pipe Insulation - High Temp</td>
-    <td>High temp insulation e.g. https://www.grainger.com/product/OWENS-CORNING-1-Thick-4LFD2</td>
+    <td>High temp insulation e.g Owens Corning</td>
     <td>Purchased</td>
     <td></td>
     <td>1</td>
