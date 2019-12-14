@@ -6,7 +6,7 @@ Place your additions outside of Begin
 and End comments.
 -->
 <!-- Begin script generated assembly image -->
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Thunderhead Filament Extruder.jpg" width="400" alt="Thunderhead Filament Extruder"><!-- End script generated assembly image -->
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Thunderhead%20Filament%20Extruder.jpg" width="400" alt="Thunderhead Filament Extruder"><!-- End script generated assembly image -->
 <!-- Begin description of assembly -->
 <!-- End description of assembly -->
 ***
