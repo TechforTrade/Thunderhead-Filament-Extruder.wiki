@@ -40,7 +40,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Vertical Bar - Guide Roller</td>
+    <td>Aluminum, Square Tube, 3/4 in x 3/4 in x 1/16 in</td>
     <td>Aluminum, Square Tube, 3/4 in x 3/4 in x 1/16 in</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -56,7 +56,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Lower air delivery tube</td>
+    <td>Aluminum, Tube, 1 in OD x 1/16 in Thick</td>
     <td>Aluminum, Tube, 1 in OD x 1/16 in Thick</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -72,7 +72,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Hopper - Support Angle</td>
+    <td>Metal Angle, 3/4 in x 3/4 in x 1/8 in</td>
     <td>Metal Angle, 3/4 in x 3/4 in x 1/8 in</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -88,7 +88,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Drive Wheel Support</td>
+    <td>Steel, Flat Bar, 1 in x 1/4 in</td>
     <td>Steel, Flat Bar, 1 in x 1/4 in</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -136,7 +136,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Hopper - Support Arm</td>
+    <td>Steel, Square Tube, 1 in x 1 in x 1/16 in</td>
     <td>Steel, Square Tube, 1 in x 1 in x 1/16 in</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -184,7 +184,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Extruder Mounting Spacer</td>
+    <td>Steel, Square Tube, 1 in x 1 in x 1/8 in</td>
     <td>Steel, Square Tube, 1 in x 1 in x 1/8 in</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -224,7 +224,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Face Plate - Low V Electronics</td>
+    <td>Sheet Metal, 0.75 mm Thick</td>
     <td>Sheet Metal, 0.75 mm Thick</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -264,7 +264,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Auger Gear Support Disk</td>
+    <td>Sheet Metal, 1.5 mm Thick</td>
     <td>Sheet Metal, 1.5 mm Thick</td>
     <td>For the Following Parts</td>
     <td></td>
@@ -288,7 +288,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>Hopper - Air Inlet Bell</td>
+    <td>Stainless Steel, Sheet, 0.454 mm Thick</td>
     <td>Stainless Steel, Sheet, 0.454 mm Thick</td>
     <td>For the Following Parts</td>
     <td></td>
