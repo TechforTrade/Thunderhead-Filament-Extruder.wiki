@@ -40,7 +40,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 1 parts purchase </td>
     <td>Aluminum, Square Tube, 3/4 in x 3/4 in x 1/16 in</td>
     <td></td>
     <td></td>
@@ -57,7 +57,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 2 parts purchase </td>
     <td>Aluminum, Tube, 1 in OD x 1/16 in Thick</td>
     <td></td>
     <td></td>
@@ -74,7 +74,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 3 parts purchase </td>
     <td>Metal Angle, 3/4 in x 3/4 in x 1/8 in</td>
     <td></td>
     <td></td>
@@ -91,7 +91,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 8 parts purchase </td>
     <td>Steel, Flat Bar, 1 in x 1/4 in</td>
     <td></td>
     <td></td>
@@ -140,7 +140,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 13 parts purchase </td>
     <td>Steel, Square Tube, 1 in x 1 in x 1/16 in</td>
     <td></td>
     <td></td>
@@ -189,7 +189,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 14 parts purchase </td>
     <td>Steel, Square Tube, 1 in x 1 in x 1/8 in</td>
     <td></td>
     <td></td>
@@ -233,7 +233,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 18 parts purchase </td>
     <td>Sheet Metal, 0.75 mm Thick</td>
     <td></td>
     <td></td>
@@ -274,7 +274,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 20 parts purchase </td>
     <td>Sheet Metal, 1.5 mm Thick</td>
     <td></td>
     <td></td>
@@ -299,7 +299,7 @@ and End comments.
   <tr><td></td><td></td><td></td><td></td><td></td><td></td></tr>
   <tr>
     <td></td>
-    <td>For the Following Parts</td>
+    <td>For the following 40 parts purchase </td>
     <td>Stainless Steel, Sheet, 0.454 mm Thick</td>
     <td></td>
     <td></td>
