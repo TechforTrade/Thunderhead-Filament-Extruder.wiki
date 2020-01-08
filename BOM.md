@@ -228,7 +228,7 @@ and End comments.
     <td>Sheet Metal, 0.75 mm Thick</td>
     <td>For the Following Parts</td>
     <td></td>
-    <td>11379.36 mm</td>
+    <td>606912.28 mm^2</td>
   </tr>
   <tr style="background-color:#e1eef0">
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Face%20Plate%20-%20Low%20V%20Electronics.jpg" width="100" alt="Face Plate - Low V Electronics"></td>
@@ -268,7 +268,7 @@ and End comments.
     <td>Sheet Metal, 1.5 mm Thick</td>
     <td>For the Following Parts</td>
     <td></td>
-    <td>11379.36 mm</td>
+    <td>664681.28 mm^2</td>
   </tr>
   <tr style="background-color:#e1eef0">
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger%20Gear%20Support%20Disk.jpg" width="100" alt="Auger Gear Support Disk"></td>
@@ -292,7 +292,7 @@ and End comments.
     <td>Stainless Steel, Sheet, 0.454 mm Thick</td>
     <td>For the Following Parts</td>
     <td></td>
-    <td>11379.36 mm</td>
+    <td>1633038.58 mm^2</td>
   </tr>
   <tr style="background-color:#e1eef0">
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper%20-%20Air%20Inlet%20Bell.jpg" width="100" alt="Hopper - Air Inlet Bell"></td>
