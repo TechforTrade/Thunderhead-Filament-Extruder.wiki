@@ -271,6 +271,13 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1AqQDDchz2beqDyn_1nijD84Sfmdet1Q5">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=14Aw8SCCEior079JRLhxPrhSaYbRBlqay">drawing</a></td>
     <td>1</td>
   </tr>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
+  </tr>
   <tr>
     <td></td>
     <td>For the following 4 parts purchase --></td>
