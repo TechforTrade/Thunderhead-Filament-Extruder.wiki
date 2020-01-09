@@ -54,7 +54,7 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1JkPBo7NtI6taTnWZfyVa-VynGiPMA6qG">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1GR7Bj29hWSZmaEnTVwu3TZ6s_yJOA37y">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -77,7 +77,7 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -100,7 +100,7 @@ and End comments.
     <td></td>
     <td>2</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -155,7 +155,7 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1d70m6HfCoAh3j6V0-XHpK9aYuBid4XQ5">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ehY18WR3XsiFQ7AU17plgUhjKHWAIQsw">drawing</a></td>
     <td>2</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -210,7 +210,7 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ufyzcj1ZteOKRfiL-oYDPObww07YnuAC">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1tYZ8cbAsQKqZyBzDvLBdJDOheO2E6nCr">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -233,7 +233,7 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1SJfDUgSpmTIZxnkav9wBInviAGCCDvyo">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1FAdlFgLR_3QMIW_wOrmWud-eUleLjDuh">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -304,7 +304,7 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -335,7 +335,7 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
@@ -510,7 +510,7 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>--------</td>
+  <tr><td>-------</td>
     <td>---------------------</td>
     <td>---------------------</td>
     <td>----------</td>
