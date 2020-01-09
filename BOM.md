@@ -40,7 +40,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase </td>
+    <td>For the following 1 parts purchase --></td>
     <td>Aluminum, Square Tube, 3/4 in x 3/4 in x 1/16 in</td>
     <td></td>
     <td></td>
@@ -54,10 +54,16 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1JkPBo7NtI6taTnWZfyVa-VynGiPMA6qG">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1GR7Bj29hWSZmaEnTVwu3TZ6s_yJOA37y">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase </td>
+    <td>For the following 1 parts purchase --></td>
     <td>Aluminum, Tube, 1 in OD x 1/16 in Thick</td>
     <td></td>
     <td></td>
@@ -71,10 +77,16 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase </td>
+    <td>For the following 1 parts purchase --></td>
     <td>Metal Angle, 3/4 in x 3/4 in x 1/8 in</td>
     <td></td>
     <td></td>
@@ -88,10 +100,16 @@ and End comments.
     <td></td>
     <td>2</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td></td>
-    <td>For the following 5 parts purchase </td>
+    <td>For the following 5 parts purchase --></td>
     <td>Steel, Flat Bar, 1 in x 1/4 in</td>
     <td></td>
     <td></td>
@@ -137,10 +155,16 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1d70m6HfCoAh3j6V0-XHpK9aYuBid4XQ5">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ehY18WR3XsiFQ7AU17plgUhjKHWAIQsw">drawing</a></td>
     <td>2</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td></td>
-    <td>For the following 5 parts purchase </td>
+    <td>For the following 5 parts purchase --></td>
     <td>Steel, Square Tube, 1 in x 1 in x 1/16 in</td>
     <td></td>
     <td></td>
@@ -186,10 +210,16 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ufyzcj1ZteOKRfiL-oYDPObww07YnuAC">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1tYZ8cbAsQKqZyBzDvLBdJDOheO2E6nCr">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase </td>
+    <td>For the following 1 parts purchase --></td>
     <td>Steel, Square Tube, 1 in x 1 in x 1/8 in</td>
     <td></td>
     <td></td>
@@ -203,7 +233,13 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1SJfDUgSpmTIZxnkav9wBInviAGCCDvyo">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1FAdlFgLR_3QMIW_wOrmWud-eUleLjDuh">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper%20-%20Heater%20Coupler%20Insulative%20Backing.jpg" width="100" alt="Hopper - Heater Coupler Insulative Backing"></td>
     <td>Hopper - Heater Coupler Insulative Backing</td>
@@ -230,7 +266,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 4 parts purchase </td>
+    <td>For the following 4 parts purchase --></td>
     <td>Sheet Metal, 0.75 mm Thick</td>
     <td></td>
     <td></td>
@@ -268,10 +304,16 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td></td>
-    <td>For the following 2 parts purchase </td>
+    <td>For the following 2 parts purchase --></td>
     <td>Sheet Metal, 1.5 mm Thick</td>
     <td></td>
     <td></td>
@@ -293,10 +335,16 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td></td>
-    <td>For the following 20 parts purchase </td>
+    <td>For the following 20 parts purchase --></td>
     <td>Stainless Steel, Sheet, 0.454 mm Thick</td>
     <td></td>
     <td></td>
@@ -462,7 +510,13 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>----</td><td>----------</td><td>---------------</td><td>--------</td><td>--------</td><td></td>--------</tr>
+  <tr><td>------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>----------</td>
+    <td>----------</td>
+  </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Adjustable%20Vertical%20Clamp.jpg" width="100" alt="Adjustable Vertical Clamp"></td>
     <td>Adjustable Vertical Clamp</td>
