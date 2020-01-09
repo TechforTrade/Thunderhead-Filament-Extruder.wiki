@@ -38,6 +38,13 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1egTDfSLwEy4bTM_rpj7WqPq5uLFlVlC9">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1Ev3nhqgSXuW1AAvio7aTNpZcgxpxoUgk">drawing</a></td>
     <td>1</td>
   </tr>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
+  </tr>
   <tr>
     <td></td>
     <td>For the following 1 parts purchase --></td>
@@ -46,7 +53,7 @@ and End comments.
     <td></td>
     <td>550 mm</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Vertical%20Bar%20-%20Guide%20Roller.jpg" width="100" alt="Vertical Bar - Guide Roller"></td>
     <td>Vertical Bar - Guide Roller</td>
     <td></td>
@@ -54,12 +61,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1JkPBo7NtI6taTnWZfyVa-VynGiPMA6qG">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1GR7Bj29hWSZmaEnTVwu3TZ6s_yJOA37y">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td></td>
@@ -69,7 +76,7 @@ and End comments.
     <td></td>
     <td>695 mm</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Lower%20air%20delivery%20tube.jpg" width="100" alt="Lower air delivery tube"></td>
     <td>Lower air delivery tube</td>
     <td></td>
@@ -77,12 +84,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td></td>
@@ -92,7 +99,7 @@ and End comments.
     <td></td>
     <td>995 mm</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper%20-%20Support%20Angle.jpg" width="100" alt="Hopper - Support Angle"></td>
     <td>Hopper - Support Angle</td>
     <td></td>
@@ -100,12 +107,12 @@ and End comments.
     <td></td>
     <td>2</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td></td>
@@ -115,7 +122,7 @@ and End comments.
     <td></td>
     <td>1883 mm</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Drive%20Wheel%20Support.jpg" width="100" alt="Drive Wheel Support"></td>
     <td>Drive Wheel Support</td>
     <td></td>
@@ -155,12 +162,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1d70m6HfCoAh3j6V0-XHpK9aYuBid4XQ5">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ehY18WR3XsiFQ7AU17plgUhjKHWAIQsw">drawing</a></td>
     <td>2</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td></td>
@@ -170,7 +177,7 @@ and End comments.
     <td></td>
     <td>12300 mm</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper%20-%20Support%20Arm.jpg" width="100" alt="Hopper - Support Arm"></td>
     <td>Hopper - Support Arm</td>
     <td></td>
@@ -210,12 +217,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ufyzcj1ZteOKRfiL-oYDPObww07YnuAC">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1tYZ8cbAsQKqZyBzDvLBdJDOheO2E6nCr">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td></td>
@@ -225,7 +232,7 @@ and End comments.
     <td></td>
     <td>12491 mm</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Extruder%20Mounting%20Spacer.jpg" width="100" alt="Extruder Mounting Spacer"></td>
     <td>Extruder Mounting Spacer</td>
     <td></td>
@@ -233,12 +240,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1SJfDUgSpmTIZxnkav9wBInviAGCCDvyo">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1FAdlFgLR_3QMIW_wOrmWud-eUleLjDuh">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper%20-%20Heater%20Coupler%20Insulative%20Backing.jpg" width="100" alt="Hopper - Heater Coupler Insulative Backing"></td>
@@ -272,7 +279,7 @@ and End comments.
     <td></td>
     <td>608000 mm^2</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Face%20Plate%20-%20Low%20V%20Electronics.jpg" width="100" alt="Face Plate - Low V Electronics"></td>
     <td>Face Plate - Low V Electronics</td>
     <td></td>
@@ -304,12 +311,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td></td>
@@ -319,7 +326,7 @@ and End comments.
     <td></td>
     <td>676600 mm^2</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger%20Gear%20Support%20Disk.jpg" width="100" alt="Auger Gear Support Disk"></td>
     <td>Auger Gear Support Disk</td>
     <td></td>
@@ -335,12 +342,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td></td>
@@ -350,7 +357,7 @@ and End comments.
     <td></td>
     <td>1657600 mm^2</td>
   </tr>
-  <tr style="background-color:#e1eef0">
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper%20-%20Air%20Inlet%20Bell.jpg" width="100" alt="Hopper - Air Inlet Bell"></td>
     <td>Hopper - Air Inlet Bell</td>
     <td></td>
@@ -510,12 +517,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td>-----</td>
+    <td>-------------------</td>
+    <td>-------------------</td>
+    <td>--------</td>
+    <td>-------</td>
+    <td>-------</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Adjustable%20Vertical%20Clamp.jpg" width="100" alt="Adjustable Vertical Clamp"></td>
