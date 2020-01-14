@@ -78,6 +78,13 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1egTDfSLwEy4bTM_rpj7WqPq5uLFlVlC9">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1Ev3nhqgSXuW1AAvio7aTNpZcgxpxoUgk">drawing</a></td>
     <td>1</td>
   </tr>
+  <tr><td>-------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>---------</td>
+    <td>---------</td>
+  </tr>
   <tr>
     <td></td>
     <td>For the following 1 parts purchase --></td>
@@ -95,8 +102,8 @@ and End comments.
     <td>1</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -118,8 +125,8 @@ and End comments.
     <td>1</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -141,8 +148,8 @@ and End comments.
     <td>2</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -196,8 +203,8 @@ and End comments.
     <td>2</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -251,8 +258,8 @@ and End comments.
     <td>1</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -274,8 +281,8 @@ and End comments.
     <td>1</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -295,6 +302,13 @@ and End comments.
     <td>Made</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1_P8BP5e34kihYXt7vzx0sa_kQi3eGrtF">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1vNg6U_rb4kR-azv2nfNAXaKCoxaQ7ctZ">drawing</a></td>
     <td>1</td>
+  </tr>
+  <tr><td>-------</td>
+    <td>------------------</td>
+    <td>------------------</td>
+    <td>----------</td>
+    <td>---------</td>
+    <td>---------</td>
   </tr>
   <tr>
     <td></td>
@@ -337,8 +351,8 @@ and End comments.
     <td>1</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -368,8 +382,8 @@ and End comments.
     <td>1</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
@@ -535,8 +549,8 @@ and End comments.
     <td>1</td>
   </tr>
   <tr><td>-------</td>
-    <td>---------------------</td>
-    <td>---------------------</td>
+    <td>------------------</td>
+    <td>------------------</td>
     <td>----------</td>
     <td>---------</td>
     <td>---------</td>
