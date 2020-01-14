@@ -6,20 +6,16 @@
 
 **Build Documentation:**
 * [Purchasing BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Purchasing BOM)
-* [BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/BOM)
 * [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
 * [Auger Motor and Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Auger-Motor-and-Gear-Box)
-* [Drying Hopper](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-Hopper)
 * [Extruder Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Stand)
+* [Drying Hopper](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-Hopper)
 * [Water Bath](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Water-Bath)
 * [Outfeed](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Outfeed)
 * [Thunderboard Shield](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderboard-Shield)
-* [Low Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Low-Voltage-Electronics)
-* [Mains Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Mains-Voltage-Electronics)
-* [Final Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
-* [Hopper](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Hopper)
 * [Electronics - Low Voltage](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Electronics---Low-Voltage)
 * [Electronics - High Voltage](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Electronics---High-Voltage)
+* [Final Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
 
 **Firmware Installation and Use**
 * [Thunderware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderware)
