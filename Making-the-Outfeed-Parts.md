@@ -640,7 +640,7 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 <!-- End Made Parts - PivotBarEnds process -->
 ***
 
-
+***
 ### Attributions for images used on this page
 
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
@@ -650,6 +650,6 @@ This page describes how you might make the parts for the Outfeed. Keep in mind t
 * Twist Drill Bit by anderson_mrjh at https://www.flickr.com/photos/75793838@N08/6954963717
 * By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
 * By Ricce [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Forbici_da_lamiera.jpg">from Wikimedia Commons</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * None
 * Matt Rogge

@@ -24,6 +24,46 @@ and End comments.
   </tr>
 <!-- Begin scripted BOM table rows -->
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Water%20Bath%20Frame.jpg" width="100" alt="Water Bath Frame"></td>
+    <td>Water Bath Frame</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tank%20Sides%20and%20Bottom.jpg" width="100" alt="Tank Sides and Bottom"></td>
+    <td>Tank Sides and Bottom</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tank%20End.jpg" width="100" alt="Tank End"></td>
+    <td>Tank End</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Foot%20Attachment%20Plate.jpg" width="100" alt="Foot Attachment Plate"></td>
+    <td>Foot Attachment Plate</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>4</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Paint^Water%20Bath.jpg" width="100" alt="Paint^Water Bath"></td>
+    <td>Paint^Water Bath</td>
+    <td>To keep water bath from rusting.</td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Horizontal%20Bar%20-%20Guide%20Roller.jpg" width="100" alt="Horizontal Bar - Guide Roller"></td>
     <td>Horizontal Bar - Guide Roller</td>
     <td></td>
@@ -45,14 +85,6 @@ and End comments.
     <td></td>
     <td>Made</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1JkPBo7NtI6taTnWZfyVa-VynGiPMA6qG">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1GR7Bj29hWSZmaEnTVwu3TZ6s_yJOA37y">drawing</a></td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Water%20Bath%20Weldment.jpg" width="100" alt="Water Bath Weldment"></td>
-    <td>Water Bath Weldment</td>
-    <td></td>
-    <td>Made</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1AqQDDchz2beqDyn_1nijD84Sfmdet1Q5">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=14Aw8SCCEior079JRLhxPrhSaYbRBlqay">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -80,6 +112,14 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/90473A223.jpg" width="100" alt="90473A223"></td>
+    <td>90473A223*</td>
+    <td></td>
+    <td>Purchased</td>
+    <td></td>
+    <td>4</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/C%20Clamp%203%20in.jpg" width="100" alt="C Clamp 3 in"></td>
     <td>C Clamp 3 in</td>
     <td></td>
@@ -102,14 +142,6 @@ and End comments.
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1FgHHJMOUXoqayRaIEm14fmquTQNY9ItV">step</a></td>
     <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%201-2%20in.jpg" width="100" alt="Nut 1-2 in"></td>
-    <td>Nut 1-2 in</td>
-    <td></td>
-    <td>Purchased</td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ukgSIidrqzdd6NOnpRM_4v15K2_p7RYr">step</a></td>
-    <td>4</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%201-4%20in.jpg" width="100" alt="Nut 1-4 in"></td>
@@ -182,7 +214,6 @@ and End comments.
 ## Making The Parts
 <!-- Begin scripted Making The Parts section -->
 Go to [Making the Water Bath Parts](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Making-the-Water-Bath-Parts) for information on how to build the following parts:
-* Water Bath Weldment
 * Horizontal Bar - Guide Roller
 * Vertical Bar - Guide Roller
 * Support - Sensor and Outfeed

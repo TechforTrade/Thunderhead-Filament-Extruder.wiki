@@ -5,6 +5,7 @@
 [Changes in Pogress](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Changes-in-Pogress)
 
 **Build Documentation:**
+* [Purchasing BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Purchasing BOM)
 * [BOM](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/BOM)
 * [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
 * [Auger Motor and Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Auger-Motor-and-Gear-Box)
@@ -16,6 +17,9 @@
 * [Low Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Low-Voltage-Electronics)
 * [Mains Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Mains-Voltage-Electronics)
 * [Final Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
+* [Hopper](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Hopper)
+* [Electronics - Low Voltage](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Electronics---Low-Voltage)
+* [Electronics - High Voltage](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Electronics---High-Voltage)
 
 **Firmware Installation and Use**
 * [Thunderware](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderware)

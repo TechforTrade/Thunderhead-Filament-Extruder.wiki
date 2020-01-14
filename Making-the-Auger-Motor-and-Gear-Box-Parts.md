@@ -7,9 +7,9 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 #### Contents
 1. [Bottom Plate](#making-the-bottom-plate)
 2. [Top Plate](#making-the-top-plate)
-3. [Gear Box Cover](#making-the-gear-box-cover)
-4. [Auger Gear Shaft](#making-the-auger-gear-shaft)
-5. [Auger Gear Support Disk](#making-the-auger-gear-support-disk)
+3. [Auger Gear Shaft](#making-the-auger-gear-shaft)
+4. [Auger Gear Support Disk](#making-the-auger-gear-support-disk)
+5. [Gear Box Cover](#making-the-gear-box-cover)
 <!-- End TOC -->
 ***
 
@@ -231,70 +231,6 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 <!-- End Made Parts - Top Plate process -->
 ***
 
-## Making the Gear Box Cover
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear Box Cover.jpg" width="400" alt="Gear Box Cover">
-<!-- Start Made Parts - Gear Box Cover description -->
-<!-- End Made Parts - Gear Box Cover description -->
-
-### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear Box Cover Drawing 0.jpg" width="400" alt="Gear Box Cover-Drawing-0">
-
-### Tools
-<table> 
-  <tr>
-    <th>Item No.</th>
-    <th>Image</th>
-    <th>Name</th>
-  </tr>
-<!-- Start Made Parts - Gear Box Cover auto generated tools -->
-  <tr>
-    <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
-    <td>Combination Square</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
-    <td>Center Punch</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
-    <td>Scriber</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
-    <td>Tin Snips</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Step%20Drill%20Bit.jpg" width="100" alt="Step Drill Bit"></td>
-    <td>Step Drill Bit</td>
-  </tr>
-  <tr>
-    <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
-    <td>File - Flat</td>
-  </tr>
-<!-- End Made Parts - Gear Box Cover auto generated tools -->
-<!-- Start Made Parts - Gear Box Cover custom tools -->
-<!-- End Made Parts - Gear Box Cover custom tools -->
-</table>
-
-<!-- Start Made Parts - Gear Box Cover process -->
-### Process
-
-**Step 1:** Layout the outline of the cover on a piece of sheet metal. 
-
-**Step 2:** Layout, center punch and drill the holes. A step drill is usefull for the larger holes as they seem to bind less frequently.
-
-**Step 3:** Cut out the sheet metal with a pair of tin snips or a slitting shear.
-
-**Step 4:** Bend the metal as shown in the drawing.
-<!-- End Made Parts - Gear Box Cover process -->
-***
-
 ## Making the Auger Gear Shaft
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger Gear Shaft.jpg" width="400" alt="Auger Gear Shaft">
 <!-- Start Made Parts - Auger Gear Shaft description -->
@@ -368,36 +304,6 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Auger Gear Support Disk auto generated tools -->
-  <tr>
-    <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
-    <td>Drill Press</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit - 4mm"></td>
-    <td>Drill Bit - 4mm</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Step%20Drill%20Bit.jpg" width="100" alt="Step Drill Bit"></td>
-    <td>Step Drill Bit</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/4FlutedCountersink.jpg" width="100" alt="Countersink bit"></td>
-    <td>Countersink bit</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
-    <td>File - Flat</td>
-  </tr>
-  <tr>
-    <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/divider.jpg" width="100" alt="Divider"></td>
-    <td>Divider</td>
-  </tr>
 <!-- End Made Parts - Auger Gear Support Disk auto generated tools -->
 <!-- Start Made Parts - Auger Gear Support Disk custom tools -->
 <!-- End Made Parts - Auger Gear Support Disk custom tools -->
@@ -418,6 +324,70 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 <!-- End Made Parts - Auger Gear Support Disk process -->
 ***
 
+## Making the Gear Box Cover
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear Box Cover.jpg" width="400" alt="Gear Box Cover">
+<!-- Start Made Parts - Gear Box Cover description -->
+<!-- End Made Parts - Gear Box Cover description -->
+
+### Drawings
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear Box Cover Drawing 0.jpg" width="400" alt="Gear Box Cover-Drawing-0">
+
+### Tools
+<table> 
+  <tr>
+    <th>Item No.</th>
+    <th>Image</th>
+    <th>Name</th>
+  </tr>
+<!-- Start Made Parts - Gear Box Cover auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Step%20Drill%20Bit.jpg" width="100" alt="Step Drill Bit"></td>
+    <td>Step Drill Bit</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+<!-- End Made Parts - Gear Box Cover auto generated tools -->
+<!-- Start Made Parts - Gear Box Cover custom tools -->
+<!-- End Made Parts - Gear Box Cover custom tools -->
+</table>
+
+<!-- Start Made Parts - Gear Box Cover process -->
+### Process
+
+**Step 1:** Layout the outline of the cover on a piece of sheet metal. 
+
+**Step 2:** Layout, center punch and drill the holes. A step drill is usefull for the larger holes as they seem to bind less frequently.
+
+**Step 3:** Cut out the sheet metal with a pair of tin snips or a slitting shear.
+
+**Step 4:** Bend the metal as shown in the drawing.
+<!-- End Made Parts - Gear Box Cover process -->
+***
+
 ***
 ### Attributions for images used on this page
 
@@ -432,7 +402,6 @@ This page describes how you might make the parts for the Auger Motor and Gear Bo
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
 * Twist Drill Bit by andersen_mrjh https://www.flickr.com/photos/75793838@N08/6954963717
 * By No machine-readable author provided. Graibeard assumed (based on copyright claims). [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA-3.0</a> or <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5 </a>], <a href="https://commons.wikimedia.org/wiki/File:ColdChisels.jpg">via Wikimedia Commons</a>
+* By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
 * By Ricce [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Forbici_da_lamiera.jpg">from Wikimedia Commons</a>
 * By Sönke Kraft aka Arnulf zu Linden [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a> or <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0 </a>], <a href="https://commons.wikimedia.org/wiki/File:Stufenbohrer_PG7-PG21.jpg">from Wikimedia Commons</a>
-* By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
-* Matt Rogge

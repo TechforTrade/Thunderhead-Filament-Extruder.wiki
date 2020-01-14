@@ -121,11 +121,19 @@ and End comments.
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bearing%20608ZZ.jpg" width="100" alt="Bearing 608ZZ"></td>
-    <td>Bearing 608ZZ</td>
+    <td>Bearing 608ZZ*</td>
     <td></td>
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1SyBeZ84Ws76pEKjgE0woRrHJPiyrLd_V">step</a></td>
     <td>6</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/C%20Clamp%203%20in.jpg" width="100" alt="C Clamp 3 in"></td>
+    <td>C Clamp 3 in</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1oJC4VouVe6KZVHhD10pgcwlAJrpng8Vz">step</a></td>
+    <td>1</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex%20Bolt%201-4%20in%20by%201-1-4%20in%20long.jpg" width="100" alt="Hex Bolt 1-4 in by 1-1-4 in long"></td>
@@ -193,7 +201,7 @@ and End comments.
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Skateboard%20Wheel.jpg" width="100" alt="Skateboard Wheel"></td>
-    <td>Skateboard Wheel</td>
+    <td>Skateboard Wheel*</td>
     <td></td>
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1Z6oTYYHADEKtGxMgSVlmm9_FfH0XoR6a">step</a></td>
@@ -217,7 +225,7 @@ and End comments.
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Stepper%20Motor%20NEMA%2017.jpg" width="100" alt="Stepper Motor NEMA 17"></td>
-    <td>Stepper Motor NEMA 17</td>
+    <td>Stepper Motor NEMA 17*</td>
     <td></td>
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1CJ371w7V6wtZKf1VoHY_iAS6LghfJfBE">step</a></td>

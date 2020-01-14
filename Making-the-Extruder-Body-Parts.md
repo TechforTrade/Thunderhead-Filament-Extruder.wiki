@@ -5,26 +5,26 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 <!-- Start TOC -->
 ***
 #### Contents
-1. [Barrel](#making-the-barrel)
+1. [Flange](#making-the-flange)
 2. [Feed Throat](#making-the-feed-throat)
-3. [Breaker Plate](#making-the-breaker-plate)
-4. [Nozzle](#making-the-nozzle)
-5. [Hex Bolt 9-16 in by 1 in long](#making-the-hex-bolt-9-16-in-by-1-in-long)
-6. [Cooling Tube](#making-the-cooling-tube)
-7. [Heater Zone 3](#making-the-heater-zone-3)
-8. [Heater Zone 4](#making-the-heater-zone-4)
-9. [Heater Zone 5](#making-the-heater-zone-5)
-10. [Hopper](#making-the-hopper)
+3. [Barrel](#making-the-barrel)
+4. [Breaker Plate](#making-the-breaker-plate)
+5. [Nozzle](#making-the-nozzle)
+6. [92865A757](#making-the-92865a757)
+7. [Cooling Tube](#making-the-cooling-tube)
+8. [Heater Zone 3](#making-the-heater-zone-3)
+9. [Heater Zone 4](#making-the-heater-zone-4)
+10. [Heater Zone 5](#making-the-heater-zone-5)
 <!-- End TOC -->
 ***
 
-## Making the Barrel
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel.jpg" width="400" alt="Barrel">
-<!-- Start Made Parts - Barrel description -->
-<!-- End Made Parts - Barrel description -->
+## Making the Flange
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Flange.jpg" width="400" alt="Flange">
+<!-- Start Made Parts - Flange description -->
+<!-- End Made Parts - Flange description -->
 
 ### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel Drawing 0.jpg" width="400" alt="Barrel-Drawing-0">
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Flange Drawing 0.jpg" width="400" alt="Flange-Drawing-0">
 
 ### Tools
 <table> 
@@ -33,52 +33,14 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
     <th>Image</th>
     <th>Name</th>
   </tr>
-<!-- Start Made Parts - Barrel auto generated tools -->
-  <tr>
-    <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
-    <td>Metal Lathe</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Reamer.jpg" width="100" alt="Reamer 1-2 in"></td>
-    <td>Reamer 1-2 in</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Taps.jpg" width="100" alt="Tap 9-16 12 tpi"></td>
-    <td>Tap 9-16 12 tpi</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
-    <td>Vise</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
-    <td>Digital Calipers</td>
-  </tr>
-<!-- End Made Parts - Barrel auto generated tools -->
-<!-- Start Made Parts - Barrel custom tools -->
-<!-- End Made Parts - Barrel custom tools -->
+<!-- Start Made Parts - Flange auto generated tools -->
+<!-- End Made Parts - Flange auto generated tools -->
+<!-- Start Made Parts - Flange custom tools -->
+<!-- End Made Parts - Flange custom tools -->
 </table>
 
-<!-- Start Made Parts - Barrel process -->
-### Process
-
-**Step 1:** Cut the piece of DOM tube slightly longer than length indicated in the drawing.
-
-**Step 2:** Use a metal lathe to face both sides of the tube and bring it to its final length.
-
-**Step 3:** In one side, cut threads so that they mate with a 1/2 in. merchant coupling. The threads must be long enough so that the feed throat and the barren make contact when coupled together.
-
-**Step 4:** Tap the other end of the barrel with a 9/16 tap. Make sure that the threads are cut deep enough so that the 9/16 in. bolt screws all the way into the barrel.
-
-**Step 5:** DOM tube is 0.499 in. in diameter. It may be useful to ream it out to 1/2 in. so that the ship auger fits inside. Another possibly better option is to remove just a small bit of metal from the outside of the cutting end of the ship auger so that it fits into the barrel.
-
-**Step 6:** Wait until step 2 and step 8 of the assembly of the extruder body to make the hole for the set screw.
-<!-- End Made Parts - Barrel process -->
+<!-- Start Made Parts - Flange process -->
+<!-- End Made Parts - Flange process -->
 ***
 
 ## Making the Feed Throat
@@ -158,6 +120,69 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 
 Note: The feed throat is not complete, but will be finished during the assembly of the extruder body.
 <!-- End Made Parts - Feed Throat process -->
+***
+
+## Making the Barrel
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel.jpg" width="400" alt="Barrel">
+<!-- Start Made Parts - Barrel description -->
+<!-- End Made Parts - Barrel description -->
+
+### Drawings
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel Drawing 0.jpg" width="400" alt="Barrel-Drawing-0">
+
+### Tools
+<table> 
+  <tr>
+    <th>Item No.</th>
+    <th>Image</th>
+    <th>Name</th>
+  </tr>
+<!-- Start Made Parts - Barrel auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
+    <td>Metal Lathe</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Reamer.jpg" width="100" alt="Reamer 1-2 in"></td>
+    <td>Reamer 1-2 in</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Taps.jpg" width="100" alt="Tap 9-16 12 tpi"></td>
+    <td>Tap 9-16 12 tpi</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+<!-- End Made Parts - Barrel auto generated tools -->
+<!-- Start Made Parts - Barrel custom tools -->
+<!-- End Made Parts - Barrel custom tools -->
+</table>
+
+<!-- Start Made Parts - Barrel process -->
+### Process
+
+**Step 1:** Cut the piece of DOM tube slightly longer than length indicated in the drawing.
+
+**Step 2:** Use a metal lathe to face both sides of the tube and bring it to its final length.
+
+**Step 3:** In one side, cut threads so that they mate with a 1/2 in. merchant coupling. The threads must be long enough so that the feed throat and the barren make contact when coupled together.
+
+**Step 4:** Tap the other end of the barrel with a 9/16 tap. Make sure that the threads are cut deep enough so that the 9/16 in. bolt screws all the way into the barrel.
+
+**Step 5:** DOM tube is 0.499 in. in diameter. It may be useful to ream it out to 1/2 in. so that the ship auger fits inside. Another possibly better option is to remove just a small bit of metal from the outside of the cutting end of the ship auger so that it fits into the barrel.
+
+**Step 6:** Wait until step 2 and step 8 of the assembly of the extruder body to make the hole for the set screw.
+<!-- End Made Parts - Barrel process -->
 ***
 
 ## Making the Breaker Plate
@@ -319,13 +344,10 @@ Note: The feed throat is not complete, but will be finished during the assembly 
 <!-- End Made Parts - Nozzle process -->
 ***
 
-## Making the Hex Bolt 9-16 in by 1 in long
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex Bolt 9-16 in by 1 in long.jpg" width="400" alt="Hex Bolt 9-16 in by 1 in long">
-<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long description -->
-<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long description -->
-
-### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex Bolt 9-16 in by 1 in long Drawing 0.jpg" width="400" alt="Hex Bolt 9-16 in by 1 in long-Drawing-0">
+## Making the 92865A757
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/92865A757.jpg" width="400" alt="92865A757">
+<!-- Start Made Parts - 92865A757 description -->
+<!-- End Made Parts - 92865A757 description -->
 
 ### Tools
 <table> 
@@ -334,7 +356,7 @@ Note: The feed throat is not complete, but will be finished during the assembly 
     <th>Image</th>
     <th>Name</th>
   </tr>
-<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long auto generated tools -->
+<!-- Start Made Parts - 92865A757 auto generated tools -->
   <tr>
     <td>1</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
@@ -380,22 +402,13 @@ Note: The feed throat is not complete, but will be finished during the assembly 
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
     <td>Digital Calipers</td>
   </tr>
-<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long auto generated tools -->
-<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long custom tools -->
-<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long custom tools -->
+<!-- End Made Parts - 92865A757 auto generated tools -->
+<!-- Start Made Parts - 92865A757 custom tools -->
+<!-- End Made Parts - 92865A757 custom tools -->
 </table>
 
-<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long process -->
-### Process
-
-**Step 1:** Cut a 9/16 in. bolt to the indicated length and clean the cut edge with a file. 
-
-**Step 2:** Locate and center punch the center of the bolt and drill a pilot hole all the way through. Step up the size of the hole to 5/16 in.
-
-**Step 3:** Tap the hole to 9/16 in.
-
-**Step 4:** Use the chamfering bit to cut a chamfer in the end of the bolt.
-<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long process -->
+<!-- Start Made Parts - 92865A757 process -->
+<!-- End Made Parts - 92865A757 process -->
 ***
 
 ## Making the Cooling Tube
@@ -614,113 +627,15 @@ Follow the steps for heater zone 3. They are the same.
 <!-- End Made Parts - Heater Zone 5 process -->
 ***
 
-## Making the Hopper
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper.jpg" width="400" alt="Hopper">
-<!-- Start Made Parts - Hopper description -->
-<!-- End Made Parts - Hopper description -->
-
-### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 0.jpg" width="400" alt="Hopper-Drawing-0">
-
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 1.jpg" width="400" alt="Hopper-Drawing-1">
-
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 2.jpg" width="400" alt="Hopper-Drawing-2">
-
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper Drawing 3.jpg" width="400" alt="Hopper-Drawing-3">
-
-### Tools
-<table> 
-  <tr>
-    <th>Item No.</th>
-    <th>Image</th>
-    <th>Name</th>
-  </tr>
-<!-- Start Made Parts - Hopper auto generated tools -->
-  <tr>
-    <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
-    <td>Digital Calipers</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Steel_ruler_closeup.jpg" width="100" alt="Ruler"></td>
-    <td>Ruler</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-4 in"></td>
-    <td>Drill Bit 1-4 in</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Oxy-Acetylene_welding_set.jpg" width="100" alt="Welding Equipment"></td>
-    <td>Welding Equipment</td>
-  </tr>
-  <tr>
-    <td>5</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
-    <td>Vise</td>
-  </tr>
-  <tr>
-    <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
-    <td>Hacksaw</td>
-  </tr>
-  <tr>
-    <td>7</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
-    <td>File - Flat</td>
-  </tr>
-  <tr>
-    <td>8</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
-    <td>Drill Press</td>
-  </tr>
-  <tr>
-    <td>9</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
-    <td>Center Punch</td>
-  </tr>
-  <tr>
-    <td>10</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
-    <td>Scriber</td>
-  </tr>
-  <tr>
-    <td>11</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Round.jpg" width="100" alt="File - Round"></td>
-    <td>File - Round</td>
-  </tr>
-<!-- End Made Parts - Hopper auto generated tools -->
-<!-- Start Made Parts - Hopper custom tools -->
-<!-- End Made Parts - Hopper custom tools -->
-</table>
-
-<!-- Start Made Parts - Hopper process -->
-### Process
-
-**Step 1:** Layout and cut the two sections of angle iron to length. Clean up the edges and remove any burrs with a file.
-
-**Step 2:** Layout, center punch and drill the holes that the U-bolts will pass through. Oversizing the holes by one step will help with assembly.
-
-**Step 3:** Layout and cut the four pieces of plate. Note: It may be easier to make the concave cutout by first drilling a hole through some plate and then cutting the rest of the shape out after.
-
-**Step 4:** Weld the plates and angle together as shown.
-
-**Step 5:** Using a flat file (or a milling machine), Make sure that the bottom edge of the hopper is flat so that it mates with the feed throat.
-
-**Step 6:** Mount the hopper onto the feed throat and check to see that the auger will pass. If the auger gets caught on the concave sides of the hopper, runn a 1/2 inch drill bit through the feed throat with the hopper in place to fix the problem.
-<!-- End Made Parts - Hopper process -->
 ***
-
 ### Attributions for images used on this page
 
 * By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
 * By <a href="//commons.wikimedia.org/w/index.php?title=User:Taku89&amp;action=edit&amp;redlink=1" class="new" title="User:Taku89 (page does not exist)">Taku89</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=17548191">Link</a>
-* By <a href="https://de.wikipedia.org/wiki/Benutzer:KMJ" class="extiw" title="de:Benutzer:KMJ">KMJ</a> - <span style="border:1px dotted #FC0;padding:0 4px"><a href="https://de.wikipedia.org/wiki/File:Gewindeschneider_01_KMJ.jpg" class="extiw" title="de:File:Gewindeschneider 01 KMJ.jpg">Gewindeschneider 01 KMJ.jpg</a></span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1304397">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * By <a href="//commons.wikimedia.org/w/index.php?title=User:Team_Metabo_OS&amp;action=edit&amp;redlink=1" class="new" title="User:Team Metabo OS (page does not exist)">Team Metabo OS</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=33835792">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="https://de.wikipedia.org/wiki/Benutzer:KMJ" class="extiw" title="de:Benutzer:KMJ">KMJ</a> - <span style="border:1px dotted #FC0;padding:0 4px"><a href="https://de.wikipedia.org/wiki/File:Gewindeschneider_01_KMJ.jpg" class="extiw" title="de:File:Gewindeschneider 01 KMJ.jpg">Gewindeschneider 01 KMJ.jpg</a></span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1304397">Link</a>
 * Twist Drill Bit by andersen_mrjh https://www.flickr.com/photos/75793838@N08/6954963717
 * By Allant - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4952336">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:19Tarrestnom65" title="User:19Tarrestnom65">19Tarrestnom65</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=38793448">Link</a>
@@ -729,7 +644,5 @@ Follow the steps for heater zone 3. They are the same.
 * By The original uploader was <a href="https://en.wikipedia.org/wiki/User:Graibeard" class="extiw" title="wikipedia:User:Graibeard">Graibeard</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a> - Transferred from <span class="plainlinks"><a class="external text" href="//en.wikipedia.org">en.wikipedia</a></span> to Commons., <a href="https://creativecommons.org/licenses/by-sa/2.0" title="Creative Commons Attribution-Share Alike 2.0">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=2181299">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Cal.on" title="User:Cal.on">Cal.on</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=6443135">Link</a>
 * By <a href="https://nl.wikipedia.org/wiki/User:Martink" class="extiw" title="nl:User:Martink">Martink</a> from <a href="https://nl.wikipedia.org/wiki/" class="extiw" title="nl:">nl</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=1768912">Link</a>
-* By Â© <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:BenoÃ®t Prieur">BenoÃ®t Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
+* By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Ejay" title="User:Ejay">Ejay</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=3580052">Link</a>
-* By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
-* Round File by Luke Milburn at: https://www.flickr.com/photos/129209751@N07/15765164292/in/photostream/
