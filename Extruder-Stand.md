@@ -40,20 +40,20 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/90473A223.jpg" width="100" alt="90473A223"></td>
-    <td>90473A223*</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex%20Bolt%203-8%20in%20by%202-1-2%20in%20long.jpg" width="100" alt="Hex Bolt 3-8 in by 2-1-2 in long"></td>
+    <td>Hex Bolt 3-8 in by 2-1-2 in long*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
-    <td>8</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1pjGB60Rmzi1bpj5-nLl-RXMMr_RK0pZ1">step</a></td>
+    <td>2</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/91247A636.jpg" width="100" alt="91247A636"></td>
-    <td>91247A636*</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%201-2%20in.jpg" width="100" alt="Nut 1-2 in"></td>
+    <td>Nut 1-2 in*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
-    <td>2</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ukgSIidrqzdd6NOnpRM_4v15K2_p7RYr">step</a></td>
+    <td>8</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Pipe%20Hanger%201%20in.jpg" width="100" alt="Pipe Hanger 1 in"></td>

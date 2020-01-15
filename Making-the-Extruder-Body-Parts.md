@@ -10,7 +10,7 @@ This page describes how you might make the parts for the Extruder Body. Keep in 
 3. [Barrel](#making-the-barrel)
 4. [Breaker Plate](#making-the-breaker-plate)
 5. [Nozzle](#making-the-nozzle)
-6. [92865A757](#making-the-92865a757)
+6. [Hex Bolt 9-16 in by 1 in long](#making-the-hex-bolt-9-16-in-by-1-in-long)
 7. [Cooling Tube](#making-the-cooling-tube)
 8. [Heater Zone 3](#making-the-heater-zone-3)
 9. [Heater Zone 4](#making-the-heater-zone-4)
@@ -344,10 +344,13 @@ Note: The feed throat is not complete, but will be finished during the assembly 
 <!-- End Made Parts - Nozzle process -->
 ***
 
-## Making the 92865A757
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/92865A757.jpg" width="400" alt="92865A757">
-<!-- Start Made Parts - 92865A757 description -->
-<!-- End Made Parts - 92865A757 description -->
+## Making the Hex Bolt 9-16 in by 1 in long
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex Bolt 9-16 in by 1 in long.jpg" width="400" alt="Hex Bolt 9-16 in by 1 in long">
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long description -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long description -->
+
+### Drawings
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex Bolt 9-16 in by 1 in long Drawing 0.jpg" width="400" alt="Hex Bolt 9-16 in by 1 in long-Drawing-0">
 
 ### Tools
 <table> 
@@ -356,7 +359,7 @@ Note: The feed throat is not complete, but will be finished during the assembly 
     <th>Image</th>
     <th>Name</th>
   </tr>
-<!-- Start Made Parts - 92865A757 auto generated tools -->
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long auto generated tools -->
   <tr>
     <td>1</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
@@ -402,13 +405,13 @@ Note: The feed throat is not complete, but will be finished during the assembly 
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
     <td>Digital Calipers</td>
   </tr>
-<!-- End Made Parts - 92865A757 auto generated tools -->
-<!-- Start Made Parts - 92865A757 custom tools -->
-<!-- End Made Parts - 92865A757 custom tools -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long auto generated tools -->
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long custom tools -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long custom tools -->
 </table>
 
-<!-- Start Made Parts - 92865A757 process -->
-<!-- End Made Parts - 92865A757 process -->
+<!-- Start Made Parts - Hex Bolt 9-16 in by 1 in long process -->
+<!-- End Made Parts - Hex Bolt 9-16 in by 1 in long process -->
 ***
 
 ## Making the Cooling Tube

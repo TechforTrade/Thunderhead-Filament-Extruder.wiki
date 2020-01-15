@@ -28,7 +28,7 @@ and End comments.
     <td>Water Bath Frame</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1pF3lYSgj6hzxPiGYe5P2kTKbAdDU4kbV">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -36,7 +36,7 @@ and End comments.
     <td>Tank Sides and Bottom</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=18qmKWqunhfMH3tPdsqanjdCCCH5zYsHm">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -44,7 +44,7 @@ and End comments.
     <td>Tank End</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1wkCg79wCnMFgQD4yzO_qdfiNAfCh8Egs">step</a></td>
     <td>2</td>
   </tr>
   <tr>
@@ -52,7 +52,7 @@ and End comments.
     <td>Foot Attachment Plate</td>
     <td></td>
     <td></td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1UxTLsKe8FOxyfNvs7tQpjy6ADOiiQdeS">step</a></td>
     <td>4</td>
   </tr>
   <tr>
@@ -112,14 +112,6 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/90473A223.jpg" width="100" alt="90473A223"></td>
-    <td>90473A223*</td>
-    <td></td>
-    <td>Purchased</td>
-    <td></td>
-    <td>4</td>
-  </tr>
-  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/C%20Clamp%203%20in.jpg" width="100" alt="C Clamp 3 in"></td>
     <td>C Clamp 3 in</td>
     <td></td>
@@ -142,6 +134,14 @@ and End comments.
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1FgHHJMOUXoqayRaIEm14fmquTQNY9ItV">step</a></td>
     <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%201-2%20in.jpg" width="100" alt="Nut 1-2 in"></td>
+    <td>Nut 1-2 in*</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ukgSIidrqzdd6NOnpRM_4v15K2_p7RYr">step</a></td>
+    <td>4</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%201-4%20in.jpg" width="100" alt="Nut 1-4 in"></td>

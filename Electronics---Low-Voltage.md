@@ -27,7 +27,7 @@ and End comments.
     <td>Base Plate - Low V Electronics</td>
     <td></td>
     <td>Made</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1WRoFm_-minNShNHvQjn4lh3Oxac47EkT">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=12XFw0MDyjFUo_8-W2xmc9l9ZxbuP4aeG">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -35,7 +35,7 @@ and End comments.
     <td>Face Plate - Low V Electronics</td>
     <td></td>
     <td>Made</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1HLsMzsez4ois8k05iradS2OOvyEcywZF">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1I6dO-4YWKOvr9Zsm5MajEHqjj8I1GfsC">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@ and End comments.
     <td>Thunderboard*</td>
     <td></td>
     <td>Made</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=10bS3FZTKtLlOFWPWOGzgSl17YUIa_k2i">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -51,7 +51,7 @@ and End comments.
     <td>Arduino Mega Mount Back</td>
     <td></td>
     <td>Printed</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1KvsPO3CN5VwXd2AhbEQcP5mweKZzK5_9">stl</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1YcniEfhoxFhS4ZvNUfmJQB3ZS2k3fsrF">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -59,7 +59,7 @@ and End comments.
     <td>Arduino Mega Mount Front</td>
     <td></td>
     <td>Printed</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1IRyoJMCNnFaovy6Z0-dG4-q9TwXXMkPj">stl</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1OOAGhi7HGmfyhY-iUGuy3X3Q07cw3AD1">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -67,7 +67,7 @@ and End comments.
     <td>Arduino Mega Mount Retainer</td>
     <td></td>
     <td>Printed</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ozkQy5ZV8JxXeOOipR0gMjxzyYTWB_t0">stl</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1MLH9u5a_jx2GXdwDCxA8dxzPAv9yo1aO">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -75,7 +75,7 @@ and End comments.
     <td>LCD Spacers</td>
     <td></td>
     <td>Printed</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1xE3_VYe0tRkFUxdO09mj8c1-qiyca9JW">stl</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1FN0QDQ3N_gGc6h9SemRPkwbO5KBsuiUp">step</a></td>
     <td>6</td>
   </tr>
   <tr>
@@ -83,7 +83,7 @@ and End comments.
     <td>ArduinoMega*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ki3yG5rvto4CFtozBJL9hdtxNrKjkEMi">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -91,7 +91,7 @@ and End comments.
     <td>keypad-16KeyMembrane1*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1O-mgB6AVbQEu94OaEkQta7RvCDHHvFZ0">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -99,7 +99,7 @@ and End comments.
     <td>LCD 2004*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1rwzue-3uW73fkIp-q8unJti0BrxiM1g5">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -115,7 +115,7 @@ and End comments.
     <td>Pololu A4988*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=11Y3Z1XEQyRr0-ESDr0qKM48G8Mhh0L3Y">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -131,7 +131,7 @@ and End comments.
     <td>Socket Cap Screw M3 by 35 mm Long</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1x9uJzvzC_4GMp3BNUosLr992kSXERHBR">step</a></td>
     <td>8</td>
   </tr>
   <tr>
@@ -139,7 +139,7 @@ and End comments.
     <td>Stepper Driver Break Out Board*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1NASs0Gjih7_L_ALU6ruiOXPVFA42PJh3">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -155,7 +155,7 @@ and End comments.
     <td>Wire Clamp*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1KVYsRQaVippVydektOc3fs2HtMSH6Dka">step</a></td>
     <td>2</td>
   </tr>
 <!-- End scripted BOM table rows -->

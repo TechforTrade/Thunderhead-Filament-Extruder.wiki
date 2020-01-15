@@ -24,14 +24,6 @@ and End comments.
   </tr>
 <!-- Begin scripted BOM table rows -->
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/92865A757.jpg" width="100" alt="92865A757"></td>
-    <td>92865A757*</td>
-    <td>Can be a bit difficult to find. Could be made on lathe.</td>
-    <td>Made</td>
-    <td></td>
-    <td>1</td>
-  </tr>
-  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Barrel.jpg" width="100" alt="Barrel"></td>
     <td>Barrel*</td>
     <td>Make from 0.5 in ID DOM steel</td>
@@ -68,7 +60,7 @@ and End comments.
     <td>Flange*</td>
     <td></td>
     <td>Made</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1YYdcadHHP2oNH066ZMIjQSr1WL-u5Bmw">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1KmKRINbbIb5vFBDnQE1XFeG6uOASoYF5">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -96,20 +88,20 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hex%20Bolt%209-16%20in%20by%201%20in%20long.jpg" width="100" alt="Hex Bolt 9-16 in by 1 in long"></td>
+    <td>Hex Bolt 9-16 in by 1 in long*</td>
+    <td>Can be a bit difficult to find. Could be made on lathe.</td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1zD8jmMr1YjwXc2cWqd93T9XGAcJYCzcD">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1zb5CB4YVJaaY1PHNCgz8Ug_hU-UlzQXD">drawing</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nozzle.jpg" width="100" alt="Nozzle"></td>
     <td>Nozzle*</td>
     <td>make from 1/2 in brass rod</td>
     <td>Made</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=19OadMZS7tUYBdu1m-bDftM0UHtElvLCu">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1i20mw7h0ucdywoX-LlGrkybEH1jwfjVq">drawing</a></td>
     <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/91390A114.jpg" width="100" alt="91390A114"></td>
-    <td>91390A114*</td>
-    <td></td>
-    <td>Purchased</td>
-    <td></td>
-    <td>3</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Heating%20Tape%201-2%20in%20x%2024%20in%20104%20watt.jpg" width="100" alt="Heating Tape 1-2 in x 24 in 104 watt"></td>
@@ -132,8 +124,16 @@ and End comments.
     <td>Pipe Insulation - High Temp*</td>
     <td>High temp insulation e.g Owens Corning</td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1nhsEPUTkEebYi1aQT9KddR334Al8CdT0">step</a></td>
     <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Set%20Screw%20M4%20by%208%20mm%20long.jpg" width="100" alt="Set Screw M4 by 8 mm long"></td>
+    <td>Set Screw M4 by 8 mm long*</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1DDeGlJjARoBnZTDzs-uWGI9_tC2_TAzX">step</a></td>
+    <td>3</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Ship%20Auger%201-2%20in%20by%2018%20in%20long.jpg" width="100" alt="Ship Auger 1-2 in by 18 in long"></td>
@@ -219,7 +219,7 @@ Go to [Making the Extruder Body Parts](https://github.com/TechforTrade/Thunderhe
 * Barrel
 * Breaker Plate
 * Nozzle
-* 92865A757
+* Hex Bolt 9-16 in by 1 in long
 * Cooling Tube
 * Heater Zone 3
 * Heater Zone 4

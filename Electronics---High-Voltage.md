@@ -27,7 +27,7 @@ and End comments.
     <td>High V Electronics Enclosure Base</td>
     <td></td>
     <td>Made</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1AcHp8rwInRSCDS7-kcT26PdDldT85bCZ">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ul7qCvXETWyY9mrWlOqJlsCQRnewLSoa">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -35,55 +35,15 @@ and End comments.
     <td>High V Electronics Enclosure Top</td>
     <td></td>
     <td>Made</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1TbgvdE9TLG7SNdG2E02DBfuu3btKv3r6">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1LpjUhZRwRbhaGE-YrGulu9wU3nzu-aF6">drawing</a></td>
     <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/90190A148.jpg" width="100" alt="90190A148"></td>
-    <td>90190A148</td>
-    <td></td>
-    <td>Purchased</td>
-    <td></td>
-    <td>8</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/90751A117.jpg" width="100" alt="90751A117"></td>
-    <td>90751A117</td>
-    <td></td>
-    <td>Purchased</td>
-    <td></td>
-    <td>4</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/91292A116.jpg" width="100" alt="91292A116"></td>
-    <td>91292A116</td>
-    <td></td>
-    <td>Purchased</td>
-    <td></td>
-    <td>8</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/91828A231.jpg" width="100" alt="91828A231"></td>
-    <td>91828A231</td>
-    <td></td>
-    <td>Purchased</td>
-    <td></td>
-    <td>8</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/93475A230.jpg" width="100" alt="93475A230"></td>
-    <td>93475A230</td>
-    <td></td>
-    <td>Purchased</td>
-    <td></td>
-    <td>20</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Fan%2060mm.jpg" width="100" alt="Fan 60mm"></td>
     <td>Fan 60mm</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1_ndl9IBB8T_Cd2tKxYuuDsH1u-Uv3O80">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -91,7 +51,7 @@ and End comments.
     <td>Fan protection grill 55023 - 60mm X 60mm*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1Y5020DUvGzru9ml1xLrNKyb4QvPQjvgQ">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -99,7 +59,7 @@ and End comments.
     <td>Fuse Holder*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1UHLFT_3ewH3DySLsioj7qhKcN4tRLQYZ">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -127,12 +87,28 @@ and End comments.
     <td>4</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%20M4.jpg" width="100" alt="Nut M4"></td>
+    <td>Nut M4</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ZeOd_ucv5OUVZGnLWT8Zb37VJdWmosRq">step</a></td>
+    <td>8</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Power%20Supply%2012V%2030A.jpg" width="100" alt="Power Supply 12V 30A"></td>
     <td>Power Supply 12V 30A*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1g9KDJb0NP83Wsylr5yqmw9CZJ2g2B0Zl">step</a></td>
     <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Sheet%20Metal%20Screw%20no%206%201-2%20in%20long.jpg" width="100" alt="Sheet Metal Screw no 6 1-2 in long"></td>
+    <td>Sheet Metal Screw no 6 1-2 in long</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1RdbJqL6nPSOmLU_TRL0-C_1THAttz3jF">step</a></td>
+    <td>8</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket%20Cap%20Screw%20M3%20by%2025%20mm%20long.jpg" width="100" alt="Socket Cap Screw M3 by 25 mm long"></td>
@@ -143,11 +119,27 @@ and End comments.
     <td>4</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket%20Cap%20Screw%20M4%20by%2010mm.jpg" width="100" alt="Socket Cap Screw M4 by 10mm"></td>
+    <td>Socket Cap Screw M4 by 10mm</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1L9rrBQThGg35a9bMLvOdyXt4aqIMZg1W">step</a></td>
+    <td>8</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket%20Cap%20Screw%20M4%20by%2012mm.jpg" width="100" alt="Socket Cap Screw M4 by 12mm"></td>
+    <td>Socket Cap Screw M4 by 12mm</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=131T7qn6Rd8WucyFWh3w1rmt4ZJ_EBtFf">step</a></td>
+    <td>4</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/SSR%2010A.jpg" width="100" alt="SSR 10A"></td>
     <td>SSR 10A*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1PTz9OkGd24hdtShe0hZx9IC_NdDz73do">step</a></td>
     <td>2</td>
   </tr>
   <tr>
@@ -155,7 +147,7 @@ and End comments.
     <td>Stepper Driver DQ2722MA*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1cmLqZlP6NRJR-A-o8qL7eOMBT-XgX8OQ">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -163,7 +155,7 @@ and End comments.
     <td>switch*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1VP0S15bXuV0U46hD3PeYG2sEExfyplLV">step</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -183,11 +175,19 @@ and End comments.
     <td>8</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Washer%20M4.jpg" width="100" alt="Washer M4"></td>
+    <td>Washer M4</td>
+    <td></td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1pOCs-WHI4jaeO5OTk8A_lVINR8CoQFZU">step</a></td>
+    <td>20</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Wire%20Clamp.jpg" width="100" alt="Wire Clamp"></td>
     <td>Wire Clamp*</td>
     <td></td>
     <td>Purchased</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1KVYsRQaVippVydektOc3fs2HtMSH6Dka">step</a></td>
     <td>3</td>
   </tr>
 <!-- End scripted BOM table rows -->
