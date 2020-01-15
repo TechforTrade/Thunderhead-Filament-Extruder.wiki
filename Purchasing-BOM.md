@@ -1036,7 +1036,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase --></td>
+    <td>For the following 1 parts purchase &rarr</td>
     <td>Aluminum, Round Bar, 1.5 in OD</td>
     <td></td>
     <td></td>
@@ -1059,7 +1059,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase --></td>
+    <td>For the following 1 parts purchase &rarr</td>
     <td>Aluminum, Round Bar, 1/2 in OD</td>
     <td></td>
     <td></td>
@@ -1082,7 +1082,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase --></td>
+    <td>For the following 1 parts purchase &rarr</td>
     <td>Brass, Round Bar, 1/2 in OD</td>
     <td></td>
     <td></td>
@@ -1105,7 +1105,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase --></td>
+    <td>For the following 1 parts purchase &rarr</td>
     <td>Brass, Tube, 0.375 OD x 0.245 ID</td>
     <td></td>
     <td></td>
@@ -1128,7 +1128,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 2 parts purchase --></td>
+    <td>For the following 2 parts purchase &rarr</td>
     <td>Steel, DOM Tube, 0.875 OD x 0.499 ID</td>
     <td></td>
     <td></td>
@@ -1159,7 +1159,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase --></td>
+    <td>For the following 1 parts purchase &rarr</td>
     <td>Steel, Flat Bar, 1 in x 1/2 in</td>
     <td></td>
     <td></td>
@@ -1182,7 +1182,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 2 parts purchase --></td>
+    <td>For the following 2 parts purchase &rarr</td>
     <td>Steel, Flat Bar, 5 in x 1/4 in</td>
     <td></td>
     <td></td>
@@ -1213,7 +1213,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase --></td>
+    <td>For the following 1 parts purchase &rarr</td>
     <td>Steel, Hexagonal Bar, 3/4 in</td>
     <td></td>
     <td></td>
@@ -1275,7 +1275,7 @@ and End comments.
   </tr>
   <tr>
     <td></td>
-    <td>For the following 1 parts purchase --></td>
+    <td>For the following 1 parts purchase &rarr</td>
     <td>Sheet Metal, 1.5 mm Thick</td>
     <td></td>
     <td></td>
