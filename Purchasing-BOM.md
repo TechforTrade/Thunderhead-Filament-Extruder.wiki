@@ -1936,12 +1936,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -1959,12 +1959,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -1982,12 +1982,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=116iw1sK9lg4D1ZnJs9T4B0b9TiMSudq7">step</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -2005,12 +2005,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=19OadMZS7tUYBdu1m-bDftM0UHtElvLCu">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1i20mw7h0ucdywoX-LlGrkybEH1jwfjVq">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -2028,12 +2028,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1xtlXvzCSuJvAoSczCSICRElH_Gt1OM6r">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1nknq6DBsU3gGHyYuQ4V8740hMZUWZrI-">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -2059,12 +2059,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1tU1WNffMgrVk7IPzsntc5irReJaa4aX4">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ruUQ4uVrVzuASteBsHWbA8iecD_67jjZ">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -2082,12 +2082,12 @@ and End comments.
     <td></td>
     <td>2</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -2113,12 +2113,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=15TSen7WbTW_6k9w1mlbDLZX6O7Wi0gv6">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1Q18DamEzllmoi3r8DWPiDIfUC9pA-t61">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -2136,12 +2136,12 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1jLnAeZNJHMBueIDwp_RCrw-Dv3HKyf0k">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=16eFKHQiqo8byTBbCWyalYNnooPLONEWs">drawing</a></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/92865A757.jpg" width="100" alt="92865A757"></td>
@@ -2175,12 +2175,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td></td>
@@ -2198,12 +2198,12 @@ and End comments.
     <td></td>
     <td>1</td>
   </tr>
-  <tr><td>-------</td>
-    <td>------------------</td>
-    <td>------------------</td>
-    <td>----------</td>
-    <td>---------</td>
-    <td>---------</td>
+  <tr><td align="center">---</td>
+    <td align="center">-----</td>
+    <td align="center">-----</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
+    <td align="center">---</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Bearing%20608ZZ.jpg" width="100" alt="Bearing 608ZZ"></td>
