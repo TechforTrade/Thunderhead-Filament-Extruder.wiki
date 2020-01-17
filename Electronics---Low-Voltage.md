@@ -23,6 +23,14 @@ and End comments.
   </tr>
 <!-- Begin scripted BOM table rows -->
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Part_1.jpg" width="100" alt="Part_1"></td>
+    <td>Part_1</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Base%20Plate%20-%20Low%20V%20Electronics.jpg" width="100" alt="Base Plate - Low V Electronics"></td>
     <td>Base Plate - Low V Electronics</td>
     <td></td>

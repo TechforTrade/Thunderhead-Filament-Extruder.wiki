@@ -24,44 +24,12 @@ and End comments.
   </tr>
 <!-- Begin scripted BOM table rows -->
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Water%20Bath%20Frame.jpg" width="100" alt="Water Bath Frame"></td>
-    <td>Water Bath Frame</td>
-    <td></td>
-    <td></td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1pF3lYSgj6hzxPiGYe5P2kTKbAdDU4kbV">step</a></td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tank%20Sides%20and%20Bottom.jpg" width="100" alt="Tank Sides and Bottom"></td>
-    <td>Tank Sides and Bottom</td>
-    <td></td>
-    <td></td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=18qmKWqunhfMH3tPdsqanjdCCCH5zYsHm">step</a></td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tank%20End.jpg" width="100" alt="Tank End"></td>
-    <td>Tank End</td>
-    <td></td>
-    <td></td>
-    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1wkCg79wCnMFgQD4yzO_qdfiNAfCh8Egs">step</a></td>
-    <td>2</td>
-  </tr>
-  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Foot%20Attachment%20Plate.jpg" width="100" alt="Foot Attachment Plate"></td>
     <td>Foot Attachment Plate</td>
     <td></td>
-    <td></td>
+    <td>Made</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1UxTLsKe8FOxyfNvs7tQpjy6ADOiiQdeS">step</a></td>
     <td>4</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Paint^Water%20Bath.jpg" width="100" alt="Paint^Water Bath"></td>
-    <td>Paint^Water Bath</td>
-    <td>To keep water bath from rusting.</td>
-    <td></td>
-    <td></td>
-    <td>1</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Horizontal%20Bar%20-%20Guide%20Roller.jpg" width="100" alt="Horizontal Bar - Guide Roller"></td>
@@ -80,11 +48,35 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tank%20End.jpg" width="100" alt="Tank End"></td>
+    <td>Tank End</td>
+    <td></td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1wkCg79wCnMFgQD4yzO_qdfiNAfCh8Egs">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=115WAsAmiS5PegzrWhVzDIz5tossba7Be">drawing</a></td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tank%20Sides%20and%20Bottom.jpg" width="100" alt="Tank Sides and Bottom"></td>
+    <td>Tank Sides and Bottom</td>
+    <td></td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=18qmKWqunhfMH3tPdsqanjdCCCH5zYsHm">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1IDtsNKHabDepSTzBjtFkOZH9xe3mdj5Y">drawing</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Vertical%20Bar%20-%20Guide%20Roller.jpg" width="100" alt="Vertical Bar - Guide Roller"></td>
     <td>Vertical Bar - Guide Roller</td>
     <td></td>
     <td>Made</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1JkPBo7NtI6taTnWZfyVa-VynGiPMA6qG">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1GR7Bj29hWSZmaEnTVwu3TZ6s_yJOA37y">drawing</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Water%20Bath%20Frame.jpg" width="100" alt="Water Bath Frame"></td>
+    <td>Water Bath Frame</td>
+    <td></td>
+    <td>Made</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1pF3lYSgj6hzxPiGYe5P2kTKbAdDU4kbV">step</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1OTXuKgDEBjrFrVQhFBXgyY86yWbKTcFg">drawing</a></td>
     <td>1</td>
   </tr>
   <tr>
@@ -137,7 +129,7 @@ and End comments.
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%201-2%20in.jpg" width="100" alt="Nut 1-2 in"></td>
-    <td>Nut 1-2 in*</td>
+    <td>Nut 1-2 in</td>
     <td></td>
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1ukgSIidrqzdd6NOnpRM_4v15K2_p7RYr">step</a></td>
@@ -150,6 +142,14 @@ and End comments.
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1NV0d2itnSSnzBfwpEI9CVrr-XPMc7Rwz">step</a></td>
     <td>2</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Paint%20-%20Water%20Bath.jpg" width="100" alt="Paint - Water Bath"></td>
+    <td>Paint - Water Bath</td>
+    <td>To keep water bath from rusting.</td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1BoVZvLUIHgBWF4qRYBzg0SiELXHM3mIk">step</a></td>
+    <td>1</td>
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tap%20Bolt%201-2%20in%20by%204%20in%20long.jpg" width="100" alt="Tap Bolt 1-2 in by 4 in long"></td>
@@ -190,21 +190,31 @@ and End comments.
   </tr>
   <tr>
     <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Paint%20Brush.jpg" width="100" alt="Paint Brush"></td>
+    <td>Paint Brush</td>
+  </tr>
+  <tr>
+    <td>4</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pipe%20-%20short%20piece.jpg" width="100" alt="Pipe - short piece"></td>
     <td>Pipe - short piece</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td>5</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
     <td>Vise</td>
   </tr>
   <tr>
-    <td>5</td>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Oxy-Acetylene_welding_set.jpg" width="100" alt="Welding Equipment"></td>
+    <td>Welding Equipment</td>
+  </tr>
+  <tr>
+    <td>7</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 3-4 in"></td>
     <td>Wrench 3-4 in</td>
   </tr>
   <tr>
-    <td>6</td>
+    <td>8</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 7-16 in"></td>
     <td>Wrench 7-16 in</td>
   </tr>
@@ -214,6 +224,10 @@ and End comments.
 ## Making The Parts
 <!-- Begin scripted Making The Parts section -->
 Go to [Making the Water Bath Parts](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Making-the-Water-Bath-Parts) for information on how to build the following parts:
+* Water Bath Frame
+* Tank Sides and Bottom
+* Tank End
+* Foot Attachment Plate
 * Horizontal Bar - Guide Roller
 * Vertical Bar - Guide Roller
 * Support - Sensor and Outfeed
@@ -246,5 +260,7 @@ The water bath is now complete.
 ### Attributions for images used on this page
 
 * Matt Rogge
+* Chenspec [CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0)]
 * <a href="https://en.wikipedia.org/wiki/User:Zephyris" class="extiw" title="en:User:Zephyris">Zephyris</a> at the <a href="https://en.wikipedia.org/wiki/" class="extiw" title="w:">English language Wikipedia</a> [<a href="http://www.gnu.org/copyleft/fdl.ht">GNU</a>]
+* By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
 <!-- End Image Attribution section -->

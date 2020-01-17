@@ -63,6 +63,14 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger%20Gear.jpg" width="100" alt="Auger Gear"></td>
+    <td>Auger Gear</td>
+    <td></td>
+    <td>Printed</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1BFSSHj6e2TShIzDEyG5iKlQMVNHpfgGu">stl</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=1ZtstzKhyC2jr4ViH2WL-CUmLOE3lT5Z3">step</a></td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger%20Gear%20Spacer%20-%20Thick.jpg" width="100" alt="Auger Gear Spacer - Thick"></td>
     <td>Auger Gear Spacer - Thick</td>
     <td></td>
@@ -79,19 +87,11 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear%20Blank.jpg" width="100" alt="Gear Blank"></td>
-    <td>Gear Blank</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Auger%20Pinion.jpg" width="100" alt="Auger Pinion"></td>
+    <td>Auger Pinion</td>
     <td></td>
     <td>Printed</td>
-    <td></td>
-    <td>1</td>
-  </tr>
-  <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Gear%20Blank.jpg" width="100" alt="Gear Blank"></td>
-    <td>Gear Blank</td>
-    <td></td>
-    <td>Printed</td>
-    <td></td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1l8K-hs8slzLB0yiPR5J_BmEA2u20izV5">stl</a>, <a href = "https://drive.google.com/uc?export=download&amp;id=192J4_QLSAsC0abNrb2ErIp3cE7h9lERv">step</a></td>
     <td>1</td>
   </tr>
   <tr>

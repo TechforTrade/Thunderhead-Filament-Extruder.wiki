@@ -210,21 +210,31 @@ and End comments.
   </tr>
   <tr>
     <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 3 mm"></td>
+    <td>Allen Key 3 mm</td>
+  </tr>
+  <tr>
+    <td>3</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Phillips_screwdriver.jpg" width="100" alt="Screwdriver Phillips"></td>
     <td>Screwdriver Phillips</td>
   </tr>
   <tr>
-    <td>3</td>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Soldering%20Iron.jpg" width="100" alt="Soldering Iron"></td>
+    <td>Soldering Iron</td>
+  </tr>
+  <tr>
+    <td>5</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 5.5 mm"></td>
     <td>Wrench 5.5 mm</td>
   </tr>
   <tr>
-    <td>4</td>
+    <td>6</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 7-16 in"></td>
     <td>Wrench 7-16 in</td>
   </tr>
   <tr>
-    <td>5</td>
+    <td>7</td>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 7mm"></td>
     <td>Wrench 7mm</td>
   </tr>
@@ -249,5 +259,7 @@ Go to [Making the Electronics - High Voltage Parts](https://github.com/TechforTr
 ### Attributions for images used on this page
 
 * By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
+* By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
 * By The original uploader was SCEhardt at  Wikipedia. (Derived from w:File:Schraubenzieher.jpg) [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Phillips_screwdriver.jpg">via Wikimedia Commons</a>
+* By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
 <!-- End Image Attribution section -->
