@@ -1,8 +1,27 @@
-The drying hopper hasn't been documented yet, but the files are up on the GrabCAD page.
+<!-- 
+This page is updated using scripts
+If editing this page, do not edit
+the comments as it may confuse the scripts.
+Place your additions outside of Begin
+and End comments.
+-->
+<!-- Begin script generated assembly image -->
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Drying Hopper.jpg" width="400" alt="Drying Hopper"><!-- End script generated assembly image -->
+<!-- Begin description of assembly -->
+<!-- End description of assembly -->
+***
 
-One known issue is that the flake tends to bridge in the hopper at some point, so there will be geometry changes to either the hopper angle or the bells on the hot air inlet.
-
-Tests done in Kenya suggest that it does help to improve the consistency of the filament.
+## Bill of Materials
+<table>
+  <tr>
+    <th>Image</th>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Source</th>
+    <th>Files</th>
+    <th>Qty</th>
+  </tr>
+<!-- Begin scripted BOM table rows -->
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Hopper%20-%20Air%20Inlet.jpg" width="100" alt="Hopper - Air Inlet"></td>
     <td>Hopper - Air Inlet*</td>
@@ -395,3 +414,105 @@ Tests done in Kenya suggest that it does help to improve the consistency of the 
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1iodKh2uCxIETvw3CdDU4sBdv4Ux2m3p1">step</a></td>
     <td>16</td>
   </tr>
+<!-- End scripted BOM table rows -->
+</Table>
+
+* Denotes that the item is included in the kit.
+
+## Tools needed for assembly
+<table>
+  <tr>
+    <th>Item No.</th>
+    <th>Image</th>
+    <th>Name</th>
+  </tr>
+<!-- Begin scripted Tools For Assembly table rows -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 2.5 mm"></td>
+    <td>Allen Key 2.5 mm</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pliers.jpg" width="100" alt="Pliers"></td>
+    <td>Pliers</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Phillips_screwdriver.jpg" width="100" alt="Screwdriver Phillips"></td>
+    <td>Screwdriver Phillips</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Soldering%20Iron.jpg" width="100" alt="Soldering Iron"></td>
+    <td>Soldering Iron</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 5.5 mm"></td>
+    <td>Wrench 5.5 mm</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 7-16 in"></td>
+    <td>Wrench 7-16 in</td>
+  </tr>
+<!-- End scripted Tools For Assembly table rows -->
+</table>
+
+## Making The Parts
+<!-- Begin scripted Making The Parts section -->
+Go to [Making the Drying Hopper Parts](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Making-the-Drying-Hopper-Parts) for information on how to build the following parts:
+* Hopper - Inner Square Funnel
+* Hopper - Inner Solid Square Section
+* Hopper - Outer Square Funnel
+* Hopper - Outer Solid Square
+* Hopper - Outlet
+* Hopper - Air Inlet
+* Hopper - Lower Angle
+* Hopper -Top Inner Solid Square
+* Hopper -Top Outer Solid Square
+* Hopper - Air Inlet Bell
+* Lower air delivery tube
+* Hopper - Heater Coupler
+* Hopper - Heater Coupler Insulative Backing
+* Hopper - Top Ring
+* Hopper - Heater Cover
+* Hopper - Heater Cover End
+* Hopper - Feed Throat Clamp
+* Hopper - Lid Body
+* Hopper - Vent Tube Coupler
+* Hopper - Lid Handle
+* Hopper - Blast Gate Slide
+* Hopper - Support Angle
+* Hopper - Support Arm
+* Hopper - Hinge
+* Hopper - Power Supply Mount
+* Hopper - Hinge
+* Hopper - Electronics Back Cover
+* Hopper - Electronics Front Cover
+* Hopper - Electronics Board
+* Hopper - Air Inlet Collar
+<!-- End scripted Making The Parts section -->
+
+## Assembly
+<!-- Begin scripted assembly video image link -->
+<!-- End scripted assembly video image link -->
+
+<!-- Begin Steps section -->
+<!-- End Steps section-->
+<!-- Begin Image Attribution section -->
+***
+### Attributions for images used on this page
+
+* By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
+* None
+* By The original uploader was SCEhardt at  Wikipedia. (Derived from w:File:Schraubenzieher.jpg) [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Phillips_screwdriver.jpg">via Wikimedia Commons</a>
+* By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
+* Photograph taken by Triddle [Copyrighted free use]
+<!-- End Image Attribution section -->

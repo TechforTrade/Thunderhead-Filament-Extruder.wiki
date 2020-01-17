@@ -54,6 +54,31 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Inner Square Funnel auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
 <!-- End Made Parts - Hopper - Inner Square Funnel auto generated tools -->
 <!-- Start Made Parts - Hopper - Inner Square Funnel custom tools -->
 <!-- End Made Parts - Hopper - Inner Square Funnel custom tools -->
@@ -79,6 +104,31 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Inner Solid Square Section auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
 <!-- End Made Parts - Hopper - Inner Solid Square Section auto generated tools -->
 <!-- Start Made Parts - Hopper - Inner Solid Square Section custom tools -->
 <!-- End Made Parts - Hopper - Inner Solid Square Section custom tools -->
@@ -114,6 +164,31 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Outer Square Funnel auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/tape-measure.jpg" width="100" alt="Tape Measure"></td>
+    <td>Tape Measure</td>
+  </tr>
 <!-- End Made Parts - Hopper - Outer Square Funnel auto generated tools -->
 <!-- Start Made Parts - Hopper - Outer Square Funnel custom tools -->
 <!-- End Made Parts - Hopper - Outer Square Funnel custom tools -->
@@ -139,6 +214,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Outer Solid Square auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/tape-measure.jpg" width="100" alt="Tape Measure"></td>
+    <td>Tape Measure</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
 <!-- End Made Parts - Hopper - Outer Solid Square auto generated tools -->
 <!-- Start Made Parts - Hopper - Outer Solid Square custom tools -->
 <!-- End Made Parts - Hopper - Outer Solid Square custom tools -->
@@ -161,6 +276,66 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Outlet auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press%20Vice.jpg" width="100" alt="Drill Press Vise"></td>
+    <td>Drill Press Vise</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Round.jpg" width="100" alt="File - Round"></td>
+    <td>File - Round</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Oxy-Acetylene_welding_set.jpg" width="100" alt="Welding Equipment"></td>
+    <td>Welding Equipment</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>11</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-4 in"></td>
+    <td>Drill Bit 1-4 in</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 5-32 in"></td>
+    <td>Drill Bit 5-32 in</td>
+  </tr>
 <!-- End Made Parts - Hopper - Outlet auto generated tools -->
 <!-- Start Made Parts - Hopper - Outlet custom tools -->
 <!-- End Made Parts - Hopper - Outlet custom tools -->
@@ -186,6 +361,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Air Inlet auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 2.5 mm"></td>
+    <td>Drill Bit 2.5 mm</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press%20Vice.jpg" width="100" alt="Drill Press Vise"></td>
+    <td>Drill Press Vise</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
 <!-- End Made Parts - Hopper - Air Inlet auto generated tools -->
 <!-- Start Made Parts - Hopper - Air Inlet custom tools -->
 <!-- End Made Parts - Hopper - Air Inlet custom tools -->
@@ -211,6 +426,51 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Lower Angle auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-4 in"></td>
+    <td>Drill Bit 1-4 in</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 5-32 in"></td>
+    <td>Drill Bit 5-32 in</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Rubber_mallet.jpg" width="100" alt="Rubber Mallet"></td>
+    <td>Rubber Mallet</td>
+  </tr>
 <!-- End Made Parts - Hopper - Lower Angle auto generated tools -->
 <!-- Start Made Parts - Hopper - Lower Angle custom tools -->
 <!-- End Made Parts - Hopper - Lower Angle custom tools -->
@@ -236,6 +496,36 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper -Top Inner Solid Square auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/tape-measure.jpg" width="100" alt="Tape Measure"></td>
+    <td>Tape Measure</td>
+  </tr>
 <!-- End Made Parts - Hopper -Top Inner Solid Square auto generated tools -->
 <!-- Start Made Parts - Hopper -Top Inner Solid Square custom tools -->
 <!-- End Made Parts - Hopper -Top Inner Solid Square custom tools -->
@@ -261,6 +551,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper -Top Outer Solid Square auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/tape-measure.jpg" width="100" alt="Tape Measure"></td>
+    <td>Tape Measure</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
 <!-- End Made Parts - Hopper -Top Outer Solid Square auto generated tools -->
 <!-- Start Made Parts - Hopper -Top Outer Solid Square custom tools -->
 <!-- End Made Parts - Hopper -Top Outer Solid Square custom tools -->
@@ -286,6 +616,31 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Air Inlet Bell auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
 <!-- End Made Parts - Hopper - Air Inlet Bell auto generated tools -->
 <!-- Start Made Parts - Hopper - Air Inlet Bell custom tools -->
 <!-- End Made Parts - Hopper - Air Inlet Bell custom tools -->
@@ -311,6 +666,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Lower air delivery tube auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit - 1-2 in"></td>
+    <td>Drill Bit - 1-2 in</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press%20Vice.jpg" width="100" alt="Drill Press Vise"></td>
+    <td>Drill Press Vise</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
 <!-- End Made Parts - Lower air delivery tube auto generated tools -->
 <!-- Start Made Parts - Lower air delivery tube custom tools -->
 <!-- End Made Parts - Lower air delivery tube custom tools -->
@@ -336,6 +731,31 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Heater Coupler auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3-5mm"></td>
+    <td>Drill Bit 3-5mm</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
+    <td>Metal Lathe</td>
+  </tr>
 <!-- End Made Parts - Hopper - Heater Coupler auto generated tools -->
 <!-- Start Made Parts - Hopper - Heater Coupler custom tools -->
 <!-- End Made Parts - Hopper - Heater Coupler custom tools -->
@@ -386,6 +806,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Top Ring auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Rubber_mallet.jpg" width="100" alt="Rubber Mallet"></td>
+    <td>Rubber Mallet</td>
+  </tr>
 <!-- End Made Parts - Hopper - Top Ring auto generated tools -->
 <!-- Start Made Parts - Hopper - Top Ring custom tools -->
 <!-- End Made Parts - Hopper - Top Ring custom tools -->
@@ -411,6 +871,41 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Heater Cover auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
 <!-- End Made Parts - Hopper - Heater Cover auto generated tools -->
 <!-- Start Made Parts - Hopper - Heater Cover custom tools -->
 <!-- End Made Parts - Hopper - Heater Cover custom tools -->
@@ -436,6 +931,36 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Heater Cover End auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3-8 in"></td>
+    <td>Drill Bit 3-8 in</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
 <!-- End Made Parts - Hopper - Heater Cover End auto generated tools -->
 <!-- Start Made Parts - Hopper - Heater Cover End custom tools -->
 <!-- End Made Parts - Hopper - Heater Cover End custom tools -->
@@ -461,6 +986,56 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Feed Throat Clamp auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-4 in"></td>
+    <td>Drill Bit 1-4 in</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press%20Vice.jpg" width="100" alt="Drill Press Vise"></td>
+    <td>Drill Press Vise</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Metal%20Lathe.jpg" width="100" alt="Metal Lathe"></td>
+    <td>Metal Lathe</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
 <!-- End Made Parts - Hopper - Feed Throat Clamp auto generated tools -->
 <!-- Start Made Parts - Hopper - Feed Throat Clamp custom tools -->
 <!-- End Made Parts - Hopper - Feed Throat Clamp custom tools -->
@@ -486,6 +1061,36 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Lid Body auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
 <!-- End Made Parts - Hopper - Lid Body auto generated tools -->
 <!-- Start Made Parts - Hopper - Lid Body custom tools -->
 <!-- End Made Parts - Hopper - Lid Body custom tools -->
@@ -511,6 +1116,26 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Vent Tube Coupler auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
 <!-- End Made Parts - Hopper - Vent Tube Coupler auto generated tools -->
 <!-- Start Made Parts - Hopper - Vent Tube Coupler custom tools -->
 <!-- End Made Parts - Hopper - Vent Tube Coupler custom tools -->
@@ -536,6 +1161,31 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Lid Handle auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
 <!-- End Made Parts - Hopper - Lid Handle auto generated tools -->
 <!-- Start Made Parts - Hopper - Lid Handle custom tools -->
 <!-- End Made Parts - Hopper - Lid Handle custom tools -->
@@ -561,6 +1211,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Blast Gate Slide auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit - 1-2 in"></td>
+    <td>Drill Bit - 1-2 in</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hammer.jpg" width="100" alt="Hammer"></td>
+    <td>Hammer</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
 <!-- End Made Parts - Hopper - Blast Gate Slide auto generated tools -->
 <!-- Start Made Parts - Hopper - Blast Gate Slide custom tools -->
 <!-- End Made Parts - Hopper - Blast Gate Slide custom tools -->
@@ -586,6 +1276,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Support Angle auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press%20Vice.jpg" width="100" alt="Drill Press Vise"></td>
+    <td>Drill Press Vise</td>
+  </tr>
 <!-- End Made Parts - Hopper - Support Angle auto generated tools -->
 <!-- Start Made Parts - Hopper - Support Angle custom tools -->
 <!-- End Made Parts - Hopper - Support Angle custom tools -->
@@ -611,6 +1341,46 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Support Arm auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 1-4 in"></td>
+    <td>Drill Bit 1-4 in</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td>Hacksaw</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Oxy-Acetylene_welding_set.jpg" width="100" alt="Welding Equipment"></td>
+    <td>Welding Equipment</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Angle%20Grinder.jpg" width="100" alt="Angle Grinder"></td>
+    <td>Angle Grinder</td>
+  </tr>
 <!-- End Made Parts - Hopper - Support Arm auto generated tools -->
 <!-- Start Made Parts - Hopper - Support Arm custom tools -->
 <!-- End Made Parts - Hopper - Support Arm custom tools -->
@@ -636,6 +1406,36 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Hinge auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pliers.jpg" width="100" alt="Pliers"></td>
+    <td>Pliers</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hammer.jpg" width="100" alt="Hammer"></td>
+    <td>Hammer</td>
+  </tr>
 <!-- End Made Parts - Hopper - Hinge auto generated tools -->
 <!-- Start Made Parts - Hopper - Hinge custom tools -->
 <!-- End Made Parts - Hopper - Hinge custom tools -->
@@ -661,6 +1461,36 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Power Supply Mount auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
 <!-- End Made Parts - Hopper - Power Supply Mount auto generated tools -->
 <!-- Start Made Parts - Hopper - Power Supply Mount custom tools -->
 <!-- End Made Parts - Hopper - Power Supply Mount custom tools -->
@@ -686,6 +1516,36 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Hinge auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/vise.jpg" width="100" alt="Vise"></td>
+    <td>Vise</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Pliers.jpg" width="100" alt="Pliers"></td>
+    <td>Pliers</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hammer.jpg" width="100" alt="Hammer"></td>
+    <td>Hammer</td>
+  </tr>
 <!-- End Made Parts - Hopper - Hinge auto generated tools -->
 <!-- Start Made Parts - Hopper - Hinge custom tools -->
 <!-- End Made Parts - Hopper - Hinge custom tools -->
@@ -711,6 +1571,51 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Electronics Back Cover auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Step%20Drill%20Bit.jpg" width="100" alt="Step Drill Bit"></td>
+    <td>Step Drill Bit</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/sheet%20metal%20brake.jpg" width="100" alt="Sheet Metal Brake"></td>
+    <td>Sheet Metal Brake</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td>Scriber</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Tin%20Snips.jpg" width="100" alt="Tin Snips"></td>
+    <td>Tin Snips</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
 <!-- End Made Parts - Hopper - Electronics Back Cover auto generated tools -->
 <!-- Start Made Parts - Hopper - Electronics Back Cover custom tools -->
 <!-- End Made Parts - Hopper - Electronics Back Cover custom tools -->
@@ -738,6 +1643,51 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Electronics Front Cover auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td>Center Punch</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td>Combination Square</td>
+  </tr>
+  <tr>
+    <td>4</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td>Digital Calipers</td>
+  </tr>
+  <tr>
+    <td>5</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 3 mm"></td>
+    <td>Drill Bit 3 mm</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td>Drill Press</td>
+  </tr>
+  <tr>
+    <td>7</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
+  <tr>
+    <td>8</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit 7 mm"></td>
+    <td>Drill Bit 7 mm</td>
+  </tr>
+  <tr>
+    <td>9</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Spot%20Welder.jpg" width="100" alt="Spot Welder"></td>
+    <td>Spot Welder</td>
+  </tr>
 <!-- End Made Parts - Hopper - Electronics Front Cover auto generated tools -->
 <!-- Start Made Parts - Hopper - Electronics Front Cover custom tools -->
 <!-- End Made Parts - Hopper - Electronics Front Cover custom tools -->
@@ -760,6 +1710,11 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Electronics Board auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Soldering%20Iron.jpg" width="100" alt="Soldering Iron"></td>
+    <td>Soldering Iron</td>
+  </tr>
 <!-- End Made Parts - Hopper - Electronics Board auto generated tools -->
 <!-- Start Made Parts - Hopper - Electronics Board custom tools -->
 <!-- End Made Parts - Hopper - Electronics Board custom tools -->
@@ -785,6 +1740,16 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
     <th>Name</th>
   </tr>
 <!-- Start Made Parts - Hopper - Air Inlet Collar auto generated tools -->
+  <tr>
+    <td>1</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/ColdChisels.jpg" width="100" alt="Cold Chisel"></td>
+    <td>Cold Chisel</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td>File - Flat</td>
+  </tr>
 <!-- End Made Parts - Hopper - Air Inlet Collar auto generated tools -->
 <!-- Start Made Parts - Hopper - Air Inlet Collar custom tools -->
 <!-- End Made Parts - Hopper - Air Inlet Collar custom tools -->
@@ -794,3 +1759,23 @@ This page describes how you might make the parts for the Drying Hopper. Keep in 
 <!-- End Made Parts - Hopper - Air Inlet Collar process -->
 ***
 
+***
+### Attributions for images used on this page
+
+* By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By Ricce [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Forbici_da_lamiera.jpg">from Wikimedia Commons</a>
+* Photograph taken by Triddle [Copyrighted free use]
+* Matt Rogge
+* None
+* By Allant - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4952336">Link</a>
+* By <a href="//commons.wikimedia.org/wiki/User:19Tarrestnom65" title="User:19Tarrestnom65">19Tarrestnom65</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=38793448">Link</a>
+* By Glenn McKechnie - Photo taken by the author in an engineering workshop. The vice is sitting on the table of a drill press, <a href="https://creativecommons.org/licenses/by-sa/2.5" title="Creative Commons Attribution-Share Alike 2.5">CC BY-SA 2.5</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=305027">Link</a>
+* Round File by Luke Milburn at: https://www.flickr.com/photos/129209751@N07/15765164292/in/photostream/
+* By <a rel="nofollow" class="external text" href="https://www.flickr.com/people/27153367@N00">Paul Anderson</a> - <a href="//commons.wikimedia.org/wiki/Flickr" class="mw-redirect" title="Flickr">Flickr</a>: <a rel="nofollow" class="external text" href="https://www.flickr.com/photos/27153367@N00/3144591811">Oxy-Acetylene Outfit</a>, <a href="http://creativecommons.org/licenses/by/2.0" title="Creative Commons Attribution 2.0">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=14038201">Link</a>
+* Twist Drill Bit by anderson_mrjh at https://www.flickr.com/photos/75793838@N08/6954963717
+* By No machine-readable author provided. Graibeard assumed (based on copyright claims). [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA-3.0</a> or <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5 </a>], <a href="https://commons.wikimedia.org/wiki/File:ColdChisels.jpg">via Wikimedia Commons</a>
+* By <a href="https://en.wikipedia.org/wiki/User:Greudin" class="extiw" title="wikipedia:User:Greudin">Greudin</a> at <a href="https://en.wikipedia.org/wiki/" class="extiw" title="wikipedia:">English Wikipedia</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Team_Metabo_OS&amp;action=edit&amp;redlink=1" class="new" title="User:Team Metabo OS (page does not exist)">Team Metabo OS</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=33835792">Link</a>
+* By Sönke Kraft aka Arnulf zu Linden [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a> or <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0 </a>], <a href="https://commons.wikimedia.org/wiki/File:Stufenbohrer_PG7-PG21.jpg">from Wikimedia Commons</a>
+* By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
