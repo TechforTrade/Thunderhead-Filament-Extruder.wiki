@@ -184,7 +184,7 @@ and End comments.
   </tr>
   <tr>
     <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Wire%20Clamp.jpg" width="100" alt="Wire Clamp"></td>
-    <td>Wire Clamp*</td>
+    <td>Wire Clamp</td>
     <td></td>
     <td>Purchased</td>
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1KVYsRQaVippVydektOc3fs2HtMSH6Dka">step</a></td>
