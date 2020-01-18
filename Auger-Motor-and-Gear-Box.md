@@ -12,7 +12,7 @@ and End comments.
 ***
 
 ## Bill of Materials
-* Denotes that the item is included in the kit.
+&ast; Denotes that the item is included in the kit.
 <table>
   <tr>
     <th>Image</th>
