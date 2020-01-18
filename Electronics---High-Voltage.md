@@ -12,6 +12,7 @@ and End comments.
 ***
 
 ## Bill of Materials
+&ast; Denotes that the item is included in the kit.
 <table>
   <tr>
     <th>Image</th>
@@ -193,7 +194,6 @@ and End comments.
 <!-- End scripted BOM table rows -->
 </Table>
 
-* Denotes that the item is included in the kit.
 
 ## Tools needed for assembly
 <table>
