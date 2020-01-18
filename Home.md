@@ -17,9 +17,8 @@ To download a zip file with all of the v0.1 Solidworks CAD files including drawi
 - [PET Plastic](#pet-plastic)
 - [Safety and Liability](#safety-and-liability)
 - [Building the Thunderhead](#building-the-thunderhead)
-- [Software](#software)
+- [Firmware](#firmware)
 - [Operation](#operation)
-- [Ongoing Work](#ongoing-work)
 - [Contributing](#contributing)
 - [Maintainers](#maintainers)
 - [Acknowledgements](#acknowledgements)
@@ -75,45 +74,7 @@ You are responsible for your own safety. This machine is under development. Plea
 
 ## Building the Thunderhead
 
-#### Major Components of the Thunderhead
-
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Extruder_Components.jpg" width="800" align="middle">
-
-1. **Control Box** - Contains the power supply, Arduino, and other circuitry needed to operate the extruder. Note: The starve feeder, diameter sensors and spooler have their own control circuitry and communicate with the master Arduino via IIC. **Note:** The control box is being divided into two. One for mains voltage electronics and one for low voltage electronics.
-2. **Starve Feeder**- Used to add flakes to the extruder at a constent rate. Subcomponents are:
-   1. Hopper - Holds flake ready to be extruded
-   2. Vibratory Conveyer - Moves flake to the balance and keeps flake from bridging, and rat holing.
-   3. Balance - Weighs out small portions of flake and then delivers them to the extruder at a constant rate. Feedback from the balance controls the vibratory conveyer.
-**Note:** The starve feeder is no longer being used. We are in process of moving to a drying hopper.
-3. **Auger Motor and Gear Box** - A large NEMA 42 stepper motor and 3:1 gear box with 3D printed gears. The stepper alows for speed control and the gearbox increases the torque on the auger.
-4. **Extruder Body** - The extruder body has many components. The main components are:
-   1. Feed Throat - Location where the plastic enters the barrel. Made with internal grooves to improve the feeding of the plastic into the barrel.
-   2. Auger - A 1/2 in. diameter, 18 in. long wood auger used to convey the plastic through the barrel. NOTE: This is not designed for plastics extrusion and performs significantly worse than a plastic extrusion screw would. It is much less expensive though.
-   3. Barrel - 1/2in I.D. DOM metal pipe through which the auger pushes the plastic. It has two heating zones that are heated by 104 watt 1/2 in. fiberglass insulated heating tape.
-   4. Breaker plate - A small disk of metal with a number of holes drilled into it at the downstream end of the barrel. It acts to reduce the twist in the plastic that is caused by the screw, reducing what is called "screw beat" and improving the uniformity of the diameter. 
-   5. Cooling tube - A brass tube at the end of the barrel that reduces the temperature of the plastic melt in order to increase its viscosity. The bend in the tube helps to aim the filament at the guide roller at the end of the water bath and improve roundness of the filament. It has two heating zones.
-   6. Nozzle - determines diameter of melt as it leaves the extruder. Equiped with its own heating zone so that surface quality of the filament can be improved.
-5. **Extruder Stand** - Supports the extruder and has a sheet metal enclosure to collect fumes given off by the extruder.
-6. **Diameter Sensors** - Non contact laser diameter sensors with their own control electronics. The first is used to determine the diameter of the melt as it leaves the extruder and control the speed of the outfeed rollers in order to maintain a constant diameter. The second is used to monitor the final diameter and ensure that the set point of the first diameter sensor is correct.
-7. **Outfeed Rollers** - Used to pull the filament through the water bath. Their speed determines the diameter of the filament. The rollers are controlled by the primary diameter sensor.
-8. **Water Bath** - Used to cool the melt quickly. This is important because otherwise, the PET would neck down to a very small diameter or cool too slowly and crystalize. Crystalized plastic is too brittle to work with a 3D printer. **NOTE:** The water bath's design has changed. It is longer and not as deep.
-9. **Spooler** - Winds the filament up onto a spool. The spooler is still being worked on, early designs fought with the outfeed rollers and caused uneven filament diameters. 
-
-Before you begin to build the Thunderhead, it would be a good idea to familiarize yourself with the machine and what is required for a successful build. The build documentation for the Thunderhead has been divided into several major components:
-* [Extruder Body](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Body)
-* [Auger Motor and Gear Box](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Auger-Motor-and-Gear-Box)
-* [Extruder Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruder-Stand)
-* [Balance](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Balance)
-* [Vibratory Conveyor Stand](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Vibratory-Conveyor-Stand)
-* [Vibratory Conveyor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Vibratory-Conveyor)
-* [Water Bath](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Water-Bath)
-* [Primary Diameter Sensor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Primary-Diameter-Sensor)
-* [QC Diameter Sensor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/QC-Diameter-Sensor)
-* [Outfeed](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Outfeed)
-* [Thunderboard Shield](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderboard-Shield)
-* [Low Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Low-Voltage-Electronics)
-* [Mains Voltage Electronics](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Mains-Voltage-Electronics)
-* [Final Assembly and Wiring](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Assembly-and-Wiring)
+Before you begin to build the Thunderhead, it would be a good idea to familiarize yourself with the machine and what is required for a successful build. The build documentation for the Thunderhead has been divided into several major components. Links are located in the side bar. Additionally there is a purchasing BOM that will help in gathering materials. 
 
 #### Major Tools Needed ####
 
@@ -127,62 +88,12 @@ Note that you don't necessarily have to own all of these tools. A local shop cou
 * Horizontal band saw (optional) - For cutting stock metal to size. A hacksaw and vice will work, but will be slower.
 
 
-## Software
+## Firmware
 
-Please refer to our [wiki](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki) for detailed information on the use of the various bits of code kept in this repository.
-
-Five firmware installations must be completed to get the Thunderhead up and running. These are:
+Two firmware installations must be completed to get the Thunderhead up and running. These are:
 
 - **Thunderware.ino** - for the Arduino mega 2560 that controls the machine (located in the controller box)
-- **Diameter_Sensor.ino (x2)** - Install on <u>both</u> the primary and QC diameter sensor Arduino Nanos.
-
-Additionally, there is code written in Processing called **Extruder_Data_visualizer.pde** that produces real time graphs of the the output of the diameter sensors as well as the outfeed roller RPM. This can be useful for tuning the PID in the primary diameter sensor that controls the filament diameter.
-
-## Ongoing Work
-
-All the of the most up to date CAD files can be found [here on our GrabCAD Workbench](https://workbench.grabcad.com/workbench/projects/gcvN9Xsi01SW-lFGhJRj_-4vqndCMFAaoUt_-UQBdidnVn#/space/gc8b8c582LagITdwrMEId6wysTlJX_nukUvWoRwEQ_1f4U). The following are a few ideas that we are hoping to pursue:
-
-### Planned Improvements and Experiments ###
-
-#### Feedback Control ####
-
-The non-contact diameter sensors are now working so we can get real time information on diameter. The code for using feedback control to maintain constant diameter is also in place. What needs to be done now is to find the correct  placement of the sensor and tune the PID.
-
-#### Drying hopper ####
-
-Currently the plastic is dried and then put into the hopper where it sits and
-absorbs moisture. With a drying hopper, the plastic would be continuously dried
-and would have no chance to absorb moisture before entering the machine. This
-may help improve the melt viscosity and consistency by reducing the amount of polymer
-hydrolysis.
-
-The drying hopper has been designed, built and tested on its own. So far, it looks very promising. What remains is to test the drying hopper with the extruder. Before that can happen, we've got to get it from Seattle to Nairobi. 
-
-#### New Filament Support/Guiding Strategy ####
-The shape and diameter of the filament is essentially set when the hot plastic
-enters the water bath. Unwanted movement of the filament down stream from this
-point can greatly impact the shape of the filament. New strategies for guiding
-the filament in a controlled manner need to be explored. We have recently redesigned the water bath. It is now longer and has a 10 foot long piece of aluminum angle positioned like a "V" under the water that helps to gently constrain the movement of the filament. It has also been noted that movement of the filament down stream of the outfeed rollers (especially twisting) impacts the movement of the filament at the nozzle.
-
-#### Nozzle Geometry and Drawdown ####
-It may be fruitful to explore different nozzle geometries and the amount and
-rate of drawdown. What are the optimal conditions for consistent filament?
-
-#### Test Different Sources of PET ####
-Not all PET resins are the same. By testing resins from various bottle sources
-and even virgin pellets, it may be possible to determine whether or not some
-sources have more desirable characteristics than others.
-
-#### Melt Filter ####
-A screen should be added just up stream of the breaker plate. This screen will
-catch debris and improve the quality of the filament. A down side is that a melt filter may reduce, perhaps greatly, the output of the machine.
-
-#### Explore potential additives
-Desiccating agents such as CaO (quicklime) or even Portland cement might
-possibly be added to scavenge water remaining in the melt, which would help
-improve viscosity. Nucleating agents such as sodium benzoate and talc might be
-used to encourage crystal growth, growing more numerous and smaller crystals
-which may help to reduce the brittleness of crystalline polymer. Could this be a route to producing printable crystalline PET?
+- **Drying_Hopper_Firmware.ino** - Located [HERE](https://github.com/TechforTrade/Drying_Hopper). Install on the Drying hopper's Arduino Nano.
 
 
 ## Contributing
