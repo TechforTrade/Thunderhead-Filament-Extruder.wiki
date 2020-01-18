@@ -8,6 +8,7 @@ and End comments.
 <!-- Begin script generated assembly image -->
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Thunderhead%20Filament%20Extruder.jpg" width="400" alt="Thunderhead Filament Extruder"><!-- End script generated assembly image -->
 <!-- Begin description of assembly -->
+NOTE: The Wires needed to wire up the extruder have not yet been added to the Purchasing BOM.
 <!-- End description of assembly -->
 ***
 
