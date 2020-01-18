@@ -1147,7 +1147,7 @@ NOTE: The Wires needed to wire up the extruder have not yet been added to the Pu
     <td>2</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Machine%20Screw%20#10%20by%203-4in.jpg" width="100" alt="Machine Screw #10 by 3-4in"></td>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Machine%20Screw%20%2310%20by%203-4in.jpg" width="100" alt="Machine Screw #10 by 3-4in"></td>
     <td>Machine Screw #10 by 3-4in</td>
     <td></td>
     <td>Purchased</td>
