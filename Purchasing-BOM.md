@@ -700,6 +700,14 @@ and End comments.
     <td><a href = "https://drive.google.com/uc?export=download&amp;id=1CnrfkWBjVmQglVAEFKEo_k-lacRp9czX">step</a></td>
     <td>1</td>
   </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Paint%20-%20Water%20Bath.jpg" width="100" alt="Paint - Water Bath"></td>
+    <td>Paint - Water Bath</td>
+    <td>To keep water bath from rusting.</td>
+    <td>Purchased</td>
+    <td><a href = "https://drive.google.com/uc?export=download&amp;id=1BoVZvLUIHgBWF4qRYBzg0SiELXHM3mIk">step</a></td>
+    <td>1</td>
+  </tr>
 <!-- End scripted BOM table rows -->
 </Table>
 
