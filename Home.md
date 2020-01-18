@@ -4,7 +4,7 @@
 
 The Thunderhead filament extruder is an open source, small scale extruder designed by Techfortrade that can be used for recycling PET plastic bottle flake directly into 3D printing filament. A special emphasis throughout the design has been placed on using affordable and easily attainable materials. This repository serves as a host for the documentation and code used with the machine. We are using GrabCAD Workbench for the hardware development and will place links to the CAD files here on Github with each release. Current (though not necessarily stable) files can be accessed on our [GrabCAD partner space](https://workbench.grabcad.com/workbench/projects/gcvN9Xsi01SW-lFGhJRj_-4vqndCMFAaoUt_-UQBdidnVn#/space/gc8b8c582LagITdwrMEId6wysTlJX_nukUvWoRwEQ_1f4U).
 
-To download a zip file with all of the v0.1 Solidworks CAD files including drawings, click [HERE](href="https://docs.google.com/uc?export=download&id=0B2wAunwURQNsNWU1NjcyOGMtYWI0Ni00MzQ5LTg3ZTAtOTc5ZjUwMmZiZDMy").
+To download a zip file with all of the v0.1 Solidworks CAD files including drawings, click [HERE](https://docs.google.com/uc?export=download&id=0B2wAunwURQNsNWU1NjcyOGMtYWI0Ni00MzQ5LTg3ZTAtOTc5ZjUwMmZiZDMy).
 
 #### The Thunderhead converts clean and dry PET flake directly into 3D printing Filament
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Flake_To_Filament.jpg" width="600" align="middle">
