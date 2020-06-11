@@ -25,9 +25,9 @@
 * [Defining Extrusion Profiles](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Defining-Extrusion-Profiles)
 
 **Preparing the Plastic:**
-* [Collection](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Collection)
-* [Cleaning](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Cleaning)
-* [Grinding](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Collection)
+* [Collection](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Collecting-the-Plastic)
+* [Cleaning](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Cleaning-the-Plastic)
+* [Grinding](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Grinding-the-Plastic)
 
 **Extruding Filament:**
 * [Drying the Plastic](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-the-Plastic)
