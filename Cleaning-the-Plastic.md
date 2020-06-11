@@ -6,7 +6,7 @@ Cleaning the plastic is time consuming and labor intensive so start with plastic
 
 **Step 3:** Remove the labels. This must be done 100% perfectly. Any bottle with little bits of label remaining MUST be discarded. Our favorite way to remove the lables is to gently heat the label with hot air. When the lable glue underneath is soft, the label can be pulled off in one piece. **Note:** Do not store bottles in this condition as the label glue on the bottles will pick up contamination.
 
-**Step 4:** Remove the label glue. We have found that the easiest way to do this is to wipe it with an oily rag while it is warm. The oil mixes with the glue. Heat speeds up the process. When the glue has mixed with the oil, soap and water is effective.
+**Step 4:** Remove the label glue. We have found that the easiest way to do this is to wipe it with an oily rag while it is still warm from delabeling. The oil mixes with the glue. Heat speeds up the process. When the glue has mixed with the oil, soap and water are effective for washing.
 
 **Step 5:** Wash the bottles with warm (if possible), soapy water. Change the water as it becomes dirty.
 
