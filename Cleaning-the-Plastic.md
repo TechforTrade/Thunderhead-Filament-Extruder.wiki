@@ -1,4 +1,8 @@
-Cleaning the plastic is time consuming and labor intensive so start with plastic that is as clean as possible. Bottles that cannot be easily cleaned should be passed on to another recycler.
+<p align="left">
+  <img width="400" src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Cleaning_Bottles.jpg">
+<p/>
+
+Cleaning the plastic can be time consuming and labor intensive so start with plastic that is as clean as possible. Bottles that cannot be easily cleaned should be passed on to another recycler.
 
 **Step 1:** Sort the plastic. Sort by color and if possible by type. Bottles of the same type will be more likely to produce more consistent filament.
 
