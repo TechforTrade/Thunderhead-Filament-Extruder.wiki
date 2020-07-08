@@ -1,0 +1,23 @@
+Once the plastic has been dried, you are ready to extrude filament. **NOTE:** If you are using a drying hopper, just leave it running with the temperature set to 160 °C. If you are drying your flake in an oven, leave it in the oven until the extruder heated and ready to run (step ---).
+
+**Step 1:** Turn on the extruder. The inline RCD (or GFCI) may also have to be enabled. At this point, all temperatures will be set to 0 °C and the motors will also be disabled. 
+
+**Step 2:** Verify that your fume extraction fan is running and that your area is well ventilated.
+
+**Step 3:** The extruder must be heated to the point where the plastic in the barrel and cooling tube melts. Using the "A" and "B" buttons to move up and down the menu and the "D" button to select, select each heating zone's set temp and set it according to the temperature shown in the following table. The temperatures in the different heating zones should now begin rising towards their set temperatures. 
+
+**Step 4:** Wait for the temperatures to reach their set points.
+
+**Step 5:** Once the heaters have reached their set points wait another --- minutes to ensure that the plastic has fully melted. During this time, add your plastic to the hopper if you are using a drying oven. **NOTE:** Do not leave the extruder in this state for too long. When the auger isn't running, melted plastic can flow back up the barrel and cause a melt plug.
+
+**Step 6:** Scroll down to the "Outfeed RPM" and set it to 30 RPM. **NOTE:** Our strategy here is to first pull the fiament down to small diameter. This will remove any kinks before slowing the outfeed down to where the desired diameter is achieved. 
+
+**Step 7:** Set the "Auger RPM" to --- rpm. In a few moments plastic should begin coming out of the nozzle. It will take a bit longer if the barrel was empty to start.
+
+**Step 8:** Using the wire hook tool, pull the filament away from the nozzle towards the outfeed rollers. Open the outfeed rollers and place the filament between the guides. You should now have a very thin strand of filament. **NOTE:** It may be necessary to pull any bumpy sections of filament through the rollers by hand because they sometimes jam in the rollers.
+
+**Step 9:** Now that the extruder is extruding, you can set the temperatures on the cooling tube and nozzle (zones 3, 4, and 5) to lower temperatures. This helps to increase the viscosity of the melted plastic so that a thicker filament can be made. If you are using a drying hopper, you may also need to reduce the temperature of the barrel as the plastic is entering at a higher temperature. See the recommended temperature settings in the following table.
+
+**Step 10:** The outfeed rpm can now be lowered until the desired filament diameter is achieved. This must be done gradually over the course of a minute or so in order to keep kinks and bumps from forming, which may jam in the rollers. The desired outfeed RPM will probably be around 12 to 15. Measure the diameter of the filament after the outfeed rollers using digital calipers. Try not to disturb the filament too much while doing this.
+
+**Step 11:** If your machine is equipped with a diameter sensor, set the "Dia Set Point" in the menu. Then turn on the PID controller by setting "OF mode" to "aut" or automatic. **Note:** When the outfeed mode ("OF mode") is set to "man" or manual, the user can input the desired rpm. In automatic, the PID takes control and changes the outfeed RPM maintain the diameter set point. 
