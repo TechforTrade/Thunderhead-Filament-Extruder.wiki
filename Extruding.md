@@ -20,4 +20,11 @@ Once the plastic has been dried, you are ready to extrude filament. **NOTE:** If
 
 **Step 10:** The outfeed rpm can now be lowered until the desired filament diameter is achieved. This must be done gradually over the course of a minute or so in order to keep kinks and bumps from forming, which may jam in the rollers. The desired outfeed RPM will probably be around 12 to 15. Measure the diameter of the filament after the outfeed rollers using digital calipers. Try not to disturb the filament too much while doing this.
 
-**Step 11:** If your machine is equipped with a diameter sensor, set the "Dia Set Point" in the menu. Then turn on the PID controller by setting "OF mode" to "aut" or automatic. **Note:** When the outfeed mode ("OF mode") is set to "man" or manual, the user can input the desired rpm. In automatic, the PID takes control and changes the outfeed RPM maintain the diameter set point. 
+**Step 11:** If your machine is equipped with a diameter sensor, set the "Dia Set Point" in the menu. Then turn on the PID controller by setting "OF mode" to "AUT" or automatic. **Note:** When the outfeed mode ("OF mode") is set to "MAN" or manual, the user can input the desired rpm. In automatic, the PID controler changes the outfeed RPM to maintain the diameter at the set point.
+
+While the machine is running do the following:
+1. Periodically check the diameter of the filament and adjust either the diameter set point or the outfeed rpm as needed.
+2. Check the hopper to make sure the flakes are flowing properly. Sometimes the flakes will jam in the hopper.
+3. Inspect the filament to make sure that it is free of bubbles and flexible.
+
+If at any time there is a problem and the machine needs to be stopped quickly, turn the main power switch off. If you want to keep the machine powered, you can stop all of the heaters and motors by pressing the --- key twice. 
