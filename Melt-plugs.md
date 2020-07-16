@@ -10,7 +10,7 @@ A melt plug will form when
 
 1. Remove and the auger gearbox and stepper assembly by removing the four machine screws coupling the gearbox to the extruder.
 2. Bring the extruder barrel up to 270 °C.
-3. Using an electric drill or socket wrench, work the auger free and then reverse it out of the barel. It is important not to apply too much force while doing this or the auger may break.
+3. Using an electric drill or socket wrench, work the auger free and then reverse it out of the barrel. It is important not to apply too much force while doing this or the auger may break.
 4. Let the auger and barrel cool.
 5. Chip solidified plastic off of the auger.
 6. When cool, drill out remaining plastic in the barrel with an unmodified 18 inch auger or similar bit. Now would be a good time to clean the breaker plate.
