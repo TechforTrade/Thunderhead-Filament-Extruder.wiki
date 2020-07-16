@@ -1,4 +1,4 @@
-Once the plastic has been [dried](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-the-Plastic), you are ready to extrude filament. **NOTE:** If you are using a drying hopper, just leave it running with the temperature set to 160 °C. If you are drying your flake in an oven, leave it in the oven until the extruder is heated and ready to run (step 6).
+Once the plastic has been [dried](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-the-Plastic), you are ready to extrude filament. **NOTE:** If you are using a drying hopper, just leave it running with the temperature set to 180 °C. If you are drying your flake in an oven, leave it in the oven until the extruder is heated and ready to run (step 6).
 
 **Step 1:** Turn on the extruder. The inline RCD (or GFCI) may also have to be enabled. At this point, all temperatures will be set to 0 °C and the motors will also be disabled. 
 
