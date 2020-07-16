@@ -92,12 +92,12 @@ Note that you don't necessarily have to own all of these tools. A local shop cou
 
 Two firmware installations must be completed to get the Thunderhead up and running. These are:
 
-- **Thunderware.ino** - for the Arduino mega 2560 that controls the machine (located in the controller box)
+- **Thunderware.ino** - For the Arduino Mega 2560 that controls the machine. It is located in the low voltage electronics enclosure.
 - **Drying_Hopper_Firmware.ino** - Located [HERE](https://github.com/TechforTrade/Drying_Hopper). Install on the Drying hopper's Arduino Nano.
 
 ## Operation
 
-The PET plastic must first be [collected](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Collecting-the-Plastic), [cleaned](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Cleaning-the-Plastic)and [granulated](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Grinding-the-Plastic). The plastic flakes must be [dried](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-the-Plastic)at 170 °C for four hours before extrusion. Details for [extruder](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruding)the extruder can be found here.
+The PET plastic must first be [collected](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Collecting-the-Plastic), [cleaned](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Cleaning-the-Plastic) and [granulated](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Grinding-the-Plastic). The plastic flakes must be [dried](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Drying-the-Plastic) at 170 °C for four hours before extrusion. Details for [extruder](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Extruding)the extruder can be found here.
 
 ## Contributing
 
