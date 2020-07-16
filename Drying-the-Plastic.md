@@ -11,7 +11,7 @@ A [drying hopper](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/
 
 **Step 2:** Place the lid on the drying hopper and make sure that the ventilation system is turned on.
 
-**Step 3:** Turn on the drying hopper and set the temperature to 165 °C. 
+**Step 3:** Turn on the drying hopper and set the temperature to 180 °C. **Note:** The set temperature on the drying hopper is 180 °C because the temperature sensor is upstream of the plastic. The actual plastic temperature will be closer to 170 °C. 
 
 **Step 4:** Allow the plastic to dry for four hours before starting the extruder.
 
