@@ -73,6 +73,16 @@ This page describes how you might make the parts for the Electronics - Low Volta
 </table>
 
 <!-- Start Made Parts - Base Plate - Low V Electronics process -->
+### Process
+
+**Step 1:** Layout the edges and hole locations using the drawing as a guide.
+
+**Step 2:** Center punch the hole locations.
+
+**Step 3:** Cut the plate out using a jigsaw, shear or hacksaw.
+
+**Step 4:** Drill  the holes to the diameters shown on the drawing using a drill press. 
+
 <!-- End Made Parts - Base Plate - Low V Electronics process -->
 ***
 
@@ -152,6 +162,18 @@ This page describes how you might make the parts for the Electronics - Low Volta
 </table>
 
 <!-- Start Made Parts - Face Plate - Low V Electronics process -->
+### Process
+
+**Step 1:** Layout the edges and hole locations using the drawing as a guide.
+
+**Step 2:** Center punch the hole locations.
+
+**Step 3:** Cut the sheet metal out using a shear or tin snips.
+
+**Step 4:** Drill the holes to the diameters shown on the drawing using a drill press. 
+
+**Step 5:** Cut the square holes out using a cold chisel then clean up the rough edge with a file. **NOTE:** The edge of the sheetmetal must be supported when filing. There are many other ways to do cut the square holes but this is fairly straight forward and uses simple tools. Use whichever way you like.
+
 <!-- End Made Parts - Face Plate - Low V Electronics process -->
 ***
 
@@ -179,6 +201,7 @@ This page describes how you might make the parts for the Electronics - Low Volta
 </table>
 
 <!-- Start Made Parts - Thunderboard process -->
+For instructions on how to make the Thunderboard, see the [Thunderboard Shield](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Thunderboard-Shield) page.
 <!-- End Made Parts - Thunderboard process -->
 ***
 
@@ -188,7 +211,7 @@ This page describes how you might make the parts for the Electronics - Low Volta
 * By Allant - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=4952336">Link</a>
 * By <a href="//commons.wikimedia.org/wiki/User:Satrughna02" title="User:Satrughna02">Satrughna02</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/3.0" title="Creative Commons Attribution-Share</a>
 * Twist Drill Bit by andersen_mrjh https://www.flickr.com/photos/75793838@N08/6954963717
-* By Sönke Kraft aka Arnulf zu Linden [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a> or <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0 </a>], <a href="https://commons.wikimedia.org/wiki/File:Stufenbohrer_PG7-PG21.jpg">from Wikimedia Commons</a>
+* By SÃ¶nke Kraft aka Arnulf zu Linden [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a> or <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0 </a>], <a href="https://commons.wikimedia.org/wiki/File:Stufenbohrer_PG7-PG21.jpg">from Wikimedia Commons</a>
 * By <a href="//commons.wikimedia.org/wiki/User:19Tarrestnom65" title="User:19Tarrestnom65">19Tarrestnom65</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=38793448">Link</a>
 * Zosma [CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0)]
 * By No machine-readable author provided. Graibeard assumed (based on copyright claims). [<a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a>, <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA-3.0</a> or <a href="https://creativecommons.org/licenses/by-sa/2.5">CC BY-SA 2.5 </a>], <a href="https://commons.wikimedia.org/wiki/File:ColdChisels.jpg">via Wikimedia Commons</a>
@@ -196,4 +219,4 @@ This page describes how you might make the parts for the Electronics - Low Volta
 * By Ricce [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Forbici_da_lamiera.jpg">from Wikimedia Commons</a>
 * Photograph taken by Triddle [Copyrighted free use]
 * Matt Rogge
-* By © <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:Benoît Prieur">Benoît Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
+* By Â© <a href="//commons.wikimedia.org/wiki/User:Beno%C3%AEt_Prieur" title="User:BenoÃ®t Prieur">BenoÃ®t Prieur</a>&nbsp;/&nbsp;<a href="//commons.wikimedia.org/wiki/Main_Page" title="Main Page">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=54765110">Link</a>
