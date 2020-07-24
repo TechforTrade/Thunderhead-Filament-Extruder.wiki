@@ -1,4 +1,4 @@
-The Thunderboard Shield is designed as a one sided PCB  with through hole components so that it can be locally made. The PCB should be made using 1 oz/sqft material. If you are using a one sided board, the make the top traces located on the top layer of the board (red) with jumper wires. You can also have these boards made at a reasonable price in a shop such as OSH Park or SEEED Studio. They will make the boards double sided. Just send them the brd file that is in the BOM. 
+The Thunderboard Shield is designed as a one sided PCB with through hole components, thick traces and minimal jumpers so that it can be locally made. The PCB should be made using 1 oz/sqft material. If you are using a one sided board, make the traces located on the top layer of the board (red) with jumper wires. You can also have these boards made at a reasonable price at shop such as OSH Park or SEEED Studio. They will make the boards double sided. Just send them the brd file that is in the BOM. 
 
 ***
 ## Bill of Materials
