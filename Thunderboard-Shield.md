@@ -1,4 +1,4 @@
-The Thunderboard Shield is designed as a one sided PCB  with through hole components so that it can be locally made. The PCB should be made using 1 oz/sqft material. Traces located on the top layer of the board (red) are jumper wires. 
+The Thunderboard Shield is designed as a one sided PCB  with through hole components so that it can be locally made. The PCB should be made using 1 oz/sqft material. If you are using a one sided board, the make the top traces located on the top layer of the board (red) with jumper wires. You can also have these boards made at a reasonable price in a shop such as OSH Park or SEEED Studio. They will make the boards double sided. Just send them the brd file that is in the BOM. 
 
 ***
 ## Bill of Materials
@@ -166,7 +166,30 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
   </tr>
 </table>
 
-After soldering the components into place on the board, it might be a good idea to do some testing to avoid damaging components when the electronics are powered up. This should only take a few minutes. Set your multimeter to the continuity setting so that it beeps if you find a short and do the following:
+### Assembly
+
+**Step 1:** Solder all components **Except** the pass through headers onto the board using the following diagram for assistance in locating the parts. the long legs of the pass through headers get in the way while soldering the other components. Be sure to get the MOSFETs, transistor, buzzer and potentiometer in the correct orientation. 
+
+**Notes:** 
+
+* The high power connections that go to the wide traces will take more power to solder. If your soldering iron isn't powerful enough to make these connections on its own, heat the board with a hot air gun or hair dryer while you are soldering and you should get it to work. You need to get good joints on these connections so the board can power the nozzle and cooling tube heaters.
+
+* The holes for the potentiometer allow for a variety of potentiometer types to be used. Just make sure that the legs connect with the correct traces(gnd, variable, vcc). It is possible to mount it 90 or 180 degrees off. As shown below, the potentiometer goes in the 10K box on the top right of top right of the image.  vcc is the top row, variable is middle and gnd is bottom.
+
+* The buzzer should have its positive terminal soldered to the 5V trace. In the image below, the buzzer is the circle roughly in the middle. The lower hole is where the positive terminal should connect.
+
+* The male header pins are soldered in with the short let going through the board. The long legs should stick up on the top side of the board so that jumper wires can be connected to them.
+
+
+<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Thunderboard%20part%20placement.png" width="600" alt="Thunderboard Part Placement">
+
+**Step 2:** Solder the pass through headers in place. **Note:** The double row of pass through headers will need a 10 position and 8 position together. Where the two headers touch, the wall thickness between pins will be a bit too thick. Slightly filing down the outer wall will help them fit together properly. 
+
+**Step 3:** After soldering the components into place on the board, it is a good idea to do some testing to avoid damaging components when the electronics are powered up. This should only take a few minutes. Set your multimeter to the continuity setting so that it beeps if you find a short and do the following:
 * Make sure each header pin is not shorted to either of its neighbors.
 * Make sure that the 5V, 12V and ground traces are not shorted to each other.
-* Make sure that none of the header pins are shorted to 5V, 12V or ground unless they are supposed to be.
+* Make sure that none of the header pins are connected to 5V, 12V or ground unless they are supposed to be as shown in the above diagram.
+
+**Step 4:** Plug the 10 amp and 5 amp fuses into the blade terminals. The 5 amp fuse goes in the lower terminal as shown in the above diagram.
+
+Cheers! You are finished.
