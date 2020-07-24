@@ -183,6 +183,8 @@ The Thunderboard Shield is designed as a one sided PCB  with through hole compon
 
 <img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Thunderboard%20part%20placement.png" width="600" alt="Thunderboard Part Placement">
 
+<br><br/>
+
 **Step 2:** Solder the pass through headers in place. **Note:** The double row of pass through headers will need a 10 position and 8 position together. Where the two headers touch, the wall thickness between pins will be a bit too thick. Slightly filing down the outer wall will help them fit together properly. 
 
 **Step 3:** After soldering the components into place on the board, it is a good idea to do some testing to avoid damaging components when the electronics are powered up. This should only take a few minutes. Set your multimeter to the continuity setting so that it beeps if you find a short and do the following:
